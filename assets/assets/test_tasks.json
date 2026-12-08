@@ -1,0 +1,4298 @@
+{
+ "topics": [
+  {
+   "id": 1,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$-30+4=$",
+     "image": null,
+     "solution": "$-26$",
+     "hint": "Denk an den Zahlenstrahl: Plus geht nach rechts, Minus nach links.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-26",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$-7-20=$",
+     "image": null,
+     "solution": "$-27$",
+     "hint": "Denk an den Zahlenstrahl: Plus geht nach rechts, Minus nach links.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-27",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$-30-8=$",
+     "image": null,
+     "solution": "$-38$",
+     "hint": "Denk an den Zahlenstrahl: Plus geht nach rechts, Minus nach links.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-38",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$3-(-15)=$",
+     "image": null,
+     "solution": "$3+15=18$",
+     "hint": "Minus eine negative Zahl ist dasselbe wie Plus: a − (−b) = a + b.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "18",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$-8-(-4)=$",
+     "image": null,
+     "solution": "$-8+4=-4$",
+     "hint": "Minus eine negative Zahl ist dasselbe wie Plus: a − (−b) = a + b.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$(-3)\\cdot (-10)=$",
+     "image": null,
+     "solution": "$30$",
+     "hint": "Rechne erst mit den Beträgen. Dann das Vorzeichen: gleiche Vorzeichen → plus, verschiedene → minus.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "30",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$(-12)\\cdot (-6)=$",
+     "image": null,
+     "solution": "$72$",
+     "hint": "Rechne erst mit den Beträgen. Dann das Vorzeichen: gleiche Vorzeichen → plus, verschiedene → minus.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "72",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$(-33):(-3)=$",
+     "image": null,
+     "solution": "$11$",
+     "hint": "Rechne erst mit den Beträgen. Dann das Vorzeichen: gleiche Vorzeichen → plus, verschiedene → minus.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "11",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$32:(-4)=$",
+     "image": null,
+     "solution": "$-8$",
+     "hint": "Rechne erst mit den Beträgen. Dann das Vorzeichen: gleiche Vorzeichen → plus, verschiedene → minus.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$(-48):(-8)=$",
+     "image": null,
+     "solution": "$6$",
+     "hint": "Rechne erst mit den Beträgen. Dann das Vorzeichen: gleiche Vorzeichen → plus, verschiedene → minus.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$-3\\cdot (8-4)+(-4)=$",
+     "image": null,
+     "solution": "$-3\\cdot (4)-4=-12-4=-16$",
+     "hint": "Klammern zuerst, dann Punkt vor Strich – und bei jedem Schritt aufs Vorzeichen achten.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-16",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$-6\\cdot (7-5)+(-5)=$",
+     "image": null,
+     "solution": "$-6\\cdot (2)-5=-12-5=-17$",
+     "hint": "Klammern zuerst, dann Punkt vor Strich – und bei jedem Schritt aufs Vorzeichen achten.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-17",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$-8\\cdot (2-5)+(-5)=$",
+     "image": null,
+     "solution": "$-8\\cdot (-3)-5=24-5=19$",
+     "hint": "Klammern zuerst, dann Punkt vor Strich – und bei jedem Schritt aufs Vorzeichen achten.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "19",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$-10-11=$",
+     "image": null,
+     "solution": "$-21$",
+     "hint": "Denk an den Zahlenstrahl: Plus geht nach rechts, Minus nach links.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-21",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Kürze vollständig: $\\frac{35}{42}=$",
+     "image": null,
+     "solution": "$\\frac{5}{6}$",
+     "hint": "Suche den größten Teiler, der in Zähler und Nenner passt, und teile beide dadurch.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5/6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Kürze vollständig: $\\frac{16}{28}=$",
+     "image": null,
+     "solution": "$\\frac{4}{7}$",
+     "hint": "Suche den größten Teiler, der in Zähler und Nenner passt, und teile beide dadurch.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "4/7",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Kürze vollständig: $\\frac{12}{16}=$",
+     "image": null,
+     "solution": "$\\frac{3}{4}$",
+     "hint": "Suche den größten Teiler, der in Zähler und Nenner passt, und teile beide dadurch.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$\\frac{2}{3}+\\frac{3}{10}=$",
+     "image": null,
+     "solution": "$\\frac{29}{30}$",
+     "hint": "Erweitere beide Brüche auf einen gemeinsamen Nenner, addiere die Zähler und kürze am Ende.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "29/30",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$\\frac{1}{3}+\\frac{1}{4}=$",
+     "image": null,
+     "solution": "$\\frac{7}{12}$",
+     "hint": "Erweitere beide Brüche auf einen gemeinsamen Nenner, addiere die Zähler und kürze am Ende.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7/12",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$\\frac{1}{6}+\\frac{3}{4}=$",
+     "image": null,
+     "solution": "$\\frac{11}{12}$",
+     "hint": "Erweitere beide Brüche auf einen gemeinsamen Nenner, addiere die Zähler und kürze am Ende.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "11/12",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$\\frac{2}{5}-\\frac{1}{6}=$",
+     "image": null,
+     "solution": "$\\frac{7}{30}$",
+     "hint": "Gemeinsamen Nenner suchen, dann die Zähler subtrahieren. Der Nenner bleibt.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7/30",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$\\frac{5}{9}-\\frac{1}{6}=$",
+     "image": null,
+     "solution": "$\\frac{7}{18}$",
+     "hint": "Gemeinsamen Nenner suchen, dann die Zähler subtrahieren. Der Nenner bleibt.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7/18",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$\\frac{5}{12}-\\frac{3}{8}=$",
+     "image": null,
+     "solution": "$\\frac{1}{24}$",
+     "hint": "Gemeinsamen Nenner suchen, dann die Zähler subtrahieren. Der Nenner bleibt.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/24",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$\\frac{3}{4}\\cdot \\frac{8}{9}=$",
+     "image": null,
+     "solution": "$\\frac{2}{3}$",
+     "hint": "Zähler mal Zähler, Nenner mal Nenner. Vorher über Kreuz kürzen spart Arbeit.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "2/3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$\\frac{5}{6}\\cdot \\frac{9}{10}=$",
+     "image": null,
+     "solution": "$\\frac{3}{4}$",
+     "hint": "Zähler mal Zähler, Nenner mal Nenner. Vorher über Kreuz kürzen spart Arbeit.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$\\frac{2}{7}\\cdot \\frac{7}{8}=$",
+     "image": null,
+     "solution": "$\\frac{1}{4}$",
+     "hint": "Zähler mal Zähler, Nenner mal Nenner. Vorher über Kreuz kürzen spart Arbeit.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$\\frac{3}{5}:\\frac{9}{10}=$",
+     "image": null,
+     "solution": "$\\frac{3}{5}\\cdot \\frac{10}{9}=\\frac{2}{3}$",
+     "hint": "Durch einen Bruch teilst du, indem du mit seinem Kehrwert malnimmst.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "2/3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$\\frac{4}{9}:\\frac{2}{3}=$",
+     "image": null,
+     "solution": "$\\frac{4}{9}\\cdot \\frac{3}{2}=\\frac{2}{3}$",
+     "hint": "Durch einen Bruch teilst du, indem du mit seinem Kehrwert malnimmst.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "2/3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Berechne 15 % von 320 €.",
+     "image": null,
+     "solution": "$48$ €",
+     "hint": "Prozentwert: W = G · p %. Schreibe dafür p % als Dezimalzahl, z. B. 15 % = 0,15.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "48",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Berechne 40 % von 90 kg.",
+     "image": null,
+     "solution": "$36$ kg",
+     "hint": "Prozentwert: W = G · p %. Schreibe dafür p % als Dezimalzahl, z. B. 15 % = 0,15.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "36",
+        "unit": "kg",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Berechne 8 % von 250 €.",
+     "image": null,
+     "solution": "$20$ €",
+     "hint": "Prozentwert: W = G · p %. Schreibe dafür p % als Dezimalzahl, z. B. 15 % = 0,15.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "20",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "Berechne 2,5 % von 1200 m.",
+     "image": null,
+     "solution": "$30$ m",
+     "hint": "Prozentwert: W = G · p %. Schreibe dafür p % als Dezimalzahl, z. B. 15 % = 0,15.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "30",
+        "unit": "m",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Wie viel Prozent sind 21 von 84?",
+     "image": null,
+     "solution": "$21:84=0,25$ = 25 %",
+     "hint": "p % = W : G. Das Ergebnis mal 100 ist die Prozentzahl.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "25",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Wie viel Prozent sind 36 von 240?",
+     "image": null,
+     "solution": "$36:240=0,15$ = 15 %",
+     "hint": "p % = W : G. Das Ergebnis mal 100 ist die Prozentzahl.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "15",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Wie viel Prozent sind 45 von 30?",
+     "image": null,
+     "solution": "$45:30=1,5$ = 150 %",
+     "hint": "p % = W : G. Das Ergebnis mal 100 ist die Prozentzahl.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "150",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "20 % sind 36 €. Berechne den Grundwert.",
+     "image": null,
+     "solution": "$36:0,2=180$ €",
+     "hint": "Grundwert: G = W : p %. Teile den Prozentwert durch p % als Dezimalzahl.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "180",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "35 % sind 70 kg. Berechne den Grundwert.",
+     "image": null,
+     "solution": "$70:0,35=200$ kg",
+     "hint": "Grundwert: G = W : p %. Teile den Prozentwert durch p % als Dezimalzahl.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "200",
+        "unit": "kg",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "4 % sind 18 €. Berechne den Grundwert.",
+     "image": null,
+     "solution": "$18:0,04=450$ €",
+     "hint": "Grundwert: G = W : p %. Teile den Prozentwert durch p % als Dezimalzahl.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "450",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Ein Rucksack kostet 80 €. Es gibt 30 % Rabatt. Wie viel kostet er jetzt?",
+     "image": null,
+     "solution": "$80\\cdot 0,7=56$ €",
+     "hint": "Nach 30 % Rabatt bleiben 70 %. Rechne mit dem Änderungsfaktor 0,7.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "56",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Ein Konzertticket kostet 45 €. Der Preis steigt um 20 %. Wie viel kostet es jetzt?",
+     "image": null,
+     "solution": "$45\\cdot 1,2=54$ €",
+     "hint": "Eine Erhöhung um 20 % heißt: mal 1,2 (100 % + 20 %).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "54",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Nach 20 % Rabatt kostet ein Spiel 48 €. Wie teuer war es vorher?",
+     "image": null,
+     "solution": "$48:0,8=60$ €",
+     "hint": "Rückwärts rechnen: Teile den neuen Preis durch den Änderungsfaktor 0,8.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "60",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Nach einer Erhöhung um 25 % kostet ein Buch 15 €. Was kostete es vorher?",
+     "image": null,
+     "solution": "$15:1,25=12$ €",
+     "hint": "Rückwärts rechnen: Teile durch den Änderungsfaktor 1,25.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "12",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Multipliziere aus: ${(x+6)}^{2}$",
+     "image": null,
+     "solution": "${x}^{2}+12x+36$",
+     "hint": "1. und 2. binomische Formel: (a ± b)² = a² ± 2ab + b². Das Mittelglied 2ab nicht vergessen!",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "x^2+12x+36",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Multipliziere aus: ${(x-4)}^{2}$",
+     "image": null,
+     "solution": "${x}^{2}-8x+16$",
+     "hint": "1. und 2. binomische Formel: (a ± b)² = a² ± 2ab + b². Das Mittelglied 2ab nicht vergessen!",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "x^2-8x+16",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Multipliziere aus: ${(2x+5)}^{2}$",
+     "image": null,
+     "solution": "$4{x}^{2}+20x+25$",
+     "hint": "1. und 2. binomische Formel: (a ± b)² = a² ± 2ab + b². Das Mittelglied 2ab nicht vergessen!",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "4x^2+20x+25",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "Multipliziere aus: ${(3x-1)}^{2}$",
+     "image": null,
+     "solution": "$9{x}^{2}-6x+1$",
+     "hint": "1. und 2. binomische Formel: (a ± b)² = a² ± 2ab + b². Das Mittelglied 2ab nicht vergessen!",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "9x^2-6x+1",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Multipliziere aus: ${(4x+3)}^{2}$",
+     "image": null,
+     "solution": "$16{x}^{2}+24x+9$",
+     "hint": "1. und 2. binomische Formel: (a ± b)² = a² ± 2ab + b². Das Mittelglied 2ab nicht vergessen!",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "16x^2+24x+9",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Multipliziere aus: $(x+9)(x-9)$",
+     "image": null,
+     "solution": "${x}^{2}-81$",
+     "hint": "3. binomische Formel: (a + b)(a − b) = a² − b².",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "x^2-81",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Multipliziere aus: $(2x+7)(2x-7)$",
+     "image": null,
+     "solution": "$4{x}^{2}-49$",
+     "hint": "3. binomische Formel: (a + b)(a − b) = a² − b².",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "4x^2-49",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Multipliziere aus: $(5x+1)(5x-1)$",
+     "image": null,
+     "solution": "$25{x}^{2}-1$",
+     "hint": "3. binomische Formel: (a + b)(a − b) = a² − b².",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "25x^2-1",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Faktorisiere: ${x}^{2}+14x+49$",
+     "image": null,
+     "solution": "${(x+7)}^{2}$",
+     "hint": "Ist der erste und der letzte Summand eine Quadratzahl? Prüfe das Mittelglied 2ab, dann rückwärts: (a ± b)².",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x+7)^2",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Faktorisiere: ${x}^{2}-12x+36$",
+     "image": null,
+     "solution": "${(x-6)}^{2}$",
+     "hint": "Ist der erste und der letzte Summand eine Quadratzahl? Prüfe das Mittelglied 2ab, dann rückwärts: (a ± b)².",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x-6)^2",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Faktorisiere: $9{x}^{2}+12x+4$",
+     "image": null,
+     "solution": "${(3x+2)}^{2}$",
+     "hint": "Ist der erste und der letzte Summand eine Quadratzahl? Prüfe das Mittelglied 2ab, dann rückwärts: (a ± b)².",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(3x+2)^2",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Faktorisiere: $4{x}^{2}-20x+25$",
+     "image": null,
+     "solution": "${(2x-5)}^{2}$",
+     "hint": "Ist der erste und der letzte Summand eine Quadratzahl? Prüfe das Mittelglied 2ab, dann rückwärts: (a ± b)².",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(2x-5)^2",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Faktorisiere: ${x}^{2}-121$",
+     "image": null,
+     "solution": "$(x+11)(x-11)$",
+     "hint": "Eine Differenz von zwei Quadratzahlen: a² − b² = (a + b)(a − b).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x+11)(x-11)",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Faktorisiere: $16{x}^{2}-9$",
+     "image": null,
+     "solution": "$(4x+3)(4x-3)$",
+     "hint": "Eine Differenz von zwei Quadratzahlen: a² − b² = (a + b)(a − b).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(4x+3)(4x-3)",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "${a}^{4}\\cdot {a}^{6}=$",
+     "image": null,
+     "solution": "${a}^{10}$",
+     "hint": "Gleiche Basis beim Malnehmen: Exponenten addieren.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "a^10",
+        "vars": [
+         "a"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "${y}^{3}\\cdot {y}^{9}=$",
+     "image": null,
+     "solution": "${y}^{12}$",
+     "hint": "Gleiche Basis beim Malnehmen: Exponenten addieren.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "y^12",
+        "vars": [
+         "y"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "${x}^{9}:{x}^{4}=$",
+     "image": null,
+     "solution": "${x}^{5}$",
+     "hint": "Gleiche Basis beim Teilen: Exponenten subtrahieren.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "x^5",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "${b}^{7}:{b}^{2}=$",
+     "image": null,
+     "solution": "${b}^{5}$",
+     "hint": "Gleiche Basis beim Teilen: Exponenten subtrahieren.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "b^5",
+        "vars": [
+         "b"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$({x}^{3}{)}^{4}=$",
+     "image": null,
+     "solution": "${x}^{12}$",
+     "hint": "Potenz einer Potenz: Exponenten malnehmen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "x^12",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$({a}^{5}{)}^{2}=$",
+     "image": null,
+     "solution": "${a}^{10}$",
+     "hint": "Potenz einer Potenz: Exponenten malnehmen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "a^10",
+        "vars": [
+         "a"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$2{x}^{3}\\cdot 5{x}^{4}=$",
+     "image": null,
+     "solution": "$10{x}^{7}$",
+     "hint": "Zahlen miteinander malnehmen, bei den Potenzen von x die Exponenten addieren.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "10x^7",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$3{x}^{2}\\cdot 6{x}^{1}=$",
+     "image": null,
+     "solution": "$18{x}^{3}$",
+     "hint": "Zahlen miteinander malnehmen, bei den Potenzen von x die Exponenten addieren.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "18x^3",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "${3}^{-2}=$",
+     "image": null,
+     "solution": "$\\frac{1}{3^{2}}=\\frac{1}{9}$",
+     "hint": "Negativer Exponent: Kehrwert nehmen, a⁻ⁿ = 1 : aⁿ.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/9",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "${2}^{-4}=$",
+     "image": null,
+     "solution": "$\\frac{1}{2^{4}}=\\frac{1}{16}$",
+     "hint": "Negativer Exponent: Kehrwert nehmen, a⁻ⁿ = 1 : aⁿ.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/16",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "${5}^{-1}=$",
+     "image": null,
+     "solution": "$\\frac{1}{5^{1}}=\\frac{1}{5}$",
+     "hint": "Negativer Exponent: Kehrwert nehmen, a⁻ⁿ = 1 : aⁿ.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "${10}^{-4}=$",
+     "image": null,
+     "solution": "$0,0001$",
+     "hint": "10⁻⁴ heißt 1 : 10⁴. Das Komma rückt um 4 Stellen nach links.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/10000",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "${(-3)}^{4}=$",
+     "image": null,
+     "solution": "$81$",
+     "hint": "Gerader Exponent bei negativer Basis → positiv, ungerader → negativ.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "81",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "${(-2)}^{5}=$",
+     "image": null,
+     "solution": "$-32$",
+     "hint": "Gerader Exponent bei negativer Basis → positiv, ungerader → negativ.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-32",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$\\sqrt{64}=$",
+     "image": null,
+     "solution": "$8$",
+     "hint": "Welche Zahl mal sich selbst ergibt die Zahl unter der Wurzel? Bei Brüchen: Zähler und Nenner einzeln.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$\\sqrt{121}=$",
+     "image": null,
+     "solution": "$11$",
+     "hint": "Welche Zahl mal sich selbst ergibt die Zahl unter der Wurzel? Bei Brüchen: Zähler und Nenner einzeln.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "11",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$\\sqrt{\\frac{16}{49}}=$",
+     "image": null,
+     "solution": "$\\frac{4}{7}$",
+     "hint": "Welche Zahl mal sich selbst ergibt die Zahl unter der Wurzel? Bei Brüchen: Zähler und Nenner einzeln.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "4/7",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$\\sqrt[3]{125}=$",
+     "image": null,
+     "solution": "$5$",
+     "hint": "Kubikwurzel: Welche Zahl dreimal mit sich selbst multipliziert ergibt die Zahl?",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$\\sqrt[3]{216}=$",
+     "image": null,
+     "solution": "$6$",
+     "hint": "Kubikwurzel: Welche Zahl dreimal mit sich selbst multipliziert ergibt die Zahl?",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Vereinfache: $\\sqrt{18}=$",
+     "image": null,
+     "solution": "$3\\sqrt{2}$",
+     "hint": "Zerlege 18 in eine Quadratzahl mal den Rest und ziehe die Wurzel aus der Quadratzahl.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "3sqrt(2)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Vereinfache: $\\sqrt{20}=$",
+     "image": null,
+     "solution": "$2\\sqrt{5}$",
+     "hint": "Zerlege 20 in eine Quadratzahl mal den Rest und ziehe die Wurzel aus der Quadratzahl.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "2sqrt(5)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Vereinfache: $\\sqrt{75}=$",
+     "image": null,
+     "solution": "$5\\sqrt{3}$",
+     "hint": "Zerlege 75 in eine Quadratzahl mal den Rest und ziehe die Wurzel aus der Quadratzahl.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "5sqrt(3)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Vereinfache: $\\sqrt{32}=$",
+     "image": null,
+     "solution": "$4\\sqrt{2}$",
+     "hint": "Zerlege 32 in eine Quadratzahl mal den Rest und ziehe die Wurzel aus der Quadratzahl.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "4sqrt(2)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$\\sqrt{3}\\cdot \\sqrt{12}=$",
+     "image": null,
+     "solution": "$\\sqrt{36}=6$",
+     "hint": "Wurzeln darfst du zusammenfassen: √a · √b = √(a · b).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$\\sqrt{2}\\cdot \\sqrt{32}=$",
+     "image": null,
+     "solution": "$\\sqrt{64}=8$",
+     "hint": "Wurzeln darfst du zusammenfassen: √a · √b = √(a · b).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$2\\sqrt{3}+5\\sqrt{3}=$",
+     "image": null,
+     "solution": "$7\\sqrt{3}$",
+     "hint": "Gleiche Wurzeln fasst du wie gleiche Variablen zusammen: 2√3 + 5√3 = 7√3.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "7sqrt(3)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$7\\sqrt{5}-3\\sqrt{5}=$",
+     "image": null,
+     "solution": "$4\\sqrt{5}$",
+     "hint": "Gleiche Wurzeln fasst du wie gleiche Variablen zusammen: 2√3 + 5√3 = 7√3.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "4sqrt(5)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "${(\\sqrt{13})}^{2}=$",
+     "image": null,
+     "solution": "$13$",
+     "hint": "Quadrieren hebt die Wurzel auf.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "13",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$4x+5=29$",
+     "image": null,
+     "solution": "$x=6$",
+     "hint": "Bringe alle x auf eine Seite und die Zahlen auf die andere. Was du links machst, machst du auch rechts.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$7x+9=-5$",
+     "image": null,
+     "solution": "$x=-2$",
+     "hint": "Bringe alle x auf eine Seite und die Zahlen auf die andere. Was du links machst, machst du auch rechts.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "-2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$5x-8=7$",
+     "image": null,
+     "solution": "$x=3$",
+     "hint": "Bringe alle x auf eine Seite und die Zahlen auf die andere. Was du links machst, machst du auch rechts.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$9x-11=25$",
+     "image": null,
+     "solution": "$x=4$",
+     "hint": "Bringe alle x auf eine Seite und die Zahlen auf die andere. Was du links machst, machst du auch rechts.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$6x+4=2x+24$",
+     "image": null,
+     "solution": "$4x=20\\Rightarrow x=5$",
+     "hint": "Bringe alle x auf eine Seite und die Zahlen auf die andere. Was du links machst, machst du auch rechts.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$5x-7=3x+1$",
+     "image": null,
+     "solution": "$2x=8\\Rightarrow x=4$",
+     "hint": "Bringe alle x auf eine Seite und die Zahlen auf die andere. Was du links machst, machst du auch rechts.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$8x+3=5x-3$",
+     "image": null,
+     "solution": "$3x=-6\\Rightarrow x=-2$",
+     "hint": "Bringe alle x auf eine Seite und die Zahlen auf die andere. Was du links machst, machst du auch rechts.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "-2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$3(x-2)=15$",
+     "image": null,
+     "solution": "$x-2=5\\Rightarrow x=7$",
+     "hint": "Teile zuerst durch die Zahl vor der Klammer oder multipliziere die Klammer aus.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "7",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$5(x-4)=-25$",
+     "image": null,
+     "solution": "$x-4=-5\\Rightarrow x=-1$",
+     "hint": "Teile zuerst durch die Zahl vor der Klammer oder multipliziere die Klammer aus.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "-1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$2(x-6)=8$",
+     "image": null,
+     "solution": "$x-6=4\\Rightarrow x=10$",
+     "hint": "Teile zuerst durch die Zahl vor der Klammer oder multipliziere die Klammer aus.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "10",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$\\frac{x}{3}+5=9$",
+     "image": null,
+     "solution": "$x=12$",
+     "hint": "Löse erst nach x/a auf und multipliziere dann mit dem Nenner.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "12",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$\\frac{x}{6}-2=1$",
+     "image": null,
+     "solution": "$x=18$",
+     "hint": "Löse erst nach x/a auf und multipliziere dann mit dem Nenner.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "18",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$2(x+3)=x+10$",
+     "image": null,
+     "solution": "$x=4$",
+     "hint": "Klammer ausmultiplizieren, dann wie gewohnt sortieren: x links, Zahlen rechts.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$4(x-1)=2x+2$",
+     "image": null,
+     "solution": "$x=3$",
+     "hint": "Klammer ausmultiplizieren, dann wie gewohnt sortieren: x links, Zahlen rechts.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "${x}^{2}-7x+6=0$",
+     "image": null,
+     "solution": "$x_{1}=1;\\ x_{2}=6$",
+     "hint": "p-q-Formel: x = −p/2 ± √((p/2)² − q). Lies p und q aus x² + px + q = 0 ab (mit Vorzeichen!).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "1",
+         "6"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "${x}^{2}-2x-15=0$",
+     "image": null,
+     "solution": "$x_{1}=-3;\\ x_{2}=5$",
+     "hint": "p-q-Formel: x = −p/2 ± √((p/2)² − q). Lies p und q aus x² + px + q = 0 ab (mit Vorzeichen!).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-3",
+         "5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "${x}^{2}-9x+14=0$",
+     "image": null,
+     "solution": "$x_{1}=2;\\ x_{2}=7$",
+     "hint": "p-q-Formel: x = −p/2 ± √((p/2)² − q). Lies p und q aus x² + px + q = 0 ab (mit Vorzeichen!).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2",
+         "7"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "${x}^{2}+6x+8=0$",
+     "image": null,
+     "solution": "$x_{1}=-4;\\ x_{2}=-2$",
+     "hint": "p-q-Formel: x = −p/2 ± √((p/2)² − q). Lies p und q aus x² + px + q = 0 ab (mit Vorzeichen!).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-4",
+         "-2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "${x}^{2}+5x-6=0$",
+     "image": null,
+     "solution": "$x_{1}=-6;\\ x_{2}=1$",
+     "hint": "p-q-Formel: x = −p/2 ± √((p/2)² − q). Lies p und q aus x² + px + q = 0 ab (mit Vorzeichen!).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-6",
+         "1"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "${x}^{2}-11x+24=0$",
+     "image": null,
+     "solution": "$x_{1}=3;\\ x_{2}=8$",
+     "hint": "p-q-Formel: x = −p/2 ± √((p/2)² − q). Lies p und q aus x² + px + q = 0 ab (mit Vorzeichen!).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "3",
+         "8"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "${x}^{2}+3x-10=0$",
+     "image": null,
+     "solution": "$x_{1}=-5;\\ x_{2}=2$",
+     "hint": "p-q-Formel: x = −p/2 ± √((p/2)² − q). Lies p und q aus x² + px + q = 0 ab (mit Vorzeichen!).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-5",
+         "2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "${x}^{2}+5x-36=0$",
+     "image": null,
+     "solution": "$x_{1}=-9;\\ x_{2}=4$",
+     "hint": "p-q-Formel: x = −p/2 ± √((p/2)² − q). Lies p und q aus x² + px + q = 0 ab (mit Vorzeichen!).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-9",
+         "4"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "${x}^{2}+8x+7=0$",
+     "image": null,
+     "solution": "$x_{1}=-7;\\ x_{2}=-1$",
+     "hint": "p-q-Formel: x = −p/2 ± √((p/2)² − q). Lies p und q aus x² + px + q = 0 ab (mit Vorzeichen!).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-7",
+         "-1"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "${x}^{2}-4x+4=0$",
+     "image": null,
+     "solution": "$x_{1}=2$",
+     "hint": "p-q-Formel: x = −p/2 ± √((p/2)² − q). Lies p und q aus x² + px + q = 0 ab (mit Vorzeichen!).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$2{x}^{2}-6x-8=0$",
+     "image": null,
+     "solution": "$x_{1}=-1;\\ x_{2}=4$",
+     "hint": "Teile zuerst die ganze Gleichung durch 2, damit vor x² eine 1 steht. Dann p-q-Formel.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-1",
+         "4"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$3{x}^{2}+3x-18=0$",
+     "image": null,
+     "solution": "$x_{1}=-3;\\ x_{2}=2$",
+     "hint": "Teile zuerst die ganze Gleichung durch 3, damit vor x² eine 1 steht. Dann p-q-Formel.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-3",
+         "2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$-{x}^{2}+6x-5=0$",
+     "image": null,
+     "solution": "$x_{1}=1;\\ x_{2}=5$",
+     "hint": "Teile zuerst die ganze Gleichung durch -1, damit vor x² eine 1 steht. Dann p-q-Formel.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "1",
+         "5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$5{x}^{2}+5x-10=0$",
+     "image": null,
+     "solution": "$x_{1}=-2;\\ x_{2}=1$",
+     "hint": "Teile zuerst die ganze Gleichung durch 5, damit vor x² eine 1 steht. Dann p-q-Formel.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-2",
+         "1"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "${x}^{2}-64=0$",
+     "image": null,
+     "solution": "$x=\\pm 8$",
+     "hint": "Zahl auf die andere Seite bringen und die Wurzel ziehen – es gibt zwei Lösungen (±).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±8"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "${x}^{2}-169=0$",
+     "image": null,
+     "solution": "$x=\\pm 13$",
+     "hint": "Zahl auf die andere Seite bringen und die Wurzel ziehen – es gibt zwei Lösungen (±).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±13"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$3{x}^{2}=48$",
+     "image": null,
+     "solution": "$x^{2}=16\\Rightarrow x=\\pm 4$",
+     "hint": "Erst durch 3 teilen, dann die Wurzel ziehen (±).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±4"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "${x}^{2}+7x=0$",
+     "image": null,
+     "solution": "$x(x+7)=0\\Rightarrow x=0;\\ x=-7$",
+     "hint": "x ausklammern. Ein Produkt ist null, wenn ein Faktor null ist.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-7",
+         "0"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "${x}^{2}-9x=0$",
+     "image": null,
+     "solution": "$x(x-9)=0\\Rightarrow x=0;\\ x=9$",
+     "hint": "x ausklammern. Ein Produkt ist null, wenn ein Faktor null ist.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "9"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$(x-3)(x+8)=0$",
+     "image": null,
+     "solution": "$x=3;\\ x=-8$",
+     "hint": "Satz vom Nullprodukt: Setze jede Klammer einzeln gleich null.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-8",
+         "3"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$(x+6)(x+2)=0$",
+     "image": null,
+     "solution": "$x=-6;\\ x=-2$",
+     "hint": "Satz vom Nullprodukt: Setze jede Klammer einzeln gleich null.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-6",
+         "-2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "${x}^{3}-9x=0$",
+     "image": null,
+     "solution": "$x({x}^{2}-9)=0\\Rightarrow x=0;\\ x=\\pm 3$",
+     "hint": "Klammere x aus. Dann bleibt x · (x² − a) = 0 – jeden Faktor einzeln lösen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "±3"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "${x}^{3}-25x=0$",
+     "image": null,
+     "solution": "$x({x}^{2}-25)=0\\Rightarrow x=0;\\ x=\\pm 5$",
+     "hint": "Klammere x aus. Dann bleibt x · (x² − a) = 0 – jeden Faktor einzeln lösen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "±5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "${x}^{4}-26{x}^{2}+25=0$",
+     "image": null,
+     "solution": "$z=x^{2}:\\ z=1;\\ z=25\\Rightarrow x=\\pm 1;\\ x=\\pm 5$",
+     "hint": "Substitution: Setze z = x². Löse die quadratische Gleichung für z und ziehe danach die Wurzel (±).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±1",
+         "±5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "${x}^{4}-29{x}^{2}+100=0$",
+     "image": null,
+     "solution": "$z=x^{2}:\\ z=4;\\ z=25\\Rightarrow x=\\pm 2;\\ x=\\pm 5$",
+     "hint": "Substitution: Setze z = x². Löse die quadratische Gleichung für z und ziehe danach die Wurzel (±).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±2",
+         "±5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "${x}^{4}-17{x}^{2}+16=0$",
+     "image": null,
+     "solution": "$z=x^{2}:\\ z=1;\\ z=16\\Rightarrow x=\\pm 1;\\ x=\\pm 4$",
+     "hint": "Substitution: Setze z = x². Löse die quadratische Gleichung für z und ziehe danach die Wurzel (±).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±1",
+         "±4"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$x(x-4)=12$",
+     "image": null,
+     "solution": "$x^{2}-4x-12=0\\Rightarrow x=-2;\\ x=6$",
+     "hint": "Erst ausmultiplizieren und alles auf eine Seite bringen, dann p-q-Formel.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-2",
+         "6"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$x(x-4)=21$",
+     "image": null,
+     "solution": "$x^{2}-4x-21=0\\Rightarrow x=-3;\\ x=7$",
+     "hint": "Erst ausmultiplizieren und alles auf eine Seite bringen, dann p-q-Formel.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-3",
+         "7"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$I:\\ x+y=10$\n$II:\\ x-y=4$",
+     "image": null,
+     "solution": "$x=7;\\ y=3$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "7",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$I:\\ 2x+y=13$\n$II:\\ x-y=-1$",
+     "image": null,
+     "solution": "$x=4;\\ y=5$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$I:\\ 3x+2y=8$\n$II:\\ x-y=1$",
+     "image": null,
+     "solution": "$x=2;\\ y=1$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$I:\\ x+3y=2$\n$II:\\ 2x-y=11$",
+     "image": null,
+     "solution": "$x=5;\\ y=-1$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "-1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$I:\\ 4x+y=6$\n$II:\\ 2x+3y=8$",
+     "image": null,
+     "solution": "$x=1;\\ y=2$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$I:\\ 5x-2y=-1$\n$II:\\ 3x+y=6$",
+     "image": null,
+     "solution": "$x=1;\\ y=3$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$I:\\ 2x+3y=6$\n$II:\\ 3x-2y=9$",
+     "image": null,
+     "solution": "$x=3;\\ y=0$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "0",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$I:\\ 3x+4y=6$\n$II:\\ 2x+5y=11$",
+     "image": null,
+     "solution": "$x=-2;\\ y=3$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "-2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$I:\\ 6x+y=4$\n$II:\\ 4x-y=6$",
+     "image": null,
+     "solution": "$x=1;\\ y=-2$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "-2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$I:\\ 2x-3y=3$\n$II:\\ 5x+2y=17$",
+     "image": null,
+     "solution": "$x=3;\\ y=1$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$I:\\ 7x+2y=3$\n$II:\\ 3x+y=2$",
+     "image": null,
+     "solution": "$x=-1;\\ y=5$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "-1",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$I:\\ x-4y=6$\n$II:\\ 3x+2y=4$",
+     "image": null,
+     "solution": "$x=2;\\ y=-1$",
+     "hint": "Additionsverfahren: Multipliziere eine Gleichung so, dass beim Addieren x oder y wegfällt. Danach einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "-1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Zwei Zahlen haben die Summe 40 und die Differenz 12. Wie heißen die Zahlen? (x ist die größere Zahl.)",
+     "image": null,
+     "solution": "$x+y=40;\\ x-y=12\\Rightarrow x=26;\\ y=14$",
+     "hint": "Stelle zwei Gleichungen auf: x + y = Summe und x − y = Differenz. Dann addieren.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "26",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "14",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "3 Hefte und 2 Stifte kosten 8 €, 1 Heft und 2 Stifte kosten 4 €. Was kostet ein Heft (x) und ein Stift (y)?",
+     "image": null,
+     "solution": "$3x+2y=8;\\ x+2y=4\\Rightarrow x=2;\\ y=1$",
+     "hint": "Zwei Gleichungen aufstellen und subtrahieren – dann fällt y weg.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "€",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "1",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Bestimme die Nullstelle von $f(x)=3x-15$.",
+     "image": null,
+     "solution": "$x=5$",
+     "hint": "Nullstelle: Setze f(x) = 0 und löse nach x auf.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Bestimme die Nullstelle von $f(x)=-2x+8$.",
+     "image": null,
+     "solution": "$x=4$",
+     "hint": "Nullstelle: Setze f(x) = 0 und löse nach x auf.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Bestimme die Nullstelle von $f(x)=\\frac{1}{2}x-3$.",
+     "image": null,
+     "solution": "$x=6$",
+     "hint": "Nullstelle: Setze f(x) = 0 und löse nach x auf.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "Gib den Schnittpunkt von $f(x)=5x-2$ mit der y-Achse an.",
+     "image": null,
+     "solution": "$S_{y}(0\\ \\mid -2)$",
+     "hint": "Auf der y-Achse ist x = 0. Der y-Achsenabschnitt ist die Zahl ohne x.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "S_y",
+        "x": "0",
+        "y": "-2"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Gib den Schnittpunkt von $f(x)=-3x+4$ mit der y-Achse an.",
+     "image": null,
+     "solution": "$S_{y}(0\\ \\mid 4)$",
+     "hint": "Auf der y-Achse ist x = 0. Der y-Achsenabschnitt ist die Zahl ohne x.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "S_y",
+        "x": "0",
+        "y": "4"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Berechne die Steigung der Geraden durch $P(1\\ \\mid \\ 2)$ und $Q(3\\ \\mid \\ 8)$.",
+     "image": null,
+     "solution": "$m=\\frac{8-(2)}{3-(1)}=3$",
+     "hint": "m = (y₂ − y₁) : (x₂ − x₁) – „Höhenunterschied durch Breitenunterschied“.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "m",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Berechne die Steigung der Geraden durch $P(-1\\ \\mid \\ 4)$ und $Q(2\\ \\mid \\ -2)$.",
+     "image": null,
+     "solution": "$m=\\frac{-2-(4)}{2-(-1)}=-2$",
+     "hint": "m = (y₂ − y₁) : (x₂ − x₁) – „Höhenunterschied durch Breitenunterschied“.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "m",
+        "value": "-2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Berechne die Steigung der Geraden durch $P(0\\ \\mid \\ -3)$ und $Q(4\\ \\mid \\ -1)$.",
+     "image": null,
+     "solution": "$m=\\frac{-1-(-3)}{4-(0)}=\\frac{1}{2}$",
+     "hint": "m = (y₂ − y₁) : (x₂ − x₁) – „Höhenunterschied durch Breitenunterschied“.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "m",
+        "value": "1/2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Stelle die Geradengleichung durch $P(1\\ \\mid \\ 5)$ und $Q(3\\ \\mid \\ 9)$ auf.",
+     "image": null,
+     "solution": "$y=2x+3$",
+     "hint": "Erst die Steigung m ausrechnen, dann einen Punkt in y = mx + b einsetzen und b bestimmen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "y",
+        "expr": "2*x+3",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Stelle die Geradengleichung durch $P(2\\ \\mid \\ 1)$ und $Q(4\\ \\mid \\ -5)$ auf.",
+     "image": null,
+     "solution": "$y=-3x+7$",
+     "hint": "Erst die Steigung m ausrechnen, dann einen Punkt in y = mx + b einsetzen und b bestimmen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "y",
+        "expr": "-3*x+7",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Stelle die Geradengleichung durch $P(-2\\ \\mid \\ 0)$ und $Q(2\\ \\mid \\ 2)$ auf.",
+     "image": null,
+     "solution": "$y=\\frac{1}{2}x+1$",
+     "hint": "Erst die Steigung m ausrechnen, dann einen Punkt in y = mx + b einsetzen und b bestimmen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "y",
+        "expr": "1/2*x+1",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Liegt der Punkt $P(2\\ \\mid \\ 7)$ auf dem Graphen von $f(x)=3x+1$?",
+     "image": null,
+     "solution": "ja, $f(2)=7$",
+     "hint": "Setze die x-Koordinate ein und vergleiche das Ergebnis mit der y-Koordinate.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "yesno",
+        "label": "",
+        "value": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Liegt der Punkt $P(-1\\ \\mid \\ 4)$ auf dem Graphen von $f(x)=2x+5$?",
+     "image": null,
+     "solution": "nein, $f(-1)=3$",
+     "hint": "Setze die x-Koordinate ein und vergleiche das Ergebnis mit der y-Koordinate.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "yesno",
+        "label": "",
+        "value": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Berechne den Schnittpunkt von $f(x)=2x+1$ und $g(x)=-x+7$.",
+     "image": null,
+     "solution": "$2x+1=-x+7\\Rightarrow x=2;\\ S(2\\ \\mid \\ 5)$",
+     "hint": "Setze beide Funktionsterme gleich, löse nach x und setze x ein.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "S",
+        "x": "2",
+        "y": "5"
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "In einem rechtwinkligen Dreieck sind die Katheten a = 9 cm und b = 12 cm lang. Berechne die Hypotenuse c.",
+     "image": null,
+     "solution": "$c=\\sqrt{9^{2}+12^{2}}=15$ cm",
+     "hint": "a² + b² = c². Gesucht ist die Hypotenuse: Quadrate der Katheten addieren, dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "15",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "In einem rechtwinkligen Dreieck sind die Katheten a = 5 cm und b = 12 cm lang. Berechne die Hypotenuse c.",
+     "image": null,
+     "solution": "$c=\\sqrt{5^{2}+12^{2}}=13$ cm",
+     "hint": "a² + b² = c². Gesucht ist die Hypotenuse: Quadrate der Katheten addieren, dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "13",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "In einem rechtwinkligen Dreieck sind die Katheten a = 8 cm und b = 15 cm lang. Berechne die Hypotenuse c.",
+     "image": null,
+     "solution": "$c=\\sqrt{8^{2}+15^{2}}=17$ cm",
+     "hint": "a² + b² = c². Gesucht ist die Hypotenuse: Quadrate der Katheten addieren, dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "17",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "In einem rechtwinkligen Dreieck sind die Katheten a = 20 cm und b = 21 cm lang. Berechne die Hypotenuse c.",
+     "image": null,
+     "solution": "$c=\\sqrt{20^{2}+21^{2}}=29$ cm",
+     "hint": "a² + b² = c². Gesucht ist die Hypotenuse: Quadrate der Katheten addieren, dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "29",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Die Hypotenuse eines rechtwinkligen Dreiecks ist c = 25 cm, eine Kathete a = 7 cm. Berechne die Kathete b.",
+     "image": null,
+     "solution": "$b=\\sqrt{25^{2}-7^{2}}=24$ cm",
+     "hint": "Gesucht ist eine Kathete: c² minus die bekannte Kathete², dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "b",
+        "value": "24",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Die Hypotenuse eines rechtwinkligen Dreiecks ist c = 13 cm, eine Kathete a = 12 cm. Berechne die Kathete b.",
+     "image": null,
+     "solution": "$b=\\sqrt{13^{2}-12^{2}}=5$ cm",
+     "hint": "Gesucht ist eine Kathete: c² minus die bekannte Kathete², dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "b",
+        "value": "5",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Die Hypotenuse eines rechtwinkligen Dreiecks ist c = 10 cm, eine Kathete a = 6 cm. Berechne die Kathete b.",
+     "image": null,
+     "solution": "$b=\\sqrt{10^{2}-6^{2}}=8$ cm",
+     "hint": "Gesucht ist eine Kathete: c² minus die bekannte Kathete², dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "b",
+        "value": "8",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Die Hypotenuse eines rechtwinkligen Dreiecks ist c = 17 cm, eine Kathete a = 15 cm. Berechne die Kathete b.",
+     "image": null,
+     "solution": "$b=\\sqrt{17^{2}-15^{2}}=8$ cm",
+     "hint": "Gesucht ist eine Kathete: c² minus die bekannte Kathete², dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "b",
+        "value": "8",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Die Katheten sind a = 4 cm und b = 7 cm. Berechne c und runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$c=\\sqrt{65}\\approx 8,06$ cm",
+     "hint": "a² + b² = c². Gesucht ist die Hypotenuse: Quadrate der Katheten addieren, dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "403/50",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Die Katheten sind a = 3 cm und b = 5 cm. Berechne c und runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$c=\\sqrt{34}\\approx 5,83$ cm",
+     "hint": "a² + b² = c². Gesucht ist die Hypotenuse: Quadrate der Katheten addieren, dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "583/100",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Die Katheten sind a = 6 cm und b = 9 cm. Berechne c und runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$c=\\sqrt{117}\\approx 10,82$ cm",
+     "hint": "a² + b² = c². Gesucht ist die Hypotenuse: Quadrate der Katheten addieren, dann die Wurzel ziehen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "541/50",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Eine 6,5 m lange Leiter steht 2,5 m von der Wand entfernt. Wie hoch reicht sie an der Wand?",
+     "image": null,
+     "solution": "$h=\\sqrt{6,5^{2}-2,5^{2}}=\\sqrt{36}=6$ m",
+     "hint": "Die Leiter ist die Hypotenuse. Gesucht ist eine Kathete.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "h",
+        "value": "6",
+        "unit": "m",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Ein Bildschirm ist 48 cm breit und 36 cm hoch. Wie lang ist seine Diagonale?",
+     "image": null,
+     "solution": "$d=\\sqrt{48^{2}+36^{2}}=60$ cm",
+     "hint": "Die Diagonale ist die Hypotenuse im Dreieck aus Breite und Höhe.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "d",
+        "value": "60",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Berechne den Abstand der Punkte P(2|1) und Q(8|9) im Koordinatensystem.",
+     "image": null,
+     "solution": "$d=\\sqrt{6^{2}+8^{2}}=10$",
+     "hint": "Zeichne ein Steigungsdreieck: Δx und Δy sind die Katheten, der Abstand ist die Hypotenuse.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "d",
+        "value": "10",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Gegeben: α = 35°, c = 12 cm. Berechne a. (rechtwinkliges Dreieck, γ = 90°; a liegt gegenüber von α, c ist die Hypotenuse.) Runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$a=12\\cdot \\sin 35^{\\circ}\\approx 6,88$ cm",
+     "hint": "Gegenkathete zu α ist a, Hypotenuse ist c: sin α = a : c, cos α = b : c, tan α = a : b.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "172/25",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Gegeben: α = 50°, c = 9 cm. Berechne a. (rechtwinkliges Dreieck, γ = 90°; a liegt gegenüber von α, c ist die Hypotenuse.) Runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$a=9\\cdot \\sin 50^{\\circ}\\approx 6,89$ cm",
+     "hint": "Gegenkathete zu α ist a, Hypotenuse ist c: sin α = a : c, cos α = b : c, tan α = a : b.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "689/100",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Gegeben: α = 20°, c = 15 cm. Berechne a. (rechtwinkliges Dreieck, γ = 90°; a liegt gegenüber von α, c ist die Hypotenuse.) Runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$a=15\\cdot \\sin 20^{\\circ}\\approx 5,13$ cm",
+     "hint": "Gegenkathete zu α ist a, Hypotenuse ist c: sin α = a : c, cos α = b : c, tan α = a : b.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "513/100",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "Gegeben: α = 40°, c = 10 cm. Berechne b. (rechtwinkliges Dreieck, γ = 90°; a liegt gegenüber von α, c ist die Hypotenuse.) Runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$b=10\\cdot \\cos 40^{\\circ}\\approx 7,66$ cm",
+     "hint": "b liegt an α an: cos α = b : c, also b = c · cos α.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "383/50",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Gegeben: α = 65°, c = 8 cm. Berechne b. (rechtwinkliges Dreieck, γ = 90°; a liegt gegenüber von α, c ist die Hypotenuse.) Runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$b=8\\cdot \\cos 65^{\\circ}\\approx 3,38$ cm",
+     "hint": "b liegt an α an: cos α = b : c, also b = c · cos α.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "169/50",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Gegeben: α = 30°, b = 7 cm. Berechne a. (rechtwinkliges Dreieck, γ = 90°; a liegt gegenüber von α, c ist die Hypotenuse.) Runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$a=7\\cdot \\tan 30^{\\circ}\\approx 4,04$ cm",
+     "hint": "Gegenkathete und Ankathete: tan α = a : b, also a = b · tan α.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "101/25",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Gegeben: a = 6 cm, b = 8 cm. Berechne α. (rechtwinkliges Dreieck, γ = 90°; a liegt gegenüber von α, c ist die Hypotenuse.) Runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$\\tan \\alpha =\\frac{6}{8}\\Rightarrow \\alpha \\approx 36,87^{\\circ}$",
+     "hint": "Welche zwei Seiten kennst du? Wähle sin, cos oder tan und nutze die Umkehrtaste (sin⁻¹ usw.).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3687/100",
+        "unit": "°",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Gegeben: a = 5 cm, c = 13 cm. Berechne α. (rechtwinkliges Dreieck, γ = 90°; a liegt gegenüber von α, c ist die Hypotenuse.) Runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$\\sin \\alpha =\\frac{5}{13}\\Rightarrow \\alpha \\approx 22,62^{\\circ}$",
+     "hint": "Welche zwei Seiten kennst du? Wähle sin, cos oder tan und nutze die Umkehrtaste (sin⁻¹ usw.).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1131/50",
+        "unit": "°",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Gegeben: b = 9 cm, c = 15 cm. Berechne α. (rechtwinkliges Dreieck, γ = 90°; a liegt gegenüber von α, c ist die Hypotenuse.) Runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$\\cos \\alpha =\\frac{9}{15}\\Rightarrow \\alpha \\approx 53,13^{\\circ}$",
+     "hint": "Welche zwei Seiten kennst du? Wähle sin, cos oder tan und nutze die Umkehrtaste (sin⁻¹ usw.).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5313/100",
+        "unit": "°",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Gegeben: a = 3 cm, b = 4 cm. Berechne α. (rechtwinkliges Dreieck, γ = 90°; a liegt gegenüber von α, c ist die Hypotenuse.) Runde auf zwei Nachkommastellen.",
+     "image": null,
+     "solution": "$\\tan \\alpha =\\frac{3}{4}\\Rightarrow \\alpha \\approx 36,87^{\\circ}$",
+     "hint": "Welche zwei Seiten kennst du? Wähle sin, cos oder tan und nutze die Umkehrtaste (sin⁻¹ usw.).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3687/100",
+        "unit": "°",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Gib exakt an: $\\cos\\ 60^{\\circ}$",
+     "image": null,
+     "solution": "$\\frac{1}{2}$",
+     "hint": "Merke: sin 30° = cos 60° = 1/2 und tan 45° = 1.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Gib exakt an: $\\tan\\ 45^{\\circ}$",
+     "image": null,
+     "solution": "$1$",
+     "hint": "Merke: sin 30° = cos 60° = 1/2 und tan 45° = 1.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Rechne ins Bogenmaß um: 30°",
+     "image": null,
+     "solution": "$\\frac{\\pi }{6}$",
+     "hint": "180° entsprechen π. Also: Winkel : 180 · π.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "pi/6",
+        "vars": [],
+        "form": "exact"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Rechne ins Bogenmaß um: 270°",
+     "image": null,
+     "solution": "$\\frac{3\\pi }{2}$",
+     "hint": "180° entsprechen π. Also: Winkel : 180 · π.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "3pi/2",
+        "vars": [],
+        "form": "exact"
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$f(x)={x}^{6}$",
+     "image": null,
+     "solution": "$f'(x)=6{x}^{5}$",
+     "hint": "Potenzregel: (xⁿ)′ = n · xⁿ⁻¹. Ein Faktor davor bleibt stehen, Konstanten fallen weg.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "6*x^5",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$f(x)=4{x}^{3}$",
+     "image": null,
+     "solution": "$f'(x)=12{x}^{2}$",
+     "hint": "Potenzregel: (xⁿ)′ = n · xⁿ⁻¹. Ein Faktor davor bleibt stehen, Konstanten fallen weg.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "12*x^2",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$f(x)=\\frac{1}{3}{x}^{3}$",
+     "image": null,
+     "solution": "$f'(x)={x}^{2}$",
+     "hint": "Potenzregel: (xⁿ)′ = n · xⁿ⁻¹. Ein Faktor davor bleibt stehen, Konstanten fallen weg.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "1*x^2",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$f(x)=3{x}^{3}-2{x}^{2}+5x-1$",
+     "image": null,
+     "solution": "$f'(x)=9{x}^{2}-4x+5$",
+     "hint": "Summenregel: Leite jeden Summanden einzeln mit der Potenzregel ab.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "9x^2-4x+5",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$f(x)={x}^{3}-6x+4$",
+     "image": null,
+     "solution": "$f'(x)=3{x}^{2}-6$",
+     "hint": "Summenregel: Leite jeden Summanden einzeln mit der Potenzregel ab.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "3x^2-6",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$f(x)=-2{x}^{3}+4{x}^{2}+9$",
+     "image": null,
+     "solution": "$f'(x)=-6{x}^{2}+8x$",
+     "hint": "Summenregel: Leite jeden Summanden einzeln mit der Potenzregel ab.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "-6x^2+8x",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$f(x)={e}^{4x}$",
+     "image": null,
+     "solution": "$f'(x)=4{e}^{4x}$",
+     "hint": "Kettenregel: e hoch etwas bleibt, und du multiplizierst mit der Ableitung des Exponenten.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "4*e^(4x)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$f(x)={e}^{-2x}$",
+     "image": null,
+     "solution": "$f'(x)=-2{e}^{-2x}$",
+     "hint": "Kettenregel: e hoch etwas bleibt, und du multiplizierst mit der Ableitung des Exponenten.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "-2*e^(-2x)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$f(x)=\\sin\\ (3x)$",
+     "image": null,
+     "solution": "$f'(x)=3\\cos (3x)$",
+     "hint": "sin wird zu cos, cos wird zu −sin. Innere Ableitung (die Zahl vor x) davor schreiben.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "3*cos(3x)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$f(x)=\\cos\\ (2x)$",
+     "image": null,
+     "solution": "$f'(x)=-2\\sin (2x)$",
+     "hint": "sin wird zu cos, cos wird zu −sin. Innere Ableitung (die Zahl vor x) davor schreiben.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "-2*sin(2x)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Berechne $f'(3)$ für $f(x)={x}^{3}-4x$.",
+     "image": null,
+     "solution": "$f'(x)=3{x}^{2}-4;\\ f'(3)=23$",
+     "hint": "Erst ableiten, dann den x-Wert in die Ableitung einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "3x^2-4",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       },
+       {
+        "kind": "num",
+        "label": "f'(3)",
+        "value": "23",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Berechne $f'(-1)$ für $f(x)=2{x}^{2}-x$.",
+     "image": null,
+     "solution": "$f'(x)=4x-1;\\ f'(-1)=-5$",
+     "hint": "Erst ableiten, dann den x-Wert in die Ableitung einsetzen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "4x-1",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       },
+       {
+        "kind": "num",
+        "label": "f'(-1)",
+        "value": "-5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Bestimme den Extrempunkt von $f(x)={x}^{2}-6x+5$.",
+     "image": null,
+     "solution": "$f'(x)=2x-6=0\\Rightarrow T(3\\ \\mid -4)$",
+     "hint": "Setze f′(x) = 0, löse nach x und setze x in f(x) ein, um y zu bekommen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "T",
+        "x": "3",
+        "y": "-4"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Bestimme den Extrempunkt von $f(x)={x}^{2}+2x-3$.",
+     "image": null,
+     "solution": "$f'(x)=2x+2=0\\Rightarrow T(-1\\ \\mid -4)$",
+     "hint": "Setze f′(x) = 0, löse nach x und setze x in f(x) ein, um y zu bekommen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "T",
+        "x": "-1",
+        "y": "-4"
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Ein Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für eine Zahl kleiner als 3?",
+     "image": null,
+     "solution": "$\\frac{1}{3}$",
+     "hint": "Laplace: P = Anzahl günstiger Ergebnisse : Anzahl aller Ergebnisse.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Ein Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für eine Zahl kleiner als 5?",
+     "image": null,
+     "solution": "$\\frac{2}{3}$",
+     "hint": "Laplace: P = Anzahl günstiger Ergebnisse : Anzahl aller Ergebnisse.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "2/3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Ein Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für eine 5 oder eine 6?",
+     "image": null,
+     "solution": "$\\frac{1}{3}$",
+     "hint": "Laplace: P = Anzahl günstiger Ergebnisse : Anzahl aller Ergebnisse.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "In einer Urne liegen 4 rote und 6 blaue Kugeln. Wie groß ist P(rot) bei einem Zug?",
+     "image": null,
+     "solution": "$\\frac{4}{10}=\\frac{2}{5}$",
+     "hint": "Laplace: P = Anzahl günstiger Ergebnisse : Anzahl aller Ergebnisse.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "2/5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "In einer Urne liegen 2 rote und 7 blaue Kugeln. Wie groß ist P(rot) bei einem Zug?",
+     "image": null,
+     "solution": "$\\frac{2}{9}=\\frac{2}{9}$",
+     "hint": "Laplace: P = Anzahl günstiger Ergebnisse : Anzahl aller Ergebnisse.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "2/9",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Urne mit 4 roten und 6 blauen Kugeln: Es wird zweimal mit Zurücklegen gezogen. Wie groß ist P(zweimal rot)?",
+     "image": null,
+     "solution": "$\\frac{2}{5}\\cdot \\frac{2}{5}=\\frac{4}{25}$",
+     "hint": "Pfadregel: Entlang eines Pfades im Baumdiagramm werden die Wahrscheinlichkeiten multipliziert.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "4/25",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Urne mit 2 roten und 3 blauen Kugeln: Es wird zweimal mit Zurücklegen gezogen. Wie groß ist P(zweimal rot)?",
+     "image": null,
+     "solution": "$\\frac{2}{5}\\cdot \\frac{2}{5}=\\frac{4}{25}$",
+     "hint": "Pfadregel: Entlang eines Pfades im Baumdiagramm werden die Wahrscheinlichkeiten multipliziert.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "4/25",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Urne mit 4 roten und 6 blauen Kugeln: Es wird zweimal ohne Zurücklegen gezogen. Wie groß ist P(zweimal rot)?",
+     "image": null,
+     "solution": "$\\frac{4}{10}\\cdot \\frac{3}{9}=\\frac{2}{15}$",
+     "hint": "Ohne Zurücklegen: Beim zweiten Zug ist eine Kugel weniger in der Urne (und eine rote weniger).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "2/15",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Urne mit 5 roten und 3 blauen Kugeln: Es wird zweimal ohne Zurücklegen gezogen. Wie groß ist P(zweimal rot)?",
+     "image": null,
+     "solution": "$\\frac{5}{8}\\cdot \\frac{4}{7}=\\frac{5}{14}$",
+     "hint": "Ohne Zurücklegen: Beim zweiten Zug ist eine Kugel weniger in der Urne (und eine rote weniger).",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5/14",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Ein Würfel wird 2-mal geworfen. Wie groß ist P(mindestens eine 6)? Runde auf drei Nachkommastellen.",
+     "image": null,
+     "solution": "$1-(\\frac{5}{6})^{2}\\approx 0,306$",
+     "hint": "„Mindestens eine“: Rechne mit dem Gegenereignis „keine 6“: P = 1 − (5/6)ⁿ.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "153/500",
+        "unit": "",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Ein Würfel wird 3-mal geworfen. Wie groß ist P(mindestens eine 6)? Runde auf drei Nachkommastellen.",
+     "image": null,
+     "solution": "$1-(\\frac{5}{6})^{3}\\approx 0,421$",
+     "hint": "„Mindestens eine“: Rechne mit dem Gegenereignis „keine 6“: P = 1 − (5/6)ⁿ.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "421/1000",
+        "unit": "",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Auf wie viele Arten können sich 5 Kinder in einer Reihe aufstellen?",
+     "image": null,
+     "solution": "$5!=120$",
+     "hint": "Für den ersten Platz gibt es 5 Möglichkeiten, für den zweiten 4 … – alles malnehmen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "120",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Drei Münzen werden geworfen. Wie groß ist P(dreimal Zahl)?",
+     "image": null,
+     "solution": "$\\frac{1}{2}\\cdot \\frac{1}{2}\\cdot \\frac{1}{2}=\\frac{1}{8}$",
+     "hint": "Jede Münze zeigt mit Wahrscheinlichkeit 1/2 Zahl. Pfadregel: malnehmen.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Wie viele dreistellige Zahlenschlösser-Codes (Ziffern 0–9) gibt es?",
+     "image": null,
+     "solution": "${10}^{3}=1000$",
+     "hint": "Jede der drei Stellen hat 10 Möglichkeiten: 10 · 10 · 10.",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1000",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  }
+ ]
+}

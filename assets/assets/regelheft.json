@@ -1,0 +1,2762 @@
+{
+ "chapters": [
+  {
+   "n": 1,
+   "label": "01",
+   "title": "Negative Zahlen",
+   "intro": "Lies Temperaturen, vergleiche Schulden und rechne mit Zahlen unter null.",
+   "subtopics": [
+    {
+     "code": "1.1",
+     "title": "Zahlenstrahl, Vergleichszeichen und Betrag",
+     "text": [
+      "Die Null liegt zwischen den positiven und den negativen Zahlen. Sie ist weder positiv noch negativ. Auf dem Zahlenstrahl wird jede Zahl größer, je weiter rechts sie liegt. Der Betrag ist der Abstand zur Null. Die senkrechten Striche in |−7| stehen für den Betrag. Ein Abstand ist nie negativ.",
+      "Lies < als „ist kleiner als“, > als „ist größer als“ und = als „ist gleich“. Stell dir das Zeichen wie ein Krokodilmaul vor. Das Krokodil will die größere Zahl fressen. Deshalb zeigt die offene Seite immer zur größeren Zahl und die Spitze zur kleineren. Für gleich große Zahlen nimmst du das Gleichheitszeichen."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k01_1.png",
+       "caption": "Die Öffnung zeigt in beiden Vergleichen zur größeren Zahl 5. Lies das Zeichen immer von links nach rechts."
+      },
+      {
+       "src": "assets/regelheft_images/k01_2.png",
+       "caption": "−7 liegt weiter links als −2. Die farbigen Markierungen zeigen beide Zahlen und die Null."
+      }
+     ],
+     "cautions": [
+      "Der Betrag von −7 ist größer als der von −2. Auf dem Zahlenstrahl liegt −7 trotzdem weiter links."
+     ],
+     "examples": [
+      {
+       "task": "Vergleiche −7 und −2 und gib beide Beträge an.",
+       "steps": [
+        "Markiere die Null. Beide Zahlen sind negativ und liegen links von null.",
+        "Zähle von null sieben Schritte nach links zu −7 und zwei zu −2.",
+        "−2 steht weiter rechts und ist größer. Die Öffnung zeigt zu −2. Du schreibst −7 < −2 oder −2 > −7.",
+        "Für die Beträge zählst du nur die Schritte zur Null. Also gilt |−7| = 7 und |−2| = 2."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "1.2",
+     "title": "Addieren und subtrahieren",
+     "text": [
+      "Beim Addieren gehst du für einen positiven Summanden nach rechts und für einen negativen nach links. Beim Subtrahieren addierst du die Gegenzahl. Die Gegenzahl zu −4 ist +4."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k01_3.png",
+       "caption": "Von −3 aus bedeuten fünf Schritte nach rechts +5. Du landest bei 2."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Morgens sind es −3 °C. Erst wird es 5 °C wärmer, dann 4 °C kälter.",
+       "steps": [
+        "Starte auf dem Zahlenstrahl bei −3.",
+        "Für +5 gehst du fünf Schritte nach rechts. Von −3 bis 0 sind es drei Schritte. Zwei bleiben übrig.",
+        "Du landest bei 2. Für den Temperaturabfall ziehst du 4 ab. Gehe von 2 aus vier nach links.",
+        "Du landest bei −2. Die Rechnung lautet (−3) + 5 − 4 = −2. Die Endtemperatur beträgt −2 °C."
+       ]
+      },
+      {
+       "task": "Berechne −3 − (−4).",
+       "steps": [
+        "Unterscheide das Rechenzeichen zwischen den Zahlen vom Vorzeichen der zweiten Zahl in der Klammer.",
+        "Beim Subtrahieren addierst du die Gegenzahl. Die Gegenzahl zu −4 ist +4.",
+        "Schreibe −3 + 4. Gehe von −3 drei Schritte nach rechts zur Null und einen Schritt weiter.",
+        "Du landest bei 1. Also gilt −3 − (−4) = 1."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "1.3",
+     "title": "Multiplizieren und dividieren",
+     "text": [
+      "Gleiche Vorzeichen ergeben beim Multiplizieren und Dividieren ein positives Ergebnis. Verschiedene Vorzeichen ergeben ein negatives Ergebnis. Ein Produkt mit dem Faktor 0 ist 0. Division durch 0 ist undefiniert."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Berechne (−18) ÷ (−6) und überprüfe das Ergebnis.",
+       "steps": [
+        "Betrachte zuerst nur die Beträge. Teile 18 durch 6 und erhalte 3.",
+        "Beide Ausgangszahlen sind negativ. Gleiche Vorzeichen geben bei der Division Plus.",
+        "Setze das Vorzeichen zum Ergebnis. (−18) ÷ (−6) = 3.",
+        "Mach die Umkehrprobe. 3 · (−6) = −18, weil die Vorzeichen bei dieser Multiplikation verschieden sind."
+       ]
+      },
+      {
+       "task": "Berechne (−4) · 3 und anschließend (−4) · (−3).",
+       "steps": [
+        "Nutze zunächst die Beträge. In beiden Fällen ist 4 · 3 = 12.",
+        "Im ersten Produkt treffen Minus und Plus aufeinander. Das Ergebnis ist −12.",
+        "Im zweiten Produkt treffen zwei Minuszeichen aufeinander. Das Ergebnis ist +12.",
+        "Prüfe durch Teilen durch −4. Aus −12 ÷ (−4) wird 3, aus 12 ÷ (−4) wird −3."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "1.4",
+     "title": "Rechenreihenfolge und Klammern",
+     "text": [
+      "Rechne zuerst in Klammern. Dann folgen Potenzen, danach Mal und Geteilt, zum Schluss Plus und Minus. Operationen derselben Stufe rechnest du von links nach rechts."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Prüfe bei einem Klammerquadrat, was genau zur Basis gehört. Ohne Klammer steht das Minus vor der Potenz."
+     ],
+     "examples": [
+      {
+       "task": "Berechne −2 + 3 · (2 − 6)².",
+       "steps": [
+        "Rechne in der Klammer. 2 − 6 = −4.",
+        "Quadriere das Ergebnis mit Vorzeichen. (−4)² = (−4) · (−4) = 16.",
+        "Multipliziere vor dem Addieren. 3 · 16 = 48.",
+        "Rechne zuletzt −2 + 48 = 46. Eine negative Zahl am Anfang macht das Ergebnis hier kleiner als 48."
+       ]
+      },
+      {
+       "task": "Vergleiche (−3)² und −3².",
+       "steps": [
+        "Im ersten Ausdruck gehört das Minus zur Basis. Erweitere das Quadrat zu (−3) · (−3).",
+        "Zwei negative Faktoren ergeben +9. Also gilt (−3)² = 9.",
+        "Im zweiten Ausdruck steht das Minus vor der Potenz. Rechne zuerst 3² = 9.",
+        "Setze das Minus vor die 9. Deshalb gilt −3² = −9."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Berechne −5 − (−8), (−2) · 7 und 18 ÷ 3 · 2.",
+    "steps": [
+     "Ersetze in der ersten Rechnung das Abziehen von −8 durch das Addieren von +8. −5 + 8 = 3.",
+     "Multipliziere in der zweiten Rechnung 2 mit 7. Verschiedene Vorzeichen ergeben −14.",
+     "Teile in der dritten Rechnung zuerst 18 durch 3. Das ergibt 6.",
+     "Multipliziere anschließend 6 mit 2. Die dritte Lösung ist 12."
+    ]
+   },
+   "bridge": "Vorzeichen helfen dir bei negativen Brüchen, Potenzen und Minusklammern.",
+   "links": [
+    "Brüche",
+    "Potenzen und Wurzeln",
+    "Terme und binomische Formeln"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "02",
+   "title": "Brüche",
+   "intro": "Teile ein Ganzes in gleich große Stücke und rechne mit den Anteilen.",
+   "subtopics": [
+    {
+     "code": "2.1",
+     "title": "Zähler, Nenner und gleichwertige Brüche",
+     "text": [
+      "Der Nenner gibt an, in wie viele gleich große Teile ein Ganzes geteilt wird. Der Zähler gibt an, wie viele Teile gemeint sind. Der Nenner darf nie 0 sein. Ist der Zähler größer als der Nenner, ist der positive Bruch größer als 1."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k02_4.png",
+       "caption": "Drei Viertel und sechs Achtel füllen denselben Anteil."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Deute 7/4 und schreibe den Bruch als gemischte Zahl.",
+       "steps": [
+        "Lies den Nenner 4. Je vier Viertel ergeben ein Ganzes.",
+        "Lies den Zähler 7. Du nimmst sieben dieser Viertelstücke.",
+        "Teile die Stücke in vier und drei auf. 7/4 = 4/4 + 3/4.",
+        "Ersetze 4/4 durch 1. Du erhältst 1 + 3/4, also ein Ganzes und drei Viertel."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "2.2",
+     "title": "Kürzen, erweitern und vergleichen",
+     "text": [
+      "Beim Erweitern multiplizierst du Zähler und Nenner mit derselben Zahl ungleich 0. Beim Kürzen teilst du beide durch einen gemeinsamen Teiler. Zum Vergleichen bringst du die Brüche auf denselben positiven Nenner. Dann entscheidet der Zähler."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Kürze 15/20 und vergleiche den Bruch mit 5/6.",
+       "steps": [
+        "Suche einen gemeinsamen Teiler von 15 und 20. Beide lassen sich durch 5 teilen.",
+        "Teile oben und unten durch 5. So wird aus 15/20 der Bruch 3/4.",
+        "Erweitere 3/4 mit 3 und 5/6 mit 2. Du erhältst 9/12 und 10/12.",
+        "Die Teilstücke sind jetzt gleich groß. 9 Stück sind weniger als 10. Also gilt 15/20 < 5/6."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "2.3",
+     "title": "Addieren und subtrahieren",
+     "text": [
+      "Erweitere zuerst auf einen gemeinsamen Nenner. Addiere oder subtrahiere die Zähler. Der gemeinsame Nenner bleibt stehen. Ein kleiner gemeinsamer Nenner hält die Rechnung übersichtlich."
+     ],
+     "formulas": [
+      [
+       "$\\frac{a}{c}\\ +\\ \\frac{b}{c}\\ =\\ \\frac{a\\ +\\ b}{c}$",
+       "$\\frac{a}{c}\\ -\\ \\frac{b}{c}\\ =\\ \\frac{a\\ -\\ b}{c}$"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Berechne 1/4 + 1/6 und 5/6 − 1/4.",
+       "steps": [
+        "Suche eine gemeinsame Teilgröße. 12 ist ein Vielfaches von 4 und 6.",
+        "Erweitere 1/4 zu 3/12, 1/6 zu 2/12 und 5/6 zu 10/12.",
+        "Addiere in der ersten Rechnung 3 + 2. Der gemeinsame Nenner bleibt 12. Das Ergebnis ist 5/12.",
+        "Subtrahiere in der zweiten Rechnung 10 − 3. Der Nenner bleibt wieder 12. Das Ergebnis ist 7/12."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "2.4",
+     "title": "Multiplizieren und dividieren",
+     "text": [
+      "Multipliziere Zähler mit Zähler und Nenner mit Nenner. Bei der Division drehst du den zweiten Bruch um und multiplizierst mit diesem Kehrwert. Der zweite Bruch muss von 0 verschieden sein."
+     ],
+     "formulas": [
+      [
+       "$\\frac{a}{b}\\ \\cdot \\ \\frac{c}{d}\\ =\\ \\frac{a\\ \\cdot \\ c}{b\\ \\cdot \\ d}$",
+       "$\\frac{a}{b}\\ \\div \\ \\frac{c}{d}\\ =\\ \\frac{a}{b}\\ \\cdot \\ \\frac{d}{c}$"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Kürzen funktioniert bei gemeinsamen Faktoren. In einem Zähler wie x + 3 kannst du die 3 allein nicht gegen den Nenner kürzen."
+     ],
+     "examples": [
+      {
+       "task": "Berechne 3/4 ÷ 2/5 und prüfe durch Multiplizieren.",
+       "steps": [
+        "Drehe den zweiten Bruch um. Der Kehrwert zu 2/5 ist 5/2.",
+        "Ersetze die Division durch die Multiplikation 3/4 · 5/2.",
+        "Multipliziere die Zähler und die Nenner. Oben steht 3 · 5 = 15, unten 4 · 2 = 8. Das ergibt 15/8.",
+        "Mach die Umkehrprobe. 15/8 · 2/5 = 30/40 = 3/4. Die Ausgangszahl stimmt."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "2.5",
+     "title": "Brüche und Dezimalzahlen",
+     "text": [
+      "Der Bruchstrich bedeutet „geteilt durch“. Teile den Zähler durch den Nenner. Manche Ergebnisse enden, andere wiederholen sich. Bei einer endlichen Dezimalzahl hilft der Stellenwert beim Rückweg zum Bruch."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Schreibe 3/8 als Dezimalzahl und 0,45 als gekürzten Bruch.",
+       "steps": [
+        "Lies 3/8 als 3 geteilt durch 8. Weil 3 kleiner als 8 ist, beginnt das Ergebnis mit 0 Komma.",
+        "Teile schriftlich oder im Taschenrechner. 3 ÷ 8 = 0,375.",
+        "Lies bei 0,45 die zwei Nachkommastellen als 45 Hundertstel. Schreibe 45/100.",
+        "Kürze Zähler und Nenner durch 5. Du erhältst 9/20."
+       ]
+      },
+      {
+       "task": "Berechne 3 ÷ 8 schriftlich ohne Taschenrechner.",
+       "steps": [
+        "8 passt nullmal in 3. Schreibe 0, und rechne mit 30 Zehnteln weiter.",
+        "8 passt dreimal in 30. Schreibe als erste Nachkommastelle 3. Es bleibt der Rest 6.",
+        "Hole eine Null herunter. 60 ÷ 8 ergibt 7 mit Rest 4. Die zweite Nachkommastelle ist 7.",
+        "Hole erneut eine Null herunter. 40 ÷ 8 = 5 ohne Rest. Die letzte Nachkommastelle ist 5.",
+        "Lies das Ergebnis 0,375. Probe. 0,375 · 8 = 3."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "2.6",
+     "title": "Bruchteil und Ganzes",
+     "text": [
+      "Für den Bruchteil multiplizierst du das Ganze mit dem Bruch. Kennst du den Bruchteil und suchst das Ganze, teilst du durch den Anteil, sofern er ungleich 0 ist."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Berechne drei Fünftel von 20 kg und finde danach vom Anteil zurück zum Ganzen.",
+       "steps": [
+        "Ein Fünftel von 20 kg sind 20 kg ÷ 5 = 4 kg.",
+        "Drei Fünftel sind drei solche Portionen. Multipliziere 3 · 4 kg = 12 kg.",
+        "Rechne rückwärts. Sind drei Fünftel 12 kg, dann ist ein Fünftel 12 kg ÷ 3 = 4 kg.",
+        "Für das Ganze brauchst du fünf Fünftel. Multipliziere 5 · 4 kg = 20 kg."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Berechne 1/2 − 1/6 und 3/5 ÷ 9/10.",
+    "steps": [
+     "Erweitere 1/2 zu 3/6. Jetzt sind die Nenner gleich.",
+     "Subtrahiere die Zähler. 3/6 − 1/6 = 2/6 = 1/3.",
+     "Drehe für die Division den zweiten Bruch um. Aus 3/5 ÷ 9/10 wird 3/5 · 10/9.",
+     "Multipliziere und kürze. 30/45 = 2/3."
+    ]
+   },
+   "bridge": "Brüche beschreiben Anteile, etwa in Prozentaufgaben und bei Wahrscheinlichkeiten.",
+   "links": [
+    "Negative Zahlen",
+    "Prozentrechnung",
+    "Wahrscheinlichkeit"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "03",
+   "title": "Prozentrechnung",
+   "intro": "Erkenne das Ganze, den Anteil und die Prozentangabe in einer Aufgabe.",
+   "subtopics": [
+    {
+     "code": "3.1",
+     "title": "Prozent als Anteil von hundert",
+     "text": [
+      "15 % bedeutet 15 von 100. Als Bruch sind das 15/100, als Dezimalzahl 0,15. Zum Umrechnen von einer Dezimalzahl in Prozent multiplizierst du die Zahl mit 100 und ergänzt das Prozentzeichen."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Wandle 0,375 in Prozent und in einen gekürzten Bruch um.",
+       "steps": [
+        "Für die Prozentzahl multiplizierst du 0,375 mit 100. Das ergibt 37,5.",
+        "Ergänze das Prozentzeichen. 0,375 entspricht 37,5 %.",
+        "Lies 0,375 als 375 Tausendstel. Schreibe 375/1000.",
+        "Teile Zähler und Nenner durch 125. Du erhältst 3/8. Alle drei Schreibweisen bezeichnen denselben Anteil."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "3.2",
+     "title": "Grundwert, Prozentwert und Prozentsatz",
+     "text": [
+      "Der Grundwert G ist das Ganze und entspricht 100 %. Der Prozentwert W ist der gesuchte oder gegebene Teil in derselben Einheit wie G. Der Prozentsatz p % ist der Anteil. In der Pyramide rechnest du mit p % als Dezimalzahl. Bei 15 % ist p % = 0,15."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Bestimme bei „12 von 80 Tickets sind Schülerkarten“ die drei Größen.",
+       "steps": [
+        "Frage, worauf sich der Anteil bezieht. Insgesamt gibt es 80 Tickets. Also ist G = 80 Tickets.",
+        "Markiere, welcher Teil gezählt wird. W = 12 Tickets.",
+        "Teile W durch G. Der Anteil ist p % = 12 ÷ 80 = 0,15.",
+        "Wandle in Prozent um. 0,15 · 100 = 15. Der Prozentsatz beträgt 15 %."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "3.3",
+     "title": "Prozentpyramide und die drei Grundaufgaben",
+     "text": [
+      "Decke die gesuchte Größe ab. Ist W verdeckt, multiplizierst du G und p %. Ist eine Größe unten verdeckt, teilst du W durch die andere Größe unten. Für eine Division muss der jeweilige Nenner von null verschieden sein."
+     ],
+     "formulas": [
+      [
+       "$W\\ =\\ G\\ \\cdot \\ p\\,\\%$",
+       "$G\\ =\\ \\frac{W}{p\\,\\%}$",
+       "$p\\,\\%\\ =\\ \\frac{W}{G}$"
+      ]
+     ],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k03_5.png",
+       "caption": "W steht über G und p %. Für die Rechnung setzt du zum Beispiel 0,15 für 15 % ein."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Finde W, wenn G = 80 € und p = 15 gegeben sind.",
+       "steps": [
+        "Markiere das Ganze G = 80 €.",
+        "Wandle 15 % in den Dezimalwert p % = 0,15 um.",
+        "Decke W in der Pyramide ab. Übrig bleiben G und p % nebeneinander. Du multiplizierst.",
+        "Rechne W = 80 € · 0,15 = 12 €. Der Prozentwert hat dieselbe Einheit wie der Grundwert."
+       ]
+      },
+      {
+       "task": "Finde G, wenn 12 € genau 15 % sind.",
+       "steps": [
+        "Schreibe W = 12 € und p % = 0,15 auf.",
+        "Decke G unten ab. Über dem verbliebenen p % steht W. Du teilst W durch p %.",
+        "Rechne G = 12 € ÷ 0,15 = 80 €.",
+        "Prüfe durch Rückrechnung. 0,15 · 80 € = 12 €."
+       ]
+      },
+      {
+       "task": "Finde den Prozentsatz für 12 € von insgesamt 80 €.",
+       "steps": [
+        "Schreibe W = 12 € und G = 80 € auf.",
+        "Decke p % unten ab. Über dem verbliebenen G steht W. Du teilst W durch G.",
+        "Rechne p % = 12 ÷ 80 = 0,15. Die Einheit Euro kürzt sich heraus.",
+        "Wandle 0,15 in Prozent um. 0,15 · 100 = 15, also 15 %."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "3.4",
+     "title": "Rabatt, Erhöhung und ursprünglicher Wert",
+     "text": [
+      "Multipliziere bei einer Änderung um p % mit dem Änderungsfaktor 1 + p % oder 1 − p %. Beim Rückwärtsrechnen teilst du durch den Änderungsfaktor, wenn er ungleich 0 ist."
+     ],
+     "formulas": [
+      [
+       "Neuer Wert = alter Wert · (1 + p %) bei Erhöhung"
+      ],
+      [
+       "Neuer Wert = alter Wert · (1 − p %) bei Rabatt"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Ein Pulli kostet 80 €. Berechne den Preis nach 25 % Rabatt und prüfe den Ausgangspreis.",
+       "steps": [
+        "Ziehe 25 % von 100 % ab. Es bleiben 75 % des ursprünglichen Preises.",
+        "Schreibe 75 % als Änderungsfaktor 0,75.",
+        "Multipliziere 80 € · 0,75 = 60 €. Das ist der reduzierte Preis.",
+        "Teile zum Rückwärtsrechnen 60 € durch 0,75. Du erhältst wieder 80 €. Bei einer Erhöhung würdest du mit einem Faktor größer als 1 rechnen."
+       ]
+      },
+      {
+       "task": "Ein Ticket für 40 € wird um 15 % teurer. Wie hoch ist der neue Preis?",
+       "steps": [
+        "Die alte Preishöhe entspricht 100 %. Addiere 15 % zu 115 %.",
+        "Schreibe 115 % als 1,15.",
+        "Multipliziere 40 € · 1,15 = 46 €.",
+        "Prüfe über den Aufschlag. 15 % von 40 € sind 6 €. Mit dem alten Preis ergibt das 46 €."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "3.5",
+     "title": "Mehrere Änderungen und Prozentpunkte",
+     "text": [
+      "Bei mehreren Änderungen multiplizierst du die Änderungsfaktoren. Jede Änderung bezieht sich auf den Wert direkt davor. Prozentpunkte sind der Unterschied zwischen zwei Prozentangaben."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "20 % Rabatt und anschließend 20 % Aufschlag heben sich wegen der verschiedenen Grundwerte nicht auf."
+     ],
+     "examples": [
+      {
+       "task": "100 € werden erst um 20 % reduziert und danach um 20 % erhöht.",
+       "steps": [
+        "Bilde den Rabattfaktor 1 − 0,20 = 0,80.",
+        "Berechne den neuen Preis. 100 € · 0,80 = 80 €.",
+        "Für die Erhöhung gilt der Faktor 1,20. Wende ihn auf 80 € an. 80 € · 1,20 = 96 €.",
+        "Vergleiche mit 100 €. Der Endpreis liegt um 4 € und damit um 4 % unter dem Startpreis."
+       ]
+      },
+      {
+       "task": "Eine Quote steigt von 20 % auf 25 %. Gib beide Arten der Änderung an.",
+       "steps": [
+        "Schreibe Startquote 20 % und Endquote 25 % nebeneinander.",
+        "Ziehe für den Abstand der Quoten 25 − 20 = 5 ab. Das sind 5 Prozentpunkte.",
+        "Teile für die relative Änderung den Unterschied 5 durch den Ausgangswert 20. Du erhältst 0,25.",
+        "Wandle 0,25 in 25 % um. Die Quote ist um 25 % gestiegen."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Nach 20 % Rabatt kostet ein Spiel 36 €. Wie hoch war der Originalpreis?",
+    "steps": [
+     "Ziehe 20 % von 100 % ab. 80 % des alten Preises bleiben.",
+     "Schreibe 80 % als 0,80.",
+     "Teile den Endpreis durch den Änderungsfaktor. 36 € ÷ 0,80 = 45 €.",
+     "Prüfe 0,80 · 45 € = 36 €. Der Originalpreis betrug 45 €."
+    ]
+   },
+   "bridge": "Beim Rückwärtsrechnen mit Prozent kannst du eine Gleichung aufstellen.",
+   "links": [
+    "Brüche",
+    "Gleichungen",
+    "Wahrscheinlichkeit"
+   ]
+  },
+  {
+   "n": 4,
+   "label": "04",
+   "title": "Potenzen und Wurzeln",
+   "intro": "Schreibe wiederholtes Multiplizieren kurz und mache das Quadrieren rückgängig.",
+   "subtopics": [
+    {
+     "code": "4.1",
+     "title": "Basis, Exponent und Vorzeichen",
+     "text": [
+      "Die Basis wird mit sich selbst multipliziert. Ein positiver ganzzahliger Exponent zählt, wie oft die Basis als Faktor vorkommt. Die zweite Potenz heißt Quadrat, die dritte Kubik."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Bei negativer Basis gehören die Klammern zur Schreibweise. Gerade Exponenten ergeben dann ein positives, ungerade ein negatives Ergebnis."
+     ],
+     "examples": [
+      {
+       "task": "Berechne (−2)³ und erkläre den Unterschied zu (−2)⁴.",
+       "steps": [
+        "Lies die Basis als −2. Die Klammer nimmt das Minus in die Potenz auf.",
+        "Der Exponent 3 verlangt drei gleiche Faktoren. Schreibe (−2) · (−2) · (−2).",
+        "Multipliziere zuerst zwei Faktoren zu 4 und dann mit −2. Du erhältst −8.",
+        "Für (−2)⁴ kommt ein weiterer Faktor −2 hinzu. Also gilt (−8) · (−2) = 16."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "4.2",
+     "title": "Potenzgesetze",
+     "text": [
+      "Bei gleicher Basis addierst du beim Multiplizieren die Exponenten und subtrahierst sie beim Dividieren. Beim Potenzieren einer Potenz multiplizierst du die Exponenten. Bei gleichem Exponenten kannst du die Basen zuerst multiplizieren. Bei der Division durch eine Potenz der Basis a und bei a mit negativer Hochzahl muss a von 0 verschieden sein."
+     ],
+     "formulas": [
+      [
+       "aᵐ · aⁿ = aᵐ⁺ⁿ",
+       "aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+       "(aᵐ)ⁿ = aᵐ·ⁿ",
+       "(ab)ⁿ = aⁿbⁿ"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Bei einer Summe wie 2³ + 2⁴ kannst du das Potenzgesetz für Produkte nicht einsetzen."
+     ],
+     "examples": [
+      {
+       "task": "Vereinfache (2³ · 2⁴)² ÷ 2⁵.",
+       "steps": [
+        "Fasse das Produkt in der Klammer zusammen. Gleiche Basis bedeutet 2³ · 2⁴ = 2⁷.",
+        "Quadriere die Potenz. Die Exponenten werden multipliziert. (2⁷)² = 2¹⁴.",
+        "Teile durch 2⁵. Subtrahiere die Exponenten. 2¹⁴ ÷ 2⁵ = 2⁹.",
+        "Berechne oder prüfe 2⁹ = 512. Alle Potenzen hatten dieselbe Basis 2."
+       ]
+      },
+      {
+       "task": "Berechne 2³ · 5³ mit dem Gesetz für gleiche Exponenten.",
+       "steps": [
+        "Prüfe die Exponenten. Beide sind 3, während die Basen verschieden sind.",
+        "Nutze aⁿbⁿ = (ab)ⁿ. Du erhältst (2 · 5)³.",
+        "Berechne zuerst in der Klammer. Daraus wird 10³.",
+        "10³ = 1000. Zur Probe ergeben auch 8 · 125 denselben Wert."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "4.3",
+     "title": "Zehnerpotenzen mit null und negativen Exponenten",
+     "text": [
+      "Für a ≠ 0 gilt a⁰ = 1. Eine negative Hochzahl führt zum Kehrwert der entsprechenden positiven Potenz. In wissenschaftlicher Schreibweise steht bei positiven Zahlen vor der Zehnerpotenz eine Zahl von 1 bis unter 10."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Schreibe 0,00056 mit einer Zehnerpotenz.",
+       "steps": [
+        "Die Zahl vor der Zehnerpotenz soll zwischen 1 und 10 liegen. Verschiebe das Komma nach rechts bis zu 5,6.",
+        "Zähle die Stellen. Du hast das Komma vier Stellen nach rechts verschoben.",
+        "Gleiche die Vergrößerung durch Teilen durch 10⁴ aus. 1/10⁴ = 10⁻⁴.",
+        "Schreibe 5,6 · 10⁻⁴ und prüfe durch 5,6 ÷ 10 000. Das ergibt 0,00056."
+       ]
+      },
+      {
+       "task": "Berechne 10⁰ und 10⁻³.",
+       "steps": [
+        "Beginne bei 10³ = 1000. Wenn die Hochzahl um eins sinkt, teilst du durch 10.",
+        "Weiter geht es mit 10² = 100 und 10¹ = 10.",
+        "Teile noch einmal durch 10. Das ergibt 10⁰ = 1.",
+        "Drei weitere Teilungen durch 10 führen zu 10⁻³ = 1/1000 = 0,001."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "4.4",
+     "title": "Quadratwurzel und Wurzelgleichungen der Form x² = a",
+     "text": [
+      "Die Quadratwurzel aus a ist die nichtnegative Zahl, deren Quadrat a ergibt. In den reellen Zahlen muss a mindestens 0 sein. Die Gleichung x² = a hat für a > 0 zwei Lösungen, für a = 0 eine und für a < 0 keine reelle Lösung."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k04_6.png",
+       "caption": "Ein Quadrat mit Fläche 49 cm² hat die Seitenlänge 7 cm."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Bestimme √49 und alle Lösungen von x² = 49.",
+       "steps": [
+        "Suche eine nichtnegative Zahl, deren Quadrat 49 ergibt. 7 · 7 = 49.",
+        "Deshalb gilt √49 = 7. Das Wurzelzeichen liefert hier genau den positiven Wert.",
+        "Prüfe für die Gleichung auch −7. (−7) · (−7) ergibt ebenfalls 49.",
+        "Notiere die beiden Lösungen x = 7 und x = −7. Die Wurzel selbst hat weiterhin den Wert 7."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "4.5",
+     "title": "Wurzeln vereinfachen und Kubikwurzeln",
+     "text": [
+      "Bei nichtnegativen Zahlen darfst du unter einer Quadratwurzel Produkte in einzelne Wurzeln zerlegen. Die dritte Wurzel macht die dritte Potenz rückgängig und ist auch für negative Zahlen definiert."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Eine Wurzel aus einer Summe lässt sich nicht entsprechend in zwei Wurzeln aufteilen. Zum Beispiel ist √(9 + 16) = 5, während √9 + √16 = 7 ist."
+     ],
+     "examples": [
+      {
+       "task": "Vereinfache √72 und bestimme ∛(−8).",
+       "steps": [
+        "Zerlege 72 in 36 · 2. Wähle 36, weil die Quadratwurzel daraus eine ganze Zahl ist.",
+        "Zerlege das Produkt unter der Wurzel. √72 = √36 · √2.",
+        "Ersetze √36 durch 6. Der vereinfachte Ausdruck ist 6√2.",
+        "Für die Kubikwurzel suche eine Zahl, die dreimal als Faktor −8 ergibt. (−2) · (−2) · (−2) = −8, also ∛(−8) = −2."
+       ]
+      },
+      {
+       "task": "Bestimme die Kubikwurzel ∛(−27).",
+       "steps": [
+        "Frage, welche Zahl mit sich selbst und noch einmal mit sich selbst multipliziert −27 ergibt.",
+        "Nutze zunächst den Betrag. 3 · 3 · 3 = 27. Der Betrag der gesuchten Zahl ist 3.",
+        "Drei negative Faktoren ergeben ein negatives Produkt. Wähle deshalb die Zahl −3.",
+        "Prüfe (−3) · (−3) · (−3) = 9 · (−3) = −27. Also gilt ∛(−27) = −3."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Berechne 2⁻³, vereinfache √72 und löse x² = 64.",
+    "steps": [
+     "Schreibe die negative Hochzahl als Kehrwert. 2⁻³ = 1/2³ = 1/8.",
+     "Zerlege 72 in 36 · 2. Daher gilt √72 = 6√2.",
+     "Bestimme die Quadratwurzel √64 = 8.",
+     "Berücksichtige beide Vorzeichen bei der Gleichung. 8² und (−8)² sind 64. Also gilt x = ±8."
+    ]
+   },
+   "bridge": "Wurzeln liefern Seitenlängen bei Pythagoras und Lösungen quadratischer Gleichungen.",
+   "links": [
+    "Negative Zahlen",
+    "Terme und binomische Formeln",
+    "Quadratische Gleichungen",
+    "Satz des Pythagoras",
+    "Körperberechnung",
+    "Ableitungen"
+   ]
+  },
+  {
+   "n": 5,
+   "label": "05",
+   "title": "Terme und binomische Formeln",
+   "intro": "Schreibe Rechenvorschriften mit Buchstaben und forme sie um.",
+   "subtopics": [
+    {
+     "code": "5.1",
+     "title": "Terme, Variablen und Einsetzen",
+     "text": [
+      "Ein Term ist ein Rechenausdruck, zum Beispiel 3x + 2. Die Variable x kann für verschiedene Zahlen stehen. 3x ist die Kurzform für 3 · x. Setze negative Zahlen in Klammern ein."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Eine Bestellung kostet 3x + 2 Euro. Berechne den Preis für vier Eintrittskarten.",
+       "steps": [
+        "Erkenne x als die Zahl der Karten. Die 3 gibt den Preis pro Karte an.",
+        "Setze 4 anstelle von x ein. Es ergibt sich 3 · 4 + 2.",
+        "Berechne zuerst 3 · 4 = 12 und addiere die feste Gebühr 2.",
+        "Die Bestellung kostet 14 €. Für jede weitere Karte kämen 3 € dazu."
+       ]
+      },
+      {
+       "task": "Setze x = −2 in 3x + 2 ein.",
+       "steps": [
+        "Markiere die Stelle mit x. In 3x ist die 3 ein Faktor vor x.",
+        "Ersetze x durch (−2). Der Term wird zu 3 · (−2) + 2.",
+        "Multipliziere vor dem Addieren. 3 · (−2) = −6.",
+        "Addiere 2. Der Wert des Terms ist −4."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "5.2",
+     "title": "Gleichartige Terme zusammenfassen",
+     "text": [
+      "Terme sind gleichartig, wenn ihr Buchstabenteil mit allen Hochzahlen übereinstimmt. Dann kannst du die Zahlenfaktoren zusammenfassen."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Vereinfache 4x² + 3x − x² + 2x.",
+       "steps": [
+        "Markiere die beiden x²-Terme. Ihre Zahlenfaktoren lauten 4 und −1.",
+        "Rechne 4 − 1 = 3 und behalte x². Das ergibt 3x².",
+        "Markiere die x-Terme. Addiere 3 + 2 = 5 und behalte x.",
+        "Schreibe 3x² + 5x. Die Buchstabenteile x² und x bleiben getrennt."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "5.3",
+     "title": "Ausmultiplizieren, Minusklammer und Ausklammern",
+     "text": [
+      "Multipliziere einen Faktor vor einer Klammer mit jedem Summanden. Ein Minus vor der Klammer wirkt wie der Faktor −1. Beim Ausklammern ziehst du einen gemeinsamen Faktor vor die Klammer. Bei zwei Klammern multiplizierst du jeden Summanden der ersten mit jedem der zweiten."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Vereinfache 3(x + 4) − (2x − 5) und klammere in 6x + 9 einen gemeinsamen Faktor aus.",
+       "steps": [
+        "Multipliziere die 3 mit beiden Summanden. Die erste Klammer wird zu 3x + 12.",
+        "Verteile −1 auf beide Summanden in der zweiten Klammer. Sie wird zu −2x + 5.",
+        "Fasse x-Terme und Zahlen zusammen. 3x + 12 − 2x + 5 = x + 17.",
+        "Beim zweiten Term teilen sich 6 und 9 den Faktor 3. Schreibe 6x + 9 = 3(2x + 3) und prüfe durch Verteilen."
+       ]
+      },
+      {
+       "task": "Multipliziere (x + 2)(x + 4) aus.",
+       "steps": [
+        "Multipliziere x aus der ersten Klammer mit x und mit 4. Du erhältst x² und 4x.",
+        "Multipliziere 2 aus der ersten Klammer mit x und mit 4. Du erhältst 2x und 8.",
+        "Schreibe alle vier Teile zusammen. Es steht x² + 4x + 2x + 8.",
+        "Fasse 4x und 2x zu 6x zusammen. Das Ergebnis ist x² + 6x + 8."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "5.4",
+     "title": "Die drei binomischen Formeln",
+     "text": [
+      "Die ersten zwei Formeln helfen beim Quadrieren einer Klammer. Die dritte passt zu zwei Klammern mit denselben Termen, einmal mit Plus und einmal mit Minus."
+     ],
+     "formulas": [
+      [
+       "(a + b)² = a² + 2ab + b²"
+      ],
+      [
+       "(a − b)² = a² − 2ab + b²"
+      ],
+      [
+       "(a + b)(a − b) = a² − b²"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Entscheide, welche binomischen Formeln zu (x − 3)² und (x + 3)(x − 3) passen.",
+       "steps": [
+        "In beiden Ausdrücken ist a = x und b = 3.",
+        "Das Quadrat einer Differenz nutzt die zweite Formel. Schreibe x² − 2 · x · 3 + 3².",
+        "Berechne beide Teile. Das erste Ergebnis lautet x² − 6x + 9.",
+        "Bei den entgegengesetzten Vorzeichen in zwei Klammern passt Formel 3. Das Ergebnis ist x² − 3² = x² − 9."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "5.5",
+     "title": "Das Viereck zur ersten binomischen Formel",
+     "text": [
+      "Die Seitenlänge a + b ergibt die Gesamtfläche (a + b)². Das Bild zerlegt das große Quadrat in zwei Quadrate und zwei gleich große Rechtecke. Jedes Rechteck trägt ab zur Summe bei."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k05_7.png",
+       "caption": "Flächenmodell nach Anhang 2. Die vier Teilflächen ergeben a² + 2ab + b²."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Nutze das Viereck für (4 + 2)².",
+       "steps": [
+        "Lies a = 4 und b = 2. Jede Außenseite ist dann 6 Einheiten lang.",
+        "Berechne die beiden Quadratflächen. a² = 16 und b² = 4.",
+        "Berechne beide Rechteckflächen. Jedes Rechteck hat 4 · 2 = 8 Flächeneinheiten.",
+        "Addiere 16 + 8 + 8 + 4 = 36. Prüfe mit der Gesamtfläche 6² = 36."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "5.6",
+     "title": "Formeln vorwärts und rückwärts anwenden",
+     "text": [
+      "Du kannst die Klammern ausrechnen oder eine passende Summe wieder in Klammern schreiben. Prüfe dafür die Quadrate und den doppelten Mischterm."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Schreibe x² + 8x + 16 als Klammerquadrat.",
+       "steps": [
+        "Erkenne x² als erstes Quadrat. Dazu passt a = x.",
+        "Die 16 ist 4². Prüfe b = 4.",
+        "Berechne den Mischterm 2 · x · 4 = 8x. Er stimmt mit dem Mittelteil überein.",
+        "Schreibe die erste Formel rückwärts. x² + 8x + 16 = (x + 4)²."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Multipliziere (2x + 3)² aus.",
+    "steps": [
+     "Setze a = 2x und b = 3 in die erste binomische Formel ein.",
+     "Das erste Quadrat ist (2x)² = 4x².",
+     "Der Mischterm ist 2 · 2x · 3 = 12x. Das zweite Quadrat ist 3² = 9.",
+     "Schreibe alle Teile zusammen. Das Ergebnis lautet 4x² + 12x + 9."
+    ]
+   },
+   "bridge": "Binomische Formeln helfen beim quadratischen Ergänzen. Ausklammern bereitet die Nullproduktregel vor.",
+   "links": [
+    "Potenzen und Wurzeln",
+    "Gleichungen",
+    "Quadratische Gleichungen"
+   ]
+  },
+  {
+   "n": 6,
+   "label": "06",
+   "title": "Gleichungen",
+   "intro": "Finde den Wert, der beide Seiten einer Gleichung gleich macht.",
+   "subtopics": [
+    {
+     "code": "6.1",
+     "title": "Gleichheitszeichen, Lösung und Waagemodell",
+     "text": [
+      "Eine Gleichung behauptet, dass zwei Terme denselben Wert haben. Eine Lösung ist eine Zahl, die diese Aussage wahr macht. Stell dir beide Seiten wie die Schalen einer Waage vor. Jede Box mit x hat dasselbe unbekannte Gewicht. Jede Box mit 1 steht für eine Einheit. Die Waage zeigt, was „gleich“ bedeutet. Links und rechts liegt gleich viel Gewicht."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k06_8.png",
+       "caption": "Wenn auf beiden Seiten je zwei gleiche Einheiten wegfallen, bleiben 2x = 6."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Prüfe mit dem Waagemodell, ob x = 3 zu 2x + 2 = 8 passt.",
+       "steps": [
+        "Links stehen zwei gleiche x-Gewichte und zwei Einheitsgewichte. Rechts stehen acht Einheitsgewichte.",
+        "Bei x = 3 ersetzt du jedes x-Gewicht durch drei Einheitsgewichte.",
+        "Zähle links 3 + 3 + 2 = 8 Einheitsgewichte. Rechts stehen weiterhin 8.",
+        "Beide Seiten ergeben gleich viel. Die Waage bleibt im Gleichgewicht und x = 3 ist eine Lösung."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "6.2",
+     "title": "Äquivalenzumformungen und Probe",
+     "text": [
+      "Bei einer Äquivalenzumformung ändert sich die Schreibweise, aber dieselben x-Werte lösen die Gleichung. Du darfst auf beiden Seiten denselben Term addieren oder subtrahieren. Du darfst beide Seiten mit derselben Zahl ungleich 0 multiplizieren oder durch sie teilen. Der Rechenschritt lässt sich umkehren. Genau deshalb bleibt die Lösungsmenge gleich.",
+      "Der Strich am Zeilenende zeigt, was du auf beiden Seiten tust. Bei „| −2“ nimmst du aus beiden Waagschalen zwei Einheiten weg. Bei „| ÷2“ teilst du auf jeder Seite in zwei gleich schwere Gruppen und vergleichst je eine Gruppe. Setze x am Ende in die Ausgangsgleichung ein."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k06_9.png",
+       "caption": "Links und rechts gehen dieselben Schritte vor sich. Die durchgestrichenen Einheiten werden entfernt."
+      }
+     ],
+     "cautions": [
+      "Wenn du nur links 2 abziehst, änderst du die Gleichheit. Beim Multiplizieren mit 0 entsteht immer 0 = 0. Aus dieser Zeile lässt sich die Ausgangsgleichung nicht zurückgewinnen."
+     ],
+     "examples": [
+      {
+       "task": "Löse 2x + 2 = 8 und erkläre, was mit beiden Waagschalen passiert.",
+       "steps": [
+        "Schreibe 2x + 2 = 8. Das Gleichheitszeichen sagt, dass beide Schalen gleich schwer sind.",
+        "Nimm auf beiden Seiten zwei Einheiten weg. Links bleibt 2x und rechts bleiben 8 − 2 = 6. Die neue Gleichung lautet 2x = 6.",
+        "Teile beide Seiten in zwei gleich große Gruppen. Links steckt in jeder Gruppe ein x, rechts sind es 6 ÷ 2 = 3 Einheiten. Also gilt x = 3.",
+        "Rechne in der Ausgangsgleichung nach. 2 · 3 + 2 = 8. Beide Seiten stimmen überein."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "6.3",
+     "title": "Klammern und x auf beiden Seiten",
+     "text": [
+      "Löse die Klammern auf und fasse auf jeder Seite zusammen. Bringe dann die x-Terme auf eine Seite und die übrigen Zahlen auf die andere."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Löse 3(x − 2) = x + 4.",
+       "steps": [
+        "Verteile die 3 auf x und −2. Die Gleichung wird zu 3x − 6 = x + 4.",
+        "Ziehe auf beiden Seiten x ab. Du erhältst 2x − 6 = 4.",
+        "Addiere auf beiden Seiten 6. Es gilt 2x = 10. Teile durch 2 und erhalte x = 5.",
+        "Prüfe links 3(5 − 2) = 9 und rechts 5 + 4 = 9. Die Lösung stimmt."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "6.4",
+     "title": "Gleichungen mit Zahlenbrüchen",
+     "text": [
+      "Multipliziere beide Seiten mit einem gemeinsamen Vielfachen der Nenner. So fallen die Zahlenbrüche weg. Wenn mehrere Summanden vorkommen, multiplizierst du jeden davon."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Löse x/3 + 1/2 = 5/6.",
+       "steps": [
+        "Suche das kleinste gemeinsame Vielfache der Nenner 3, 2 und 6. Es ist 6.",
+        "Multipliziere jeden Summanden und die rechte Seite mit 6. Links entstehen 2x und 3, rechts entsteht 5.",
+        "Ziehe von 2x + 3 = 5 auf beiden Seiten 3 ab. Teile 2x = 2 dann durch 2. Die Lösung ist x = 1.",
+        "Setze 1 ein. 1/3 + 1/2 = 2/6 + 3/6 = 5/6. Die Probe stimmt."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "6.5",
+     "title": "Keine oder unendlich viele Lösungen",
+     "text": [
+      "Manchmal fallen alle x-Terme weg. Bleibt eine wahre Aussage, ist jede Zahl im erlaubten Zahlenbereich eine Lösung. Bleibt eine falsche Aussage, gibt es keine Lösung."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Vergleiche 2(x + 1) = 2x + 2 mit 2(x + 1) = 2x + 3.",
+       "steps": [
+        "Multipliziere in beiden Gleichungen links aus. Die linke Seite wird jeweils zu 2x + 2.",
+        "Ziehe in beiden Gleichungen auf jeder Seite 2x ab. Übrig bleiben 2 = 2 und 2 = 3.",
+        "Die Aussage 2 = 2 gilt für jedes reelle x. Die erste Gleichung hat unendlich viele Lösungen.",
+        "Die Aussage 2 = 3 ist falsch. Für die zweite Gleichung gibt es keine Lösung."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "6.6",
+     "title": "Sachaufgaben und Formeln umstellen",
+     "text": [
+      "Sag zuerst, wofür x steht. Übersetze die Bedingung, rechne und prüfe das Ergebnis im Kontext. Beim Umstellen einer Formel gehen die gleichen Schritte auch mit Buchstaben."
+     ],
+     "formulas": [
+      [
+       "$A\\ =\\ a\\ \\cdot \\ b\\ \\Rightarrow \\ b\\ =\\ \\frac{A}{a}$",
+       "$\\text{für}\\ a\\ \\neq \\ 0$"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Ein Heft kostet 2 € mehr als ein Stift. Zusammen kosten beide 8 €.",
+       "steps": [
+        "Setze x für den Stiftpreis in Euro. Der Heftpreis ist dann x + 2.",
+        "Schreibe die Bedingung für die Summe auf. x + (x + 2) = 8.",
+        "Fasse zu 2x + 2 = 8 zusammen. Ziehe 2 ab und teile durch 2. Der Stift kostet 3 €.",
+        "Berechne den Heftpreis 3 € + 2 € = 5 €. Probe. 3 € + 5 € = 8 €."
+       ]
+      },
+      {
+       "task": "Stelle die Rechteckformel A = a · b nach b um und berechne b für A = 24 cm², a = 6 cm.",
+       "steps": [
+        "Markiere b als die gesuchte Größe. Die bekannte Seitenlänge a ist positiv.",
+        "Teile beide Seiten durch a. Rechts kürzt sich a. Es bleibt b = A/a.",
+        "Setze die Werte ein. b = 24 cm² ÷ 6 cm = 4 cm.",
+        "Prüfe mit der Originalformel. 6 cm · 4 cm = 24 cm²."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Löse 5 − (x − 2) = 2x + 1.",
+    "steps": [
+     "Löse die Minusklammer auf. Links entsteht 5 − x + 2 = 7 − x.",
+     "Addiere auf beiden Seiten x. Daraus wird 7 = 3x + 1.",
+     "Ziehe 1 ab und teile durch 3. Es folgt 6 = 3x und schließlich x = 2.",
+     "Prüfe. Links steht 5 − (2 − 2) = 5, rechts 2 · 2 + 1 = 5."
+    ]
+   },
+   "bridge": "Dieselben Umformungen brauchst du auch für Nullstellen und Gleichungssysteme.",
+   "links": [
+    "Brüche",
+    "Terme und binomische Formeln",
+    "Lineare Funktionen",
+    "Lineare Gleichungssysteme",
+    "Quadratische Gleichungen"
+   ]
+  },
+  {
+   "n": 7,
+   "label": "07",
+   "title": "Lineare Funktionen",
+   "intro": "Lies Geraden und beschreibe eine gleichmäßige Änderung.",
+   "subtopics": [
+    {
+     "code": "7.1",
+     "title": "Funktionen, Koordinaten und Wertetabellen",
+     "text": [
+      "Eine Funktion ordnet jedem erlaubten x genau einen y-Wert zu. Du kannst y auch als f(x) schreiben. Bei R(2 | 5) gehst du vom Ursprung aus 2 nach rechts und 5 nach oben. Die Wertetabelle hält zu jeder Eingabe x den zugehörigen Ausgabewert y fest."
+     ],
+     "formulas": [],
+     "tables": [
+      [
+       [
+        "x",
+        "0",
+        "1",
+        "2"
+       ],
+       [
+        "y = 2x + 1",
+        "1",
+        "3",
+        "5"
+       ]
+      ]
+     ],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Erstelle für y = 2x + 1 eine Wertetabelle und trage die Punkte ein.",
+       "steps": [
+        "Wähle die Eingaben x = 0, x = 1 und x = 2.",
+        "Setze sie einzeln in 2x + 1 ein. Bei x = 0 erhältst du 1, bei x = 1 erhältst du 3 und bei x = 2 erhältst du 5.",
+        "Schreibe die Wertepaare S(0 | 1), Q(1 | 3) und R(2 | 5). Die erste Zahl ist jeweils x, die zweite y.",
+        "Trage Q ein. Vom Ursprung gehst du eine Einheit nach rechts und drei nach oben. Trage S und R entsprechend ein."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "7.2",
+     "title": "Geradengleichung y = mx + b",
+     "text": [
+      "m ist die Steigung. Sie gibt an, wie stark sich y pro Schritt nach rechts ändert. b ist der y-Achsenabschnitt, also der y-Wert bei x = 0. Eine positive Steigung lässt die Gerade von links nach rechts steigen, eine negative fallen. Bei m = 0 ist die Gerade waagerecht."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k07_10.png",
+       "caption": "Der y-Achsenabschnitt b = 1 steht am Punkt S(0 | 1). Das Steigungsdreieck geht 2 nach rechts und 4 nach oben. Deshalb ist m = 2."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Lies Steigung und y-Achsenabschnitt von y = 2x + 1 ab.",
+       "steps": [
+        "Vergleiche y = 2x + 1 mit der Grundform y = mx + b. Vor x steht 2, also ist m = 2.",
+        "Die Zahl ohne x ist +1. Also gilt b = 1.",
+        "Setze x = 0 ein. Es ergibt sich y = 1. Markiere S(0 | 1) als Schnittpunkt mit der y-Achse.",
+        "Gehe von S eine Einheit nach rechts und zwei nach oben. Du landest bei (1 | 3). Das zeigt den Anstieg um 2."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "7.3",
+     "title": "Steigungsdreieck und Graph zeichnen",
+     "text": [
+      "Beim Zeichnen startest du bei (0 | b). Markiere einen zweiten Punkt aus der Wertetabelle und ziehe die Gerade durch beide Punkte. Um aus dem Graphen m zu berechnen, wählst du zwei gut ablesbare Punkte und zeichnest vom ersten Punkt waagerecht und dann senkrecht zum zweiten. Δx („Delta x“) steht für die Änderung von x und Δy für die Änderung von y. Ziehe bei beiden Änderungen die Koordinaten in derselben Reihenfolge ab. Die Formel funktioniert auch bei fallenden Geraden."
+     ],
+     "formulas": [
+      [
+       "$m\\ =\\ \\frac{\\Delta y}{\\Delta x}\\ =\\ \\frac{y_{2}\\ -\\ y_{1}}{x_{2}\\ -\\ x_{1}}$",
+       "$x_{1}\\ \\neq \\ x_{2}$"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Die Steigung ist die Höhenänderung geteilt durch die waagerechte Änderung. Bei einer senkrechten Geraden wäre Δx = 0. Diese Gerade lässt sich nicht als Funktion y = mx + b schreiben."
+     ],
+     "examples": [
+      {
+       "task": "Berechne m im Steigungsdreieck zwischen S(0 | 1) und R(2 | 5).",
+       "steps": [
+        "Lies die Punkte in derselben Reihenfolge ab. S liefert x₁ = 0 und y₁ = 1. R liefert x₂ = 2 und y₂ = 5.",
+        "Rechne die waagerechte Änderung aus. Δx = x₂ − x₁ = 2 − 0 = 2.",
+        "Rechne die Höhenänderung aus. Δy = y₂ − y₁ = 5 − 1 = 4. Die Zeichnung zeigt dafür zwei Schritte nach rechts und vier nach oben.",
+        "Teile Höhe durch waagerechte Strecke. m = Δy/Δx = 4/2 = 2. Pro Einheit nach rechts steigt y um 2.",
+        "Prüfe mit S und Q. Dort ist m = (3 − 1) ÷ (1 − 0) = 2. Auch das kleinere Dreieck liefert dieselbe Steigung."
+       ]
+      },
+      {
+       "task": "Berechne die Steigung der fallenden Geraden durch A(−1 | 4) und B(2 | −2).",
+       "steps": [
+        "Gehe von A nach B. Lies die Werte x₁ = −1, y₁ = 4 und x₂ = 2, y₂ = −2 ab.",
+        "Berechne die waagerechte Änderung. Δx = 2 − (−1) = 3.",
+        "Berechne die Höhenänderung. Δy = −2 − 4 = −6.",
+        "Teile −6 durch 3. Die Steigung ist −2. Die Gerade fällt um zwei Einheiten pro Schritt nach rechts."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "7.4",
+     "title": "Geradengleichung aus zwei Punkten bestimmen",
+     "text": [
+      "Berechne zuerst m. Setze dann einen Punkt und m in y = mx + b ein. Löse nach b auf. Prüfe mit dem zweiten Punkt."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Finde die Geradengleichung durch P(1 | 3) und Q(3 | 7).",
+       "steps": [
+        "Berechne die Änderungen in derselben Richtung. Δx = 3 − 1 = 2, Δy = 7 − 3 = 4.",
+        "Teile Δy durch Δx. Die Steigung ist m = 4 ÷ 2 = 2.",
+        "Setze m = 2 und den Punkt P in y = mx + b ein. 3 = 2 · 1 + b liefert b = 1.",
+        "Schreibe y = 2x + 1. Prüfe Q. 2 · 3 + 1 = 7."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "7.5",
+     "title": "Nullstelle und Achsenschnittpunkte",
+     "text": [
+      "An der Nullstelle ist der y-Wert 0. Setze y = 0 ein und löse nach x auf. Eine waagerechte Gerade mit b ≠ 0 hat keine Nullstelle. Bei y = 0 ist jedes x eine Nullstelle."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Bestimme die beiden Achsenschnittpunkte von y = 2x + 1.",
+       "steps": [
+        "Auf der y-Achse gilt x = 0. Setze ein und berechne y = 1. Der Schnittpunkt ist (0 | 1).",
+        "Auf der x-Achse gilt y = 0. Schreibe 0 = 2x + 1.",
+        "Ziehe auf beiden Seiten 1 ab und teile durch 2. Dann gilt x = −0,5.",
+        "Der Schnittpunkt ist (−0,5 | 0). Prüfe 2 · (−0,5) + 1 = 0."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "7.6",
+     "title": "Proportionalität und Sachaufgaben",
+     "text": [
+      "Eine Funktion y = mx ist proportional. Ihr Graph geht durch den Ursprung. Ein Grundpreis führt zu einem zusätzlichen Achsenabschnitt."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Berechne den Fahrpreis für 6 km bei 4 € Grundpreis und 2 € pro Kilometer.",
+       "steps": [
+        "Setze x für die Strecke in Kilometern. Der Preis für die Strecke allein ist 2x in Euro.",
+        "Addiere den Grundpreis. Es ergibt sich K(x) = 2x + 4.",
+        "Setze x = 6 ein. K(6) = 2 · 6 + 4 = 16. Die Fahrt kostet 16 €.",
+        "Prüfe K(0) = 4. Die Gerade geht wegen des Grundpreises nicht durch den Ursprung. Der Gesamtpreis ist daher nicht proportional zu x."
+       ]
+      },
+      {
+       "task": "Ein Laden verkauft Hefte für je 2 € ohne Grundgebühr. Prüfe, ob der Preis proportional zur Menge ist.",
+       "steps": [
+        "Schreibe die Regel K(x) = 2x für x Hefte auf.",
+        "Berechne K(0) = 0. Die Gerade geht durch den Ursprung.",
+        "Vergleiche K(2) = 4 € und K(4) = 8 €. Bei der doppelten Anzahl verdoppelt sich der Preis.",
+        "Für x > 0 gilt K(x)/x = 2 € pro Heft. Das konstante Verhältnis zeigt die Proportionalität."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Bestimme Steigung und Achsenschnittpunkte von y = −2x + 6.",
+    "steps": [
+     "Lies den Faktor vor x ab. m = −2 und die Gerade fällt.",
+     "Setze x = 0 ein. Der Schnittpunkt auf der y-Achse ist (0 | 6).",
+     "Setze y = 0. Aus 0 = −2x + 6 folgt 2x = 6.",
+     "Teile durch 2. Die Nullstelle liegt bei x = 3. Der x-Achsenschnittpunkt ist (3 | 0)."
+    ]
+   },
+   "bridge": "Das Steigungsdreieck führt zur Änderungsrate. Zwei Geraden können ein Gleichungssystem darstellen.",
+   "links": [
+    "Prozentrechnung",
+    "Gleichungen",
+    "Lineare Gleichungssysteme",
+    "Ableitungen"
+   ]
+  },
+  {
+   "n": 8,
+   "label": "08",
+   "title": "Lineare Gleichungssysteme",
+   "intro": "Finde ein Zahlenpaar, das zwei Bedingungen gleichzeitig erfüllt.",
+   "subtopics": [
+    {
+     "code": "8.1",
+     "title": "Zwei Gleichungen und ihre gemeinsame Lösung",
+     "text": [
+      "Ein lineares Gleichungssystem mit zwei Unbekannten enthält zwei lineare Gleichungen. Die Lösung (x | y) muss in beiden Gleichungen stimmen. Beim Rechnen kannst du je nach Form der Gleichungen verschiedene Verfahren wählen."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Teste, ob (2 | 3) beide Gleichungen y = x + 1 und y = −x + 5 erfüllt.",
+       "steps": [
+        "Lies das Paar als x = 2 und y = 3.",
+        "Setze x = 2 in x + 1 ein. Der erste rechte Term ergibt 3.",
+        "Setze x = 2 in −x + 5 ein. Der zweite rechte Term ergibt ebenfalls 3.",
+        "Beide y-Werte stimmen mit y = 3 überein. Das Paar löst das System."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "8.2",
+     "title": "Zeichnerisches Lösen und Anzahl der Lösungen",
+     "text": [
+      "Zeichne beide Geraden. Ihr Schnittpunkt liefert das gemeinsame Zahlenpaar. Parallele verschiedene Geraden haben keinen Schnittpunkt, deckungsgleiche Geraden haben unendlich viele gemeinsame Punkte. Auch senkrechte Geraden wie x = 2 kannst du einzeichnen. Lies zeichnerisch ab und prüfe anschließend rechnerisch."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k08_11.png",
+       "caption": "Die Geraden y = x + 1 und y = −x + 5 schneiden sich bei (2 | 3)."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Finde die Lösung von y = x + 1 und y = −x + 5 in der Zeichnung.",
+       "steps": [
+        "Berechne für die erste Gerade zwei Punkte, etwa (0 | 1) und (4 | 5).",
+        "Berechne für die zweite Gerade zwei Punkte, etwa (0 | 5) und (4 | 1).",
+        "Trage die Punkte ein und zeichne die beiden Geraden. Lies den Schnittpunkt (2 | 3) ab.",
+        "Setze x = 2 in beide Gleichungen ein. Beide liefern y = 3. So prüfst du den abgelesenen Wert."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "8.3",
+     "title": "Gleichsetzungsverfahren",
+     "text": [
+      "Wenn beide Gleichungen nach derselben Variablen aufgelöst sind, setze die rechten Seiten gleich. Berechne die erste Unbekannte und setze sie zurück ein."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Löse y = x + 1 und y = −x + 5 durch Gleichsetzen.",
+       "steps": [
+        "Beide rechten Seiten ergeben dasselbe y. Setze x + 1 = −x + 5.",
+        "Addiere x auf beiden Seiten und ziehe dann 1 ab. Es folgt 2x = 4.",
+        "Teile durch 2. Es ergibt sich x = 2.",
+        "Setze x = 2 in die erste Gleichung ein. y = 3. Die zweite liefert −2 + 5 = 3 als Probe."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "8.4",
+     "title": "Einsetzungsverfahren",
+     "text": [
+      "Löse eine Gleichung nach x oder y auf. Ersetze in der anderen Gleichung diese Variable durch den gefundenen Term. Berechne dann beide Werte."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Löse y = 2x und x + y = 12 durch Einsetzen.",
+       "steps": [
+        "Die erste Gleichung gibt y bereits als Term 2x an.",
+        "Ersetze y in der zweiten Gleichung durch 2x. So erhältst du x + 2x = 12.",
+        "Fasse zu 3x = 12 zusammen und teile durch 3. Es gilt x = 4.",
+        "Setze x = 4 in y = 2x ein. Es folgt y = 8. Probe in der zweiten Gleichung. 4 + 8 = 12."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "8.5",
+     "title": "Additionsverfahren",
+     "text": [
+      "Schreibe die Gleichungen untereinander. Erzeuge bei einer Variablen entgegengesetzte Koeffizienten. Dafür kannst du eine ganze Gleichung mit einer Zahl ungleich 0 multiplizieren. Addiere anschließend die linken und die rechten Seiten."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Löse 2x + y = 9 und x − y = 3 durch Addieren.",
+       "steps": [
+        "Schreibe die Gleichungen untereinander. Die y-Terme sind +y und −y.",
+        "Addiere die linken und die rechten Seiten. Links fällt y weg. Es folgt 3x = 12.",
+        "Teile durch 3. Es gilt x = 4. Setze in x − y = 3 ein. Aus 4 − y = 3 folgt y = 1.",
+        "Prüfe beide Gleichungen. 2 · 4 + 1 = 9 und 4 − 1 = 3."
+       ]
+      },
+      {
+       "task": "Löse 2x + 3y = 12 und x − 2y = −1 durch Addieren.",
+       "steps": [
+        "Multipliziere die erste Gleichung mit 2 und die zweite mit 3. Du erhältst 4x + 6y = 24 und 3x − 6y = −3.",
+        "Addiere beide Zeilen. Die y-Terme heben sich auf. Es bleibt 7x = 21.",
+        "Teile durch 7 und setze x = 3 in x − 2y = −1 ein. Aus −2y = −4 folgt y = 2.",
+        "Prüfe in den ursprünglichen Gleichungen. 2 · 3 + 3 · 2 = 12 und 3 − 2 · 2 = −1."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "8.6",
+     "title": "Sachaufgaben mit zwei Unbekannten",
+     "text": [
+      "Definiere beide Unbekannten und schreibe zu jeder Bedingung eine Gleichung. Prüfe am Ende auch, ob das Ergebnis zur Situation passt."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Fünf Eintrittskarten kosten 21 €. Kinder zahlen 3 €, Erwachsene 5 €. Wie viele Karten waren es jeweils?",
+       "steps": [
+        "Setze k für Kinderkarten und e für Erwachsenenkarten. Aus der Anzahl folgt k + e = 5.",
+        "Die Kosten ergeben 3k + 5e = 21. Stelle die erste Gleichung zu k = 5 − e um.",
+        "Setze in die Kosten ein. 3(5 − e) + 5e = 21 wird zu 15 + 2e = 21. Damit gilt e = 3.",
+        "Berechne k = 5 − 3 = 2. Prüfe die Kosten. 2 · 3 € + 3 · 5 € = 21 €."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Löse y = x + 4 und 2x + y = 10.",
+    "steps": [
+     "Nimm den Term x + 4 aus der ersten Gleichung und setze ihn in die zweite für y ein.",
+     "Fasse 2x + (x + 4) = 10 zu 3x + 4 = 10 zusammen.",
+     "Ziehe 4 ab und teile durch 3. x = 2.",
+     "Setze x = 2 in y = x + 4 ein. y = 6. Prüfe 2 · 2 + 6 = 10."
+    ]
+   },
+   "bridge": "Der gemeinsame Punkt zweier Geraden liefert die Lösung beider Gleichungen.",
+   "links": [
+    "Terme und binomische Formeln",
+    "Gleichungen",
+    "Lineare Funktionen"
+   ]
+  },
+  {
+   "n": 9,
+   "label": "09",
+   "title": "Quadratische Gleichungen",
+   "intro": "Löse Gleichungen mit x² und erkenne ihre Lösungen am Parabelgraphen.",
+   "subtopics": [
+    {
+     "code": "9.1",
+     "title": "Allgemeine Form, Normalform und Parabeln",
+     "text": [
+      "Eine quadratische Gleichung lässt sich als ax² + bx + c = 0 mit a ≠ 0 schreiben. Teile durch a, um die Normalform x² + px + q = 0 zu erhalten. Der Graph von y = ax² + bx + c ist eine Parabel. Die Lösungen der Gleichung sind die x-Werte, an denen sie die x-Achse trifft."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k09_12.png",
+       "caption": "Die Parabel y = x² − 5x + 6 trifft die x-Achse bei x = 2 und x = 3."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Bringe 2x² − 10x + 12 = 0 in Normalform und prüfe eine Nullstelle.",
+       "steps": [
+        "Lies den Faktor vor x² ab. Hier ist a = 2.",
+        "Teile die ganze Gleichung durch 2. Daraus wird x² − 5x + 6 = 0.",
+        "Prüfe den in der Parabel eingezeichneten x-Wert 2. Es ergibt sich 2² − 5 · 2 + 6 = 4 − 10 + 6.",
+        "Die Summe ist 0. Daher ist x = 2 eine Lösung und (2 | 0) liegt auf der Parabel der Normalform."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "9.2",
+     "title": "Lösen durch Wurzelziehen und Nullprodukt",
+     "text": [
+      "Wenn eine Gleichung auf x² = a mit a > 0 führt, ziehst du die Wurzel und prüfst beide Vorzeichen. Steht ein Produkt gleich 0, muss mindestens ein Faktor 0 sein. Setze deshalb jeden Faktor einzeln gleich 0 und sammle die Lösungen."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Aus x(x − 5) = 0 direkt durch x zu teilen würde die Lösung x = 0 verlieren."
+     ],
+     "examples": [
+      {
+       "task": "Löse 3x² = 27 durch Wurzelziehen.",
+       "steps": [
+        "Teile beide Seiten durch 3. Es folgt x² = 9.",
+        "Berechne √9 = 3.",
+        "Beim Quadrieren ergibt auch −3 den Wert 9. Notiere x = 3 oder x = −3.",
+        "Prüfe beide Werte in der Ausgangsgleichung. 3 · 3² = 27 und 3 · (−3)² = 27."
+       ]
+      },
+      {
+       "task": "Löse x² − 5x = 0 mit der Nullproduktregel.",
+       "steps": [
+        "Beide Summanden enthalten x. Klammere x aus. Es gilt x(x − 5) = 0.",
+        "Setze den ersten Faktor gleich 0. Die erste Lösung ist x = 0.",
+        "Setze den zweiten Faktor gleich 0. Aus x − 5 = 0 folgt x = 5.",
+        "Setze 0 und 5 einzeln in die Ausgangsgleichung ein. Beide ergeben 0."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "9.3",
+     "title": "Quadratische Ergänzung",
+     "text": [
+      "Halbiere den Faktor vor x und quadriere diese Hälfte. Ergänze auf beiden Seiten denselben Wert. Die erste oder zweite binomische Formel macht daraus ein Klammerquadrat."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Löse x² + 6x = 7 durch quadratische Ergänzung.",
+       "steps": [
+        "Halbiere den Faktor 6 vor x und quadriere die Hälfte. Es gilt (6 ÷ 2)² = 9.",
+        "Addiere auf beiden Seiten 9. Dann gilt x² + 6x + 9 = 16.",
+        "Schreibe links (x + 3)². Aus (x + 3)² = 16 folgt x + 3 = 4 oder x + 3 = −4.",
+        "Ziehe in beiden Fällen 3 ab. Die Lösungen sind x = 1 und x = −7."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "9.4",
+     "title": "p-q-Formel und Anzahl der Lösungen",
+     "text": [
+      "Bringe die Gleichung zuerst in die Normalform x² + px + q = 0. Setze p und q samt Vorzeichen ein. Unter der Wurzel steht D. Ist D positiv, gibt es zwei reelle Lösungen. Ist D null, gibt es eine. Ist D negativ, gibt es keine reelle Lösung.",
+      "Das folgt aus der quadratischen Ergänzung. Aus x² + px + q = 0 wird nach dem Ergänzen (x + p/2)² = D. Ziehe die Wurzel und ziehe dann p/2 ab."
+     ],
+     "formulas": [
+      [
+       "$D\\ =\\ (\\frac{p}{2})^{2}\\ -\\ q$",
+       "$x_{1,2}\\ =\\ -\\frac{p}{2}\\ \\pm \\ \\sqrt{D}$"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Löse x² − 5x + 6 = 0 mit der p-q-Formel.",
+       "steps": [
+        "Die Gleichung ist in Normalform. Lies p = −5 und q = 6 ab.",
+        "Berechne p/2 = −2,5. Der Wurzelausdruck ist D = (−2,5)² − 6 = 6,25 − 6 = 0,25. Er ist positiv.",
+        "Berechne √D = 0,5 und beachte −p/2 = 2,5. Die beiden Werte sind 2,5 + 0,5 = 3 und 2,5 − 0,5 = 2.",
+        "Prüfe in der Ausgangsgleichung. Für x = 3 ergibt sich 9 − 15 + 6 = 0 und für x = 2 ergibt sich 4 − 10 + 6 = 0."
+       ]
+      },
+      {
+       "task": "Vergleiche die Lösungsanzahl von x² + 4x + 4 = 0 und x² + 4x + 5 = 0.",
+       "steps": [
+        "In beiden Gleichungen ist p = 4. Das Quadrat von p/2 ist 2² = 4.",
+        "Für q = 4 ist D = 4 − 4 = 0. Die Formel liefert nur einen Wert, x = −2.",
+        "Für q = 5 ist D = 4 − 5 = −1. Eine reelle Zahl mit Quadrat −1 gibt es nicht.",
+        "Die erste Parabel berührt die x-Achse, die zweite hat keinen Schnittpunkt mit ihr."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "9.5",
+     "title": "Geschichte der p-q-Formel",
+     "text": [
+      "Muhammad ibn Musa al-Chwarizmi, ein Mathematiker persischer Herkunft, beschrieb im 9. Jahrhundert Methoden zum Lösen quadratischer Gleichungen. Er erklärte an Zahlenbeispielen mit geometrischen Flächen, was wir heute quadratische Ergänzung nennen. Aus derselben Rechenidee lässt sich die heutige p-q-Formel herleiten. Ihre Buchstabenschreibweise entstand später."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Rechne al-Chwarizmis Beispiel x² + 10x = 39 nach.",
+       "steps": [
+        "Halbiere 10 und quadriere die Hälfte. Die Ergänzung ist 5² = 25.",
+        "Addiere 25 auf beiden Seiten. Aus x² + 10x + 25 = 64 wird links das Quadrat (x + 5)².",
+        "Das Flächenmodell hat die positive Seitenlänge √64 = 8 für das ergänzte Quadrat. Ziehe 5 ab. So ergibt sich x = 3.",
+        "Über den reellen Zahlen ist auch x + 5 = −8 möglich. Dann ist x = −13, was beim Einsetzen ebenfalls 39 liefert."
+       ]
+      }
+     ],
+     "source": "MacTutor zur Geschichte quadratischer Gleichungen"
+    },
+    {
+     "code": "9.6",
+     "title": "Ein passendes Lösungsverfahren wählen",
+     "text": [
+      "Beginne mit Wurzelziehen, wenn du ein einzelnes Quadrat isolieren kannst. Suche nach einem gemeinsamen Faktor, wenn das konstante Glied fehlt. In der Normalform ist die p-q-Formel allgemein einsetzbar."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Wähle das passende Verfahren für 2x² − 32 = 0.",
+       "steps": [
+        "Prüfe den Term. Ein x-Term mit Exponent 1 fehlt. Du kannst direkt mit dem Quadrat arbeiten.",
+        "Addiere 32 auf beiden Seiten und teile beide Seiten durch 2. Es bleibt x² = 16.",
+        "Ziehe die Wurzel und berücksichtige beide Vorzeichen. x = 4 oder x = −4.",
+        "Prüfe 2 · 16 − 32 = 0. Beide Zahlen haben dasselbe Quadrat und erfüllen die Gleichung."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Löse x² + 2x − 8 = 0.",
+    "steps": [
+     "Lies p = 2 und q = −8 aus der Normalform ab.",
+     "Berechne D = (2/2)² − (−8) = 9.",
+     "Setze ein. x = −1 ± 3 ergibt x = 2 und x = −4.",
+     "Prüfe 4 + 4 − 8 = 0 und 16 − 8 − 8 = 0. Beide Lösungen passen."
+    ]
+   },
+   "bridge": "Die Lösungen liest du als Nullstellen ab. Beim quadratischen Ergänzen hilft die binomische Formel.",
+   "links": [
+    "Potenzen und Wurzeln",
+    "Terme und binomische Formeln",
+    "Gleichungen",
+    "Lineare Funktionen",
+    "Ableitungen"
+   ]
+  },
+  {
+   "n": 10,
+   "label": "10",
+   "title": "Satz des Pythagoras",
+   "intro": "Bestimme fehlende Längen mit den Quadraten über den Seiten.",
+   "subtopics": [
+    {
+     "code": "10.1",
+     "title": "Rechtwinkliges Dreieck und seine Seiten",
+     "text": [
+      "Suche zuerst den 90°-Winkel. Die beiden Seiten, die ihn einschließen, heißen Katheten. Die Seite gegenüber ist die Hypotenuse. Sie ist die längste Seite des rechtwinkligen Dreiecks. Im Bild heißen die Katheten a und b und die Hypotenuse c."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Ein rechtwinkliges Dreieck hat Seiten 3 cm, 4 cm und 5 cm. Ordne die Seiten zu.",
+       "steps": [
+        "Markiere den rechten Winkel in der Skizze bei C.",
+        "Die gegenüberliegende Seite AB ist die Hypotenuse. Sie muss die längste Seite sein.",
+        "Ordne der Hypotenuse 5 cm zu. Die übrigen Seiten 3 cm und 4 cm sind die Katheten.",
+        "Prüfe die Zuordnung mit den Flächen. 3² + 4² = 9 + 16 = 25 = 5²."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "10.2",
+     "title": "Die Figur mit den drei Quadraten",
+     "text": [
+      "Zeichne außen an jede Seite ein Quadrat. Die Flächen der beiden Kathetenquadrate ergeben zusammen die Fläche des Hypotenusenquadrats. Im Bild liegt der rechte Winkel bei C. Die Strecke AB ist daher die Hypotenuse."
+     ],
+     "formulas": [
+      [
+       "a² + b² = c²"
+      ]
+     ],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k10_13.png",
+       "caption": "Figur nach Anhang 3. Die beiden kleineren Quadrate ergeben zusammen die Fläche des großen Quadrats."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Vergleiche die drei Quadratflächen in der Figur für a = 3 cm, b = 4 cm und c = 5 cm.",
+       "steps": [
+        "Für das Quadrat über a multiplizierst du 3 cm · 3 cm = 9 cm².",
+        "Für das Quadrat über b erhältst du 4 cm · 4 cm = 16 cm².",
+        "Addiere die Kathetenquadrate. 9 cm² + 16 cm² = 25 cm².",
+        "Berechne die Fläche des Hypotenusenquadrats. 5 cm · 5 cm = 25 cm². Beide Flächenrechnungen stimmen überein."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "10.3",
+     "title": "Hypotenuse und Kathete berechnen",
+     "text": [
+      "Für die Hypotenuse addierst du die beiden Kathetenquadrate. Für eine Kathete ziehst du das bekannte Kathetenquadrat vom Hypotenusenquadrat ab. Ziehe am Ende die Wurzel."
+     ],
+     "formulas": [
+      [
+       "$c\\ =\\ \\sqrt{a^{2}\\ +\\ b^{2}}$",
+       "$a\\ =\\ \\sqrt{c^{2}\\ -\\ b^{2}}$"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Berechne einmal die Hypotenuse für a = 3 cm und b = 4 cm und einmal die Kathete a für c = 10 cm und b = 8 cm.",
+       "steps": [
+        "Für die Hypotenuse addierst du die Seitenquadrate. c² = 9 cm² + 16 cm² = 25 cm².",
+        "Ziehe die Wurzel. Die gesuchte Hypotenuse ist c = 5 cm.",
+        "Für die Kathete ziehst du vom Hypotenusenquadrat das bekannte Kathetenquadrat ab. a² = 100 cm² − 64 cm² = 36 cm².",
+        "Ziehe wieder die Wurzel. Die gesuchte Kathete ist a = 6 cm."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "10.4",
+     "title": "Umkehrung und Prüfung auf einen rechten Winkel",
+     "text": [
+      "Sortiere die Seitenlängen. Ist im Dreieck das Quadrat der längsten Seite gleich der Summe der beiden anderen Seitenquadrate, dann ist der Winkel gegenüber der längsten Seite ein rechter Winkel."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Prüfe, ob ein Dreieck mit 5 cm, 12 cm und 13 cm rechtwinklig ist.",
+       "steps": [
+        "Sortiere die Seiten. 13 cm ist die längste Seite.",
+        "Berechne ihr Quadrat. 13² = 169.",
+        "Addiere die Quadrate der kürzeren Seiten. 5² + 12² = 25 + 144 = 169.",
+        "Beide Werte stimmen überein. Nach der Umkehrung liegt der rechte Winkel gegenüber der 13-cm-Seite."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "10.5",
+     "title": "Diagonalen und fehlende Längen im Alltag",
+     "text": [
+      "Markiere ein rechtwinkliges Dreieck in der Skizze. Schreibe alle Längen in derselben Einheit. In einem Rechteck bilden zwei benachbarte Seiten und die Diagonale ein rechtwinkliges Dreieck."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Bei einer gesuchten Kathete ist die Hypotenuse bereits bekannt. Ihr Quadrat steht bei der Subtraktion zuerst."
+     ],
+     "examples": [
+      {
+       "task": "Berechne die Diagonale eines Rechtecks mit 6 cm und 8 cm Seitenlänge.",
+       "steps": [
+        "Zeichne eine Diagonale ein. Die zwei Seiten am selben Eck bilden einen rechten Winkel.",
+        "Ordne 6 cm und 8 cm den Katheten zu. Die Diagonale d ist die Hypotenuse.",
+        "Quadriere und addiere. d² = 36 cm² + 64 cm² = 100 cm².",
+        "Ziehe die Wurzel. Die Diagonale ist 10 cm lang und damit länger als beide Seiten."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Ein rechtwinkliges Dreieck hat c = 10 cm und b = 8 cm. Finde a.",
+    "steps": [
+     "c ist die Hypotenuse. Gesucht ist die zweite Kathete a.",
+     "Stelle a² + b² = c² nach a² um. a² = c² − b².",
+     "Setze in derselben Einheit ein. a² = 100 cm² − 64 cm² = 36 cm².",
+     "Ziehe die Wurzel. Die Länge ist a = 6 cm."
+    ]
+   },
+   "bridge": "Mit der Quadratwurzel findest du die Seitenlänge. Die Mantellinie eines Kegels lässt sich genauso berechnen.",
+   "links": [
+    "Potenzen und Wurzeln",
+    "Trigonometrie",
+    "Körperberechnung"
+   ]
+  },
+  {
+   "n": 11,
+   "label": "11",
+   "title": "Trigonometrie",
+   "intro": "Berechne Seiten und Winkel in einem rechtwinkligen Dreieck.",
+   "subtopics": [
+    {
+     "code": "11.1",
+     "title": "Gegenkathete, Ankathete und Hypotenuse",
+     "text": [
+      "Die Hypotenuse liegt immer dem rechten Winkel gegenüber. Wähle nun einen der spitzen Winkel α. Die gegenüberliegende Kathete ist seine Gegenkathete. Die Kathete, die am Winkel anliegt, ist seine Ankathete. Bei Wahl des anderen spitzen Winkels tauschen die beiden Katheten ihre Rollen."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k11_14.png",
+       "caption": "Die waagerechte Kathete liegt am Winkel α, die senkrechte liegt ihm gegenüber."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Ordne im 3-4-5-Dreieck die Seiten zu, wenn α an der 4-cm-Kathete liegt.",
+       "steps": [
+        "Finde den rechten Winkel. Die gegenüberliegende Seite ist die 5-cm-Hypotenuse.",
+        "Markiere α an der 4-cm-Kathete. Diese Kathete ist seine Ankathete.",
+        "Die übrige 3-cm-Kathete liegt α gegenüber. Sie ist seine Gegenkathete.",
+        "Für den anderen spitzen Winkel ändern sich die Rollen. Dann ist 3 cm die Ankathete und 4 cm die Gegenkathete."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "11.2",
+     "title": "Sinus, Kosinus und Tangens als Seitenverhältnisse",
+     "text": [
+      "Wähle die Formel, die genau die bekannte und die gesuchte Seite enthält. Die Seiten müssen in derselben Einheit angegeben sein. Beim Teilen kürzt sich die Einheit heraus."
+     ],
+     "formulas": [
+      [
+       "$\\sin\\ \\alpha \\ =\\ \\frac{\\text{Gegenkathete}}{\\text{Hypotenuse}}$"
+      ],
+      [
+       "$\\cos\\ \\alpha \\ =\\ \\frac{\\text{Ankathete}}{\\text{Hypotenuse}}$"
+      ],
+      [
+       "$\\tan\\ \\alpha \\ =\\ \\frac{\\text{Gegenkathete}}{\\text{Ankathete}}$"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Berechne Sinus, Kosinus und Tangens für das 3-4-5-Dreieck aus dem vorigen Beispiel.",
+       "steps": [
+        "Markiere zu α die Gegenkathete 3 cm, die Ankathete 4 cm und die Hypotenuse 5 cm.",
+        "Für den Sinus teilst du 3 durch 5. Es gilt sin α = 0,6.",
+        "Für den Kosinus teilst du 4 durch 5. Es gilt cos α = 0,8.",
+        "Für den Tangens teilst du 3 durch 4. Es gilt tan α = 0,75."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "11.3",
+     "title": "Seitenlängen berechnen",
+     "text": [
+      "Markiere zuerst den Winkel und schreibe die passende Formel auf. Stelle nach der gesuchten Seite um. Stelle beim Taschenrechner für Winkel in Grad den Modus DEG ein. Runde erst am Ende."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Eine 5 m lange Leiter bildet mit dem Boden einen Winkel von 60°. Berechne die Höhe.",
+       "steps": [
+        "Skizziere einen rechten Winkel zwischen Boden und Wand. Die Leiter ist die 5 m lange Hypotenuse.",
+        "Die Höhe h liegt gegenüber von 60°. Nutze den Sinus. Es gilt sin 60° = h ÷ 5 m.",
+        "Multipliziere beide Seiten mit 5 m. Dann ist h = 5 m · sin 60°.",
+        "Stelle DEG ein und runde erst am Ende. Die Leiter reicht etwa 4,33 m hoch."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "11.4",
+     "title": "Winkel mit Umkehrfunktionen berechnen",
+     "text": [
+      "Wenn du zwei Seiten kennst, bilde ihr Verhältnis. Verwende dann die passende Umkehrfunktion am Taschenrechner. Sie heißt arcsin, arccos oder arctan und steht oft als sin⁻¹, cos⁻¹ oder tan⁻¹ auf der Taste."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Die Taste tan⁻¹ berechnet den Winkel. Sie bildet hier keinen Kehrwert. Bei einer Rechnung in Grad prüfst du DEG."
+     ],
+     "examples": [
+      {
+       "task": "Berechne α für eine Gegenkathete von 3 cm und eine Ankathete von 4 cm.",
+       "steps": [
+        "Skizziere α und markiere, welche Seiten gegeben sind. Die beiden Katheten gehören zum Tangens.",
+        "Rechne tan α = 3 ÷ 4 = 0,75. Die Zentimeter kürzen sich weg.",
+        "Stelle den Taschenrechner auf DEG. Wähle die Umkehrfunktion arctan.",
+        "Der Rechner liefert α ≈ 36,87°. Zur Probe ist tan 36,87° ungefähr 0,75."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "11.5",
+     "title": "Sachaufgaben mit Steigungs- und Höhenwinkeln",
+     "text": [
+      "Zeichne die Waagerechte ein und markiere den Winkel zu ihr. Bei Rampen liefert die waagerechte Strecke die Ankathete, der Höhenunterschied die Gegenkathete. Die Rampenlänge selbst ist die Hypotenuse."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Eine Rampe steigt auf 4 m waagerechter Strecke um 0,4 m. Berechne den Steigungswinkel.",
+       "steps": [
+        "Skizziere die Rampe und eine waagerechte Linie. α liegt am unteren Ende zwischen beiden.",
+        "Die 0,4 m Höhe liegen gegenüber. Die 4 m Waagerechte liegen an α an.",
+        "Berechne tan α = 0,4 ÷ 4 = 0,1. Verwende dann arctan im Gradmodus.",
+        "Du erhältst etwa 5,7°. Der kleine Winkel passt, weil die Höhe nur ein Zehntel der Waagerechten beträgt."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Die Hypotenuse ist 10 cm lang und α beträgt 30°. Wie lang ist die Gegenkathete?",
+    "steps": [
+     "Markiere die Hypotenuse und die α gegenüberliegende Kathete g.",
+     "Der Sinus verbindet die beiden Seiten. sin 30° = g ÷ 10 cm.",
+     "Multipliziere mit 10 cm. Es gilt g = 10 cm · sin 30°.",
+     "Berechne im Gradmodus. sin 30° = 0,5 und daher g = 5 cm."
+    ]
+   },
+   "bridge": "Pythagoras verbindet die Seitenlängen. Die Trigonometrie verbindet sie zusätzlich mit einem Winkel.",
+   "links": [
+    "Brüche",
+    "Gleichungen",
+    "Satz des Pythagoras",
+    "Körperberechnung"
+   ]
+  },
+  {
+   "n": 12,
+   "label": "12",
+   "title": "Körperberechnung",
+   "intro": "Berechne, wie viel in einen Körper passt und wie viel Fläche ihn umgibt.",
+   "subtopics": [
+    {
+     "code": "12.1",
+     "title": "Flächen, Volumen und Einheiten",
+     "text": [
+      "Das Volumen V gibt den Rauminhalt an. Die Oberfläche O zählt alle äußeren Flächen eines geschlossenen Körpers. Die Mantelfläche M umfasst seine Seitenflächen ohne Grund- und mögliche Deckfläche. Die senkrechte Körperhöhe h steht im rechten Winkel zur Grundfläche G."
+     ],
+     "formulas": [
+      [
+       "1 m² = 10 000 cm²",
+       "1 m³ = 1 000 000 cm³",
+       "1 dm³ = 1 L",
+       "1 cm³ = 1 mL"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Rechne 0,5 m² in cm² und 0,5 m³ in cm³ und Liter um.",
+       "steps": [
+        "1 m sind 100 cm. Für eine Fläche wandelt sich jede der zwei Längen mit dem Faktor 100 um.",
+        "Rechne 0,5 · 100² = 5000. Also sind 0,5 m² gleich 5000 cm².",
+        "Beim Volumen sind es drei Längen. Rechne 0,5 · 100³ = 500 000. Also sind 0,5 m³ gleich 500 000 cm³.",
+        "Je 1000 cm³ sind 1 dm³ und damit 1 L. Teile 500 000 durch 1000. Du erhältst 500 L."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "12.2",
+     "title": "Würfel, Quader und gerade Prismen",
+     "text": [
+      "Ein Würfel hat sechs gleich große Quadrate. Ein Quader hat drei Paare gleich großer Rechtecke. Bei einem geraden Prisma gilt für die Mantelfläche der Umfang der Grundfläche U mal Körperhöhe h."
+     ],
+     "formulas": [
+      [
+       "Würfel",
+       "V = a³",
+       "O = 6a²"
+      ],
+      [
+       "Quader",
+       "V = abc",
+       "O = 2(ab + ac + bc)"
+      ],
+      [
+       "Gerades Prisma",
+       "V = G · h",
+       "O = 2G + U · h"
+      ]
+     ],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k12_15.png",
+       "caption": "Die Oberfläche des Quaders besteht aus den drei gegenüberliegenden Flächenpaaren."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Bestimme Volumen und Oberfläche eines Würfels mit der Kantenlänge 4 cm.",
+       "steps": [
+        "Markiere die Grundfläche. Ein Quadrat hat 4 cm · 4 cm = 16 cm².",
+        "Multipliziere die Grundfläche mit der Höhe 4 cm. Das Volumen ist V = 64 cm³.",
+        "Alle sechs Seitenflächen sind gleich groß. Multipliziere 6 · 16 cm².",
+        "Die Oberfläche ist O = 96 cm². Die Flächen- und Volumeneinheiten sind unterschiedlich."
+       ]
+      },
+      {
+       "task": "Ein gerades Prisma hat eine rechtwinklige Grundfläche mit Seiten 3 cm, 4 cm und 5 cm. Seine Höhe ist 6 cm.",
+       "steps": [
+        "Berechne die dreieckige Grundfläche. G = ½ · 3 cm · 4 cm = 6 cm².",
+        "Berechne den Umfang der Grundfläche. U = 3 cm + 4 cm + 5 cm = 12 cm.",
+        "Berechne V = G · h = 6 cm² · 6 cm = 36 cm³.",
+        "Der Mantel hat U · h = 72 cm². Addiere zwei Grundflächen. O = 72 cm² + 12 cm² = 84 cm²."
+       ]
+      },
+      {
+       "task": "Berechne Volumen und Oberfläche für einen Quader mit 2 cm, 3 cm und 5 cm Kantenlänge.",
+       "steps": [
+        "Berechne die Grundfläche aus 2 cm und 3 cm. Sie ist 6 cm² groß.",
+        "Multipliziere sie mit der Höhe 5 cm. Das Volumen ist 30 cm³.",
+        "Die drei unterschiedlichen Seitenflächen sind 6 cm², 10 cm² und 15 cm².",
+        "Jede kommt zwei Mal vor. Die Oberfläche beträgt 2 · (6 + 10 + 15) cm² = 62 cm²."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "12.3",
+     "title": "Zylinder",
+     "text": [
+      "Ein gerader Zylinder hat zwei gleich große Kreise. Rollst du den Mantel ab, entsteht ein Rechteck mit der Breite 2πr und der Höhe h."
+     ],
+     "formulas": [
+      [
+       "V = πr²h",
+       "O = 2πr² + 2πrh"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Ein geschlossener Zylinder hat r = 2 cm und h = 5 cm. Berechne V und O.",
+       "steps": [
+        "Berechne die Grundfläche G = π · (2 cm)² = 4π cm².",
+        "Multipliziere G mit der Höhe. V = 20π cm³, also etwa 62,83 cm³.",
+        "Rolle den Mantel gedanklich ab. Seine Breite ist der Umfang 4π cm, seine Höhe 5 cm. Die Fläche beträgt 20π cm².",
+        "Addiere zwei Kreisflächen. O = 20π cm² + 8π cm² = 28π cm², also etwa 87,96 cm²."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "12.4",
+     "title": "Pyramide, Kegel und Kugel",
+     "text": [
+      "Für das Volumen von Pyramide und Kegel nimmst du ein Drittel aus Grundfläche mal senkrechter Höhe. Bei der Pyramide addierst du für die Oberfläche die Grundfläche und alle seitlichen Dreiecksflächen. Beim geraden Kegel ist s die schräge Mantellinie. Mit Pythagoras gilt s² = r² + h²."
+     ],
+     "formulas": [
+      [
+       "Pyramide",
+       "V = ⅓ · G · h",
+       "O = G + M"
+      ],
+      [
+       "Gerader Kegel",
+       "V = ⅓ · πr²h",
+       "O = πr² + πrs"
+      ],
+      [
+       "Kugel",
+       "$V\\ =\\ \\frac{4}{3}\\ \\cdot \\ \\pi r^{3}$",
+       "$O\\ =\\ 4\\pi r^{2}$"
+      ]
+     ],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k12_16.png",
+       "caption": "Beim Kegel verläuft h senkrecht zur Grundfläche. Die schräge Linie s liegt am Mantel."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Eine gerade quadratische Pyramide hat Grundkante 6 cm und senkrechte Höhe 4 cm. Berechne V und O.",
+       "steps": [
+        "Die Grundfläche ist ein Quadrat. G = 6 cm · 6 cm = 36 cm².",
+        "Für das Volumen multiplizierst du G mit 4 cm und teilst durch 3. V = 48 cm³.",
+        "Die Höhe eines Seitendreiecks ist √(4² + 3²) cm = 5 cm. Die 3 cm sind der Abstand von der Mitte zu einer Grundkante.",
+        "Jedes Seitendreieck hat ½ · 6 cm · 5 cm = 15 cm². O = 36 cm² + 4 · 15 cm² = 96 cm²."
+       ]
+      },
+      {
+       "task": "Ein gerader Kegel hat Radius 3 cm und Höhe 4 cm. Berechne V und O.",
+       "steps": [
+        "Berechne die Grundfläche. G = π · 3² cm² = 9π cm².",
+        "Multipliziere mit der Höhe und teile durch 3. V = 12π cm³.",
+        "Berechne die Mantellinie mit Pythagoras. s = √(3² + 4²) cm = 5 cm.",
+        "Die Mantelfläche ist π · 3 cm · 5 cm = 15π cm². Mit der Grundfläche ergibt sich O = 24π cm²."
+       ]
+      },
+      {
+       "task": "Eine Kugel hat 6 cm Durchmesser. Berechne V und O.",
+       "steps": [
+        "Halbiere den Durchmesser. Der Radius beträgt 3 cm.",
+        "Setze r in V = 4/3 · πr³ ein. Die dritte Potenz liefert 27 cm³.",
+        "Rechne 4/3 · 27π cm³ = 36π cm³. Das sind ungefähr 113,10 cm³ Volumen.",
+        "Setze r in O = 4πr² ein. O = 4 · 9π cm² = 36π cm², also etwa 113,10 cm²."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "12.5",
+     "title": "Volumen und Oberfläche zusammengesetzter Körper",
+     "text": [
+      "Zerlege die Figur in bekannte Körper. Addiere Volumen oder ziehe das Volumen eines Lochs ab. Rechne bei der Oberfläche nur mit sichtbaren Flächen, einschließlich der Innenwand eines offenen Lochs."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Ein Quader misst 8 cm × 5 cm × 4 cm. Eine Aussparung von 2 cm × 2 cm geht durch die ganze Höhe.",
+       "steps": [
+        "Bestimme das Volumen vor dem Ausschneiden. 8 · 5 · 4 cm³ = 160 cm³.",
+        "Die Aussparung ist ebenfalls ein Quader. Ihr Volumen ist 2 · 2 · 4 cm³ = 16 cm³.",
+        "Ziehe die fehlenden 16 cm³ ab. Der Rest hat V = 144 cm³.",
+        "Prüfe über die Grundfläche. (40 − 4) cm² · 4 cm = 144 cm³."
+       ]
+      },
+      {
+       "task": "Bestimme die Oberfläche des Quaders mit der durchgehenden Aussparung, wenn sie in der Mitte liegt.",
+       "steps": [
+        "Ohne Öffnung gilt O = 2 · (8 · 5 + 8 · 4 + 5 · 4) cm² = 184 cm².",
+        "Oben und unten fehlt je ein Quadrat der Größe 2 cm · 2 cm = 4 cm². Ziehe 8 cm² ab.",
+        "Im Loch kommen vier Innenwände dazu. Jede misst 2 cm × 4 cm. Addiere 32 cm².",
+        "Die neue Oberfläche ist 184 cm² − 8 cm² + 32 cm² = 208 cm²."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "12.6",
+     "title": "Fehlende Maße bei Körpern",
+     "text": [
+      "Für eine fehlende Länge stellst du die Volumen- oder Flächenformel um. Prüfe, welche Größen du schon kennst. Bei einem Prisma erhältst du die senkrechte Höhe, wenn du das Volumen durch die Grundfläche teilst."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Ein Prisma hat 72 cm³ Volumen und 12 cm² Grundfläche. Berechne die Höhe.",
+       "steps": [
+        "Wähle die Prismaformel V = G · h. Die gesuchte Größe h ist ein Faktor.",
+        "Teile beide Seiten durch G. Rechts bleibt h übrig. Es gilt h = V/G.",
+        "Setze ein. h = 72 cm³ ÷ 12 cm² = 6 cm.",
+        "Prüfe mit dem Volumen. 12 cm² · 6 cm = 72 cm³."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Ein geschlossener Zylinder hat r = 3 cm und h = 4 cm. Bestimme V und O.",
+    "steps": [
+     "Berechne die Grundfläche. G = π · 3² cm² = 9π cm².",
+     "Multipliziere G mit der Höhe. V = 36π cm³.",
+     "Berechne den Mantel. Die Umfangslänge ist 6π cm. Mal 4 cm ergibt M = 24π cm².",
+     "Addiere zwei Kreisflächen. O = 2 · 9π cm² + 24π cm² = 42π cm²."
+    ]
+   },
+   "bridge": "Für eine fehlende Körperhöhe kannst du eine Formel umstellen. Für Schräglängen hilft Pythagoras.",
+   "links": [
+    "Potenzen und Wurzeln",
+    "Gleichungen",
+    "Satz des Pythagoras",
+    "Trigonometrie"
+   ]
+  },
+  {
+   "n": 13,
+   "label": "13",
+   "title": "Wahrscheinlichkeit",
+   "intro": "Beschreibe Zufall, berechne Chancen und lies Baumdiagramme.",
+   "subtopics": [
+    {
+     "code": "13.1",
+     "title": "Zufallsexperiment, Ergebnis und Ereignis",
+     "text": [
+      "Bei einem Zufallsexperiment kennst du die möglichen Ergebnisse vorab. Welches davon eintritt, steht erst nach dem Versuch fest. Ein Ereignis umfasst eines oder mehrere Ergebnisse. Beim Würfeln kann „gerade Zahl“ für die Ergebnisse 2, 4 und 6 stehen."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Beschreibe beim Würfeln das Ereignis „mindestens 5“.",
+       "steps": [
+        "Nenne das Experiment. Du wirfst einen üblichen Würfel einmal.",
+        "Liste die möglichen Ergebnisse auf. Es gibt 1, 2, 3, 4, 5 und 6.",
+        "Markiere alle Zahlen, die mindestens 5 sind. Das sind 5 und 6.",
+        "Schreibe das Ereignis als Menge {5, 6}. Eine gewürfelte 4 liegt außerhalb der Menge."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "13.2",
+     "title": "Laplace-Wahrscheinlichkeit und relative Häufigkeit",
+     "text": [
+      "Sind alle Einzelergebnisse gleich wahrscheinlich, teilst du die Anzahl der günstigen Ergebnisse durch die Anzahl aller möglichen Ergebnisse. Bei einem beobachteten Versuch heißt „Anzahl der Treffer geteilt durch Anzahl der Versuche“ relative Häufigkeit. Sie kann von der theoretischen Wahrscheinlichkeit abweichen.",
+      "Wahrscheinlichkeiten liegen zwischen 0 und 1. Dabei bedeutet 0 „unmöglich“ und 1 „sicher“."
+     ],
+     "formulas": [
+      [
+       "$P(A)\\ =\\ \\frac{\\text{Anzahl günstiger Ergebnisse}}{\\text{Anzahl aller möglichen Ergebnisse}}\\ \\text{bei gleicher Chance}$"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Vergleiche die theoretische Chance für eine gerade Zahl mit 12 Treffern in 20 Würfen.",
+       "steps": [
+        "Beim fairen Würfel sind 2, 4 und 6 günstig. Das sind 3 von 6 gleich wahrscheinlichen Ergebnissen.",
+        "Berechne die theoretische Wahrscheinlichkeit. 3/6 = 1/2 = 50 %.",
+        "Für die Beobachtung teilst du Treffer durch Versuche. 12/20 = 0,6 = 60 %.",
+        "Die beobachtete Häufigkeit liegt hier 10 Prozentpunkte über der theoretischen Wahrscheinlichkeit."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "13.3",
+     "title": "Gegenereignis, „mindestens“ und „höchstens“",
+     "text": [
+      "Das Gegenereignis enthält alle Ergebnisse, die nicht zum Ereignis A gehören. Beide Wahrscheinlichkeiten ergänzen sich zu 1. „Mindestens eins“ heißt eins oder mehr. „Höchstens eins“ heißt null oder eins."
+     ],
+     "formulas": [
+      [
+       "P(Gegenereignis von A) = 1 − P(A)"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Wie wahrscheinlich ist mindestens eine Sechs in zwei unabhängigen Würfen mit einem fairen Würfel?",
+       "steps": [
+        "Übersetze „mindestens eine“. Günstig sind eine Sechs oder zwei Sechsen.",
+        "Wähle das Gegenereignis. In beiden Würfen fällt keine Sechs.",
+        "Multipliziere die Einzelchancen, weil die Würfe unabhängig sind. (5/6) · (5/6) = 25/36.",
+        "Ziehe von 1 ab. P(mindestens eine Sechs) = 1 − 25/36 = 11/36."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "13.4",
+     "title": "Baumdiagramme und Pfadregeln",
+     "text": [
+      "Zeichne für jeden Versuchsschritt eine Stufe. Die Wahrscheinlichkeiten der Äste ab demselben Knoten ergeben zusammen 1. Multipliziere die Wahrscheinlichkeiten entlang eines ganzen Pfads. Addiere die Produkte aller verschiedenen Pfade, die zum gesuchten Ereignis gehören."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k13_17.png",
+       "caption": "Zwei rote Kugeln und eine blaue Kugel. Es wird zweimal ohne Zurücklegen gezogen."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Ziehe zweimal ohne Zurücklegen aus einem Beutel mit zwei roten und einer blauen Kugel. Finde P(genau einmal Rot).",
+       "steps": [
+        "Markiere die passenden Pfade im Baum. Rot–Blau und Blau–Rot.",
+        "Für Rot–Blau multiplizierst du 2/3 · 1/2 = 1/3.",
+        "Für Blau–Rot multiplizierst du 1/3 · 1 = 1/3. Nach Blau sind nur noch rote Kugeln im Beutel.",
+        "Addiere die zwei Wahrscheinlichkeiten. P(genau einmal Rot) = 2/3."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "13.5",
+     "title": "Ziehen mit und ohne Zurücklegen",
+     "text": [
+      "Beim Ziehen mit Zurücklegen legst du die erste Kugel wieder in den Beutel. Dann bleibt die Zusammensetzung gleich und die Ziehungen sind unabhängig. Ohne Zurücklegen gibt es weniger Kugeln im Beutel. Die Wahrscheinlichkeit der zweiten Farbe kann dann davon abhängen, welche Farbe zuerst gezogen wurde."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Wie ändert sich die Chance für genau einmal Rot, wenn du nach dem ersten Zug zurücklegst?",
+       "steps": [
+        "Schreibe die unveränderten Chancen für jeden Zug auf. P(Rot) = 2/3 und P(Blau) = 1/3.",
+        "Für Rot–Blau ergibt das 2/3 · 1/3 = 2/9.",
+        "Für Blau–Rot ergibt das 1/3 · 2/3 = 2/9.",
+        "Addiere 2/9 + 2/9 = 4/9. Ohne Zurücklegen waren es 2/3, also 6/9."
+       ]
+      }
+     ],
+     "source": ""
+    }
+   ],
+   "selftest": {
+    "task": "Eine faire Münze wird zweimal geworfen. Wie wahrscheinlich ist mindestens einmal Kopf?",
+    "steps": [
+     "Bilde das Gegenereignis. Es darf in keinem der beiden Würfe Kopf fallen. Es fällt also zweimal Zahl.",
+     "Die Chance für Zahl ist in jedem Wurf 1/2.",
+     "Multipliziere wegen der unabhängigen Würfe. P(zweimal Zahl) = 1/2 · 1/2 = 1/4.",
+     "Subtrahiere von 1. P(mindestens einmal Kopf) = 3/4 = 75 %."
+    ]
+   },
+   "bridge": "Gib eine Wahrscheinlichkeit als Bruch, Dezimalzahl oder Prozentwert an.",
+   "links": [
+    "Brüche",
+    "Prozentrechnung",
+    "Potenzen und Wurzeln"
+   ]
+  },
+  {
+   "n": 14,
+   "label": "14",
+   "title": "Ableitungen",
+   "intro": "Ausblick auf die Oberstufe. Beginne hier, wenn du Geradensteigungen und Parabeln schon gut kennst. Die Regeln zu e, Sinus und Kosinus bauen auf der Bedeutung der Ableitung auf.",
+   "subtopics": [
+    {
+     "code": "14.1",
+     "title": "Mittlere Änderungsrate und Sekante",
+     "text": [
+      "Eine Sekante ist die Gerade durch zwei Punkte des Graphen. Ihre Steigung ist die mittlere Änderungsrate im betrachteten Abschnitt. Sie beschreibt, wie sehr sich der Funktionswert pro x-Einheit im Durchschnitt ändert."
+     ],
+     "formulas": [
+      [
+       "$\\text{Mittlere Änderungsrate}\\ =\\ \\frac{f(x_{2})\\ -\\ f(x_{1})}{x_{2}\\ -\\ x_{1}}$",
+       "$x_{1}\\ \\neq \\ x_{2}$"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Berechne die mittlere Änderungsrate von f(x) = x² zwischen x = 1 und x = 3.",
+       "steps": [
+        "Berechne die Funktionswerte f(1) = 1² = 1 und f(3) = 3² = 9.",
+        "Bestimme die Änderung der x-Werte. Δx = 3 − 1 = 2.",
+        "Bestimme die Änderung der y-Werte. Δy = 9 − 1 = 8.",
+        "Teile Δy durch Δx. Die Sekante hat die Steigung 8 ÷ 2 = 4."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "14.2",
+     "title": "Momentane Steigung und Tangente",
+     "text": [
+      "Rückt der zweite Punkt immer näher an den ersten, nähern sich die Sekantensteigungen bei einer glatten Kurve der Tangentensteigung. Diese Steigung an genau einer Stelle heißt Ableitung. f′(1) bedeutet „Ableitung an der Stelle 1“. Die Funktion f′ gibt für jede Stelle, an der die Ableitung existiert, die passende Steigung an."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k14_18.png",
+       "caption": "Bei f(x) = x² hat die Tangente an der Stelle x = 1 die Steigung 2. Die Sekante durch die Punkte bei x = 1 und x = 3 hat die Steigung 4."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Nähere dich der Steigung von f(x) = x² an der Stelle 1.",
+       "steps": [
+        "Setze den ersten Punkt auf (1 | 1). Schreibe die zweite x-Stelle als 1 + h mit h ≠ 0.",
+        "Berechne die Höhenänderung. (1 + h)² − 1 = 1 + 2h + h² − 1 = 2h + h².",
+        "Teile durch die waagerechte Änderung h. (2h + h²) ÷ h = 2 + h.",
+        "Lasse h von beiden Seiten gegen 0 gehen. Zum Beispiel ergeben h = 0,1 und h = −0,1 die Steigungen 2,1 und 1,9. Der Grenzwert ist 2. Also gilt f′(1) = 2."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "14.3",
+     "title": "Potenzregel, Faktorregel und Summenregel",
+     "text": [
+      "Bei xⁿ mit einer positiven ganzen Hochzahl n ziehst du n als Faktor nach vorn und verringerst die Hochzahl um 1. Ein fester Faktor vor einer Potenz bleibt beim Ableiten dieses Summanden erhalten. Leite jeden Summanden einzeln ab. Eine Konstante hat die Ableitung 0, weil ihr Graph waagerecht ist."
+     ],
+     "formulas": [
+      [
+       "Ableitung von xⁿ",
+       "n · xⁿ⁻¹",
+       "Ableitung einer Konstanten",
+       "0"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Leite f(x) = 3x³ − 2x² + 5x − 7 ab.",
+       "steps": [
+        "Leite den ersten Summanden ab. Aus x³ wird 3x². Der Faktor 3 bleibt, also entsteht 9x².",
+        "Leite −2x² ab. Aus x² wird 2x. Mit dem Faktor −2 ergibt sich −4x.",
+        "Leite 5x und −7 getrennt ab. Aus 5x wird 5 und aus der Konstanten −7 wird 0.",
+        "Setze die Teilergebnisse zusammen. f′(x) = 9x² − 4x + 5."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "14.4",
+     "title": "Steigen, Fallen und waagerechte Tangenten",
+     "text": [
+      "Ist f′ auf einem ganzen Intervall positiv, steigt die Funktion dort. Ist f′ dort negativ, fällt die Funktion. Wo f′(x) = 0 gilt, hat der Graph eine waagerechte Tangente. Von Minus nach Plus entsteht ein Tiefpunkt, von Plus nach Minus ein Hochpunkt."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Untersuche f(x) = x² auf Steigen, Fallen und einen Tiefpunkt.",
+       "steps": [
+        "Leite ab. Die Ableitungsfunktion ist f′(x) = 2x.",
+        "Setze f′(x) = 0 und löse 2x = 0. Die waagerechte Tangente liegt bei x = 0.",
+        "Für alle x < 0 ist 2x negativ. Für alle x > 0 ist 2x positiv. Der Graph fällt links und steigt rechts.",
+        "Der Wechsel von Minus zu Plus zeigt einen Tiefpunkt. Mit f(0) = 0 liegt er bei (0 | 0)."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "14.5",
+     "title": "Ein einfaches Tangentenbeispiel",
+     "text": [
+      "Berechne zuerst den Berührpunkt und die Steigung. Setze beides in die Geradengleichung y = mx + b ein und löse nach b auf."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "f(2) ist die Höhe am Graphen. f′(2) ist seine Steigung an dieser Stelle. Bei f(x) = x³ sind das 8 und 12."
+     ],
+     "examples": [
+      {
+       "task": "Bestimme die Tangente an f(x) = x² bei x = 1.",
+       "steps": [
+        "Berechne f(1) = 1. Der Berührpunkt ist P(1 | 1).",
+        "Leite ab. Aus f′(x) = 2x folgt m = f′(1) = 2.",
+        "Setze P und m in y = mx + b ein. Aus 1 = 2 · 1 + b folgt b = −1.",
+        "Schreibe die Tangentengleichung y = 2x − 1. Bei x = 1 hat sie den Wert 1, wie der Graph."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "14.6",
+     "title": "Die e-Funktion ableiten",
+     "text": [
+      "Die Zahl e ist eine feste Zahl mit e ≈ 2,71828. In eˣ steht x im Exponenten. Die Funktion ist an jeder Stelle so steil, wie ihr Funktionswert groß ist. Bei x = 0 sind Höhe und Steigung jeweils 1. Ein konstanter Faktor vor eˣ bleibt beim Ableiten erhalten."
+     ],
+     "formulas": [
+      [
+       "f(x) = eˣ ⇒ f′(x) = eˣ"
+      ]
+     ],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k14_19.png",
+       "caption": "Der Graph von eˣ und seine Tangente bei x = 0. Die Tangente y = x + 1 hat die Steigung 1."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Leite f(x) = 3eˣ − 2 ab und berechne die Steigung bei x = 0.",
+       "steps": [
+        "Erkenne eˣ als Exponentialfunktion. Ihr Exponent ist x.",
+        "Durch Ableiten bleibt eˣ erhalten. Der konstante Faktor 3 bleibt ebenfalls stehen.",
+        "Die Konstante −2 liefert 0. Damit ist f′(x) = 3eˣ.",
+        "Setze x = 0 ein. Weil e⁰ = 1, gilt f′(0) = 3. Das ist die Steigung, während f(0) = 1 die Höhe ist."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "14.7",
+     "title": "Kettenregel und innere Funktion",
+     "text": [
+      "Bei verschachtelten Funktionen wird das Ergebnis der inneren Funktion in die äußere Funktion eingesetzt. Erkenne die Verschachtelung an einer Klammer, einem ganzen Winkel oder einem ganzen Exponenten. Leite zuerst außen ab, lasse den inneren Ausdruck dabei stehen und multipliziere anschließend mit seiner Ableitung."
+     ],
+     "formulas": [
+      [
+       "F(x) = f(g(x)) ⇒ F′(x) = f′(g(x)) · g′(x)"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Vergiss den inneren Faktor nicht. Bei einer linearen inneren Funktion ist er eine Konstante. Bei einer inneren Funktion wie x² hängt er weiter von x ab."
+     ],
+     "examples": [
+      {
+       "task": "Leite f(x) = (2x + 1)³ ab.",
+       "steps": [
+        "Die innere Funktion ist u(x) = 2x + 1. Sie wird als Ganzes hoch 3 genommen.",
+        "Leite außen nach u ab. Aus u³ wird 3u². Setze u = 2x + 1 wieder ein.",
+        "Leite innen nach x ab. u′(x) = 2.",
+        "Multipliziere beide Ergebnisse. f′(x) = 3(2x + 1)² · 2 = 6(2x + 1)²."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "14.8",
+     "title": "e-Funktionen mit einem Term im Exponenten",
+     "text": [
+      "Steht im Exponenten ein ganzer Term u(x), brauchst du die Kettenregel. Die äußere e-Funktion bleibt erhalten und der Exponent bleibt derselbe. Dazu kommt der Faktor u′(x). Kurz gesagt gilt für F(x) = exp(u(x)) die Ableitung F′(x) = exp(u(x)) · u′(x). Die Schreibweise exp(t) bedeutet e hoch t."
+     ],
+     "formulas": [],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Leite f(x) = ${e}^{x^{2}\\ -\\ 1}$ ab.",
+       "steps": [
+        "Lies den ganzen Exponenten als innere Funktion u(x) = x² − 1.",
+        "Die äußere Funktion ist ${e}^{u}$. Ihre Ableitung nach u ist wieder ${e}^{u}$.",
+        "Leite innen ab. Aus x² − 1 wird u′(x) = 2x.",
+        "Setze den Exponenten wieder ein und multipliziere. f′(x) = 2x · ${e}^{x^{2}\\ -\\ 1}$."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "14.9",
+     "title": "Produktregel für zwei Funktionen",
+     "text": [
+      "Hängen beide Faktoren von x ab, entstehen zwei Summanden. Im ersten leitest du den ersten Faktor ab und lässt den zweiten stehen. Im zweiten lässt du den ersten Faktor stehen und leitest den zweiten ab."
+     ],
+     "formulas": [
+      [
+       "F(x) = u(x) · v(x) ⇒ F′(x) = u′(x) · v(x) + u(x) · v′(x)"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [
+      "Das Produkt der beiden Ableitungen ist im Allgemeinen falsch. Bei einem konstanten Faktor geht die Produktregel in die Faktorregel über, weil die Ableitung der Konstante null ist."
+     ],
+     "examples": [
+      {
+       "task": "Leite f(x) = (x² + 1) · eˣ ab.",
+       "steps": [
+        "Setze u(x) = x² + 1 und v(x) = eˣ. Beide Faktoren hängen von x ab.",
+        "Leite die Faktoren einzeln ab. u′(x) = 2x und v′(x) = eˣ.",
+        "Bilde die beiden Produkte und addiere sie. f′(x) = 2x · eˣ + (x² + 1) · eˣ.",
+        "Klammere eˣ aus. Das Ergebnis ist eˣ · (x² + 2x + 1)."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "14.10",
+     "title": "Sinus und Kosinus im Bogenmaß ableiten",
+     "text": [
+      "Bei diesen Formeln steht der Winkel x im Bogenmaß. Eine volle Umdrehung entspricht 2π, 180° entsprechen π und 90° entsprechen π/2. Stelle den Taschenrechner für Beispiele mit Bogenmaß auf RAD. Aus Sinus wird Kosinus. Aus Kosinus wird Minus-Sinus."
+     ],
+     "formulas": [
+      [
+       "f(x) = sin x ⇒ f′(x) = cos x"
+      ],
+      [
+       "g(x) = cos x ⇒ g′(x) = −sin x"
+      ]
+     ],
+     "tables": [],
+     "figures": [
+      {
+       "src": "assets/regelheft_images/k14_20.png",
+       "caption": "Die gestrichelte Kosinuskurve zeigt die Steigung des Sinus. Bei x = 0 steigt der Sinus mit Steigung 1. Bei x = π/2 ist seine Tangente waagerecht."
+      }
+     ],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Leite f(x) = 2 sin x + 3 cos x ab und bestimme f′(0).",
+       "steps": [
+        "Lies die Summe aus zwei Termen. Die Faktoren 2 und 3 sind konstant.",
+        "Leite 2 sin x zu 2 cos x ab.",
+        "Leite 3 cos x zu −3 sin x ab. So ergibt sich f′(x) = 2 cos x − 3 sin x.",
+        "Setze x = 0 im Bogenmaß ein. Mit cos 0 = 1 und sin 0 = 0 erhältst du f′(0) = 2."
+       ]
+      }
+     ],
+     "source": ""
+    },
+    {
+     "code": "14.11",
+     "title": "Sinus und Kosinus mit Ketten- und Produktregel",
+     "text": [
+      "Bei einem Term im Winkel verwendest du die Kettenregel. Bei einem Produkt von zwei veränderlichen Faktoren verwendest du die Produktregel. Ein Produkt kann auch einen verschachtelten Faktor enthalten. Dann brauchst du beide Regeln."
+     ],
+     "formulas": [
+      [
+       "F(x) = sin(u(x)) ⇒ F′(x) = cos(u(x)) · u′(x)"
+      ],
+      [
+       "F(x) = cos(u(x)) ⇒ F′(x) = −sin(u(x)) · u′(x)"
+      ]
+     ],
+     "tables": [],
+     "figures": [],
+     "cautions": [],
+     "examples": [
+      {
+       "task": "Leite f(x) = cos(3x) ab.",
+       "steps": [
+        "Erkenne den Kosinus als äußere Funktion und u(x) = 3x als innere Funktion.",
+        "Leite außen ab. Aus cos u wird −sin u. Der Winkel 3x bleibt im Sinus stehen.",
+        "Leite innen ab. u′(x) = 3.",
+        "Multipliziere äußere und innere Ableitung. f′(x) = −3 sin(3x)."
+       ]
+      },
+      {
+       "task": "Leite f(x) = x² · sin x ab und prüfe die Steigung bei x = π/2.",
+       "steps": [
+        "Zerlege das Produkt in u(x) = x² und v(x) = sin x.",
+        "Leite beide Teile ab. u′(x) = 2x und v′(x) = cos x.",
+        "Setze in die Produktregel ein. f′(x) = 2x sin x + x² cos x.",
+        "Bei x = π/2 gilt sin(π/2) = 1 und cos(π/2) = 0. Also ist f′(π/2) = π."
+       ]
+      }
+     ],
+     "source": "OpenStax zu den Ableitungsregeln"
+    }
+   ],
+   "selftest": {
+    "task": "Leite g(x) = eˣ · cos(2x) ab.",
+    "steps": [
+     "Setze u(x) = eˣ und v(x) = cos(2x). Du brauchst für das Gesamtprodukt die Produktregel.",
+     "Leite u ab. u′(x) = eˣ.",
+     "Leite v mit der Kettenregel ab. Die äußere Ableitung liefert −sin(2x), die innere den Faktor 2. Also v′(x) = −2 sin(2x).",
+     "Setze in u′v + uv′ ein und klammere eˣ aus. g′(x) = eˣ · (cos(2x) − 2 sin(2x))."
+    ]
+   },
+   "bridge": "Die mittlere Änderungsrate nutzt dieselbe Rechnung wie das Steigungsdreieck einer Geraden.",
+   "links": [
+    "Potenzen und Wurzeln",
+    "Gleichungen",
+    "Lineare Funktionen",
+    "Quadratische Gleichungen"
+   ]
+  }
+ ]
+}

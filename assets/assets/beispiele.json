@@ -1,0 +1,2500 @@
+{
+ "examples": [
+  {
+   "topic": 1,
+   "tasks": [
+    [
+     1,
+     4
+    ]
+   ],
+   "title": "Addieren und Subtrahieren",
+   "task": "Berechne $-8+13$.",
+   "steps": [
+    "Starte auf dem Zahlenstrahl bei $-8$.",
+    "Plus 13 heißt: 13 Schritte nach rechts. Nach 8 Schritten bist du bei $0$.",
+    "Es bleiben noch $13-8=5$ Schritte nach rechts.",
+    "Ergebnis: $-8+13=5$."
+   ],
+   "topicTitle": "Rechnen mit negativen Zahlen"
+  },
+  {
+   "topic": 1,
+   "tasks": [
+    [
+     5,
+     6
+    ]
+   ],
+   "title": "Minus vor einer negativen Zahl",
+   "task": "Berechne $-12-(-5)$.",
+   "steps": [
+    "Zwei Minuszeichen hintereinander: $-(-5)$ wird zu $+5$.",
+    "Die Aufgabe heißt jetzt $-12+5$.",
+    "Von $-12$ aus 5 Schritte nach rechts.",
+    "Ergebnis: $-12-(-5)=-7$."
+   ],
+   "topicTitle": "Rechnen mit negativen Zahlen"
+  },
+  {
+   "topic": 1,
+   "tasks": [
+    [
+     7,
+     10
+    ]
+   ],
+   "title": "Multiplizieren mit Vorzeichen",
+   "task": "Berechne $(-6)\\cdot(-7)\\cdot(-2)$.",
+   "steps": [
+    "Rechne zuerst ohne Vorzeichen: $6\\cdot 7\\cdot 2=84$.",
+    "Zähle die Minuszeichen: Es sind drei.",
+    "Eine ungerade Anzahl Minuszeichen ergibt ein negatives Ergebnis.",
+    "Ergebnis: $(-6)\\cdot(-7)\\cdot(-2)=-84$."
+   ],
+   "topicTitle": "Rechnen mit negativen Zahlen"
+  },
+  {
+   "topic": 1,
+   "tasks": [
+    [
+     11,
+     13
+    ]
+   ],
+   "title": "Dividieren mit Vorzeichen",
+   "task": "Berechne $(-91):(-7)$.",
+   "steps": [
+    "Rechne zuerst ohne Vorzeichen: $91:7=13$.",
+    "Beide Zahlen sind negativ, die Vorzeichen sind also gleich.",
+    "Gleiche Vorzeichen ergeben ein positives Ergebnis.",
+    "Ergebnis: $(-91):(-7)=13$."
+   ],
+   "topicTitle": "Rechnen mit negativen Zahlen"
+  },
+  {
+   "topic": 1,
+   "tasks": [
+    [
+     14,
+     25
+    ]
+   ],
+   "title": "Klammer, Punkt vor Strich",
+   "task": "Berechne $(3-8)\\cdot(-2)-(-12):4$.",
+   "steps": [
+    "Klammer zuerst: $3-8=-5$.",
+    "Punktrechnungen: $(-5)\\cdot(-2)=10$ und $(-12):4=-3$.",
+    "Jetzt die Strichrechnung: $10-(-3)=10+3$.",
+    "Ergebnis: $13$."
+   ],
+   "topicTitle": "Rechnen mit negativen Zahlen"
+  },
+  {
+   "topic": 2,
+   "tasks": [
+    [
+     1,
+     5
+    ]
+   ],
+   "title": "Kürzen",
+   "task": "Kürze $\\frac{18}{45}$ so weit wie möglich.",
+   "steps": [
+    "Suche den größten Teiler, der in 18 und in 45 passt: Das ist 9.",
+    "Teile den Zähler durch 9: $18:9=2$.",
+    "Teile den Nenner durch 9: $45:9=5$.",
+    "Ergebnis: $\\frac{18}{45}=\\frac{2}{5}$."
+   ],
+   "topicTitle": "Bruchrechnung"
+  },
+  {
+   "topic": 2,
+   "tasks": [
+    [
+     6,
+     6
+    ]
+   ],
+   "title": "Gleiche Nenner addieren",
+   "task": "Berechne $\\frac{3}{11}+\\frac{5}{11}$.",
+   "steps": [
+    "Die Nenner sind gleich, nämlich 11.",
+    "Addiere nur die Zähler: $3+5=8$.",
+    "Der Nenner bleibt 11.",
+    "Ergebnis: $\\frac{8}{11}$. Kürzen geht hier nicht."
+   ],
+   "topicTitle": "Bruchrechnung"
+  },
+  {
+   "topic": 2,
+   "tasks": [
+    [
+     7,
+     10
+    ]
+   ],
+   "title": "Verschiedene Nenner addieren",
+   "task": "Berechne $\\frac{2}{3}+\\frac{3}{4}$.",
+   "steps": [
+    "Gemeinsamer Nenner: das kleinste gemeinsame Vielfache von 3 und 4 ist 12.",
+    "Erweitere: $\\frac{2}{3}=\\frac{8}{12}$ und $\\frac{3}{4}=\\frac{9}{12}$.",
+    "Zähler addieren: $\\frac{8}{12}+\\frac{9}{12}=\\frac{17}{12}$.",
+    "Als gemischte Zahl: $\\frac{17}{12}=1\\frac{5}{12}$."
+   ],
+   "topicTitle": "Bruchrechnung"
+  },
+  {
+   "topic": 2,
+   "tasks": [
+    [
+     11,
+     15
+    ]
+   ],
+   "title": "Brüche subtrahieren",
+   "task": "Berechne $\\frac{7}{10}-\\frac{1}{4}$.",
+   "steps": [
+    "Gemeinsamer Nenner von 10 und 4: 20.",
+    "Erweitere: $\\frac{7}{10}=\\frac{14}{20}$ und $\\frac{1}{4}=\\frac{5}{20}$.",
+    "Zähler subtrahieren: $\\frac{14}{20}-\\frac{5}{20}=\\frac{9}{20}$.",
+    "Kürzen geht nicht. Ergebnis: $\\frac{9}{20}$."
+   ],
+   "topicTitle": "Bruchrechnung"
+  },
+  {
+   "topic": 2,
+   "tasks": [
+    [
+     16,
+     20
+    ]
+   ],
+   "title": "Brüche multiplizieren",
+   "task": "Berechne $\\frac{5}{12}\\cdot\\frac{8}{15}$.",
+   "steps": [
+    "Kürze über Kreuz: 5 und 15 durch 5 ergibt 1 und 3.",
+    "Kürze über Kreuz: 8 und 12 durch 4 ergibt 2 und 3.",
+    "Jetzt: $\\frac{1}{3}\\cdot\\frac{2}{3}$. Zähler mal Zähler, Nenner mal Nenner.",
+    "Ergebnis: $\\frac{2}{9}$."
+   ],
+   "topicTitle": "Bruchrechnung"
+  },
+  {
+   "topic": 2,
+   "tasks": [
+    [
+     21,
+     25
+    ]
+   ],
+   "title": "Durch einen Bruch teilen",
+   "task": "Berechne $\\frac{4}{5}:\\frac{6}{7}$.",
+   "steps": [
+    "Der Kehrwert von $\\frac{6}{7}$ ist $\\frac{7}{6}$.",
+    "Aus dem Teilen wird Malnehmen: $\\frac{4}{5}\\cdot\\frac{7}{6}$.",
+    "Kürze 4 und 6 durch 2: $\\frac{2}{5}\\cdot\\frac{7}{3}$.",
+    "Ergebnis: $\\frac{14}{15}$."
+   ],
+   "topicTitle": "Bruchrechnung"
+  },
+  {
+   "topic": 3,
+   "tasks": [
+    [
+     1,
+     5
+    ]
+   ],
+   "title": "Prozentwert berechnen",
+   "task": "Berechne 35 % von 160 €.",
+   "steps": [
+    "Gegeben: Grundwert $G=160$ € und $p\\,\\%=35\\,\\%$.",
+    "Schreibe p % als Dezimalzahl: $35\\,\\%=0{,}35$.",
+    "Formel: $W=G\\cdot p\\,\\%$.",
+    "$W=160\\cdot 0{,}35=56$. Ergebnis: 56 €."
+   ],
+   "topicTitle": "Prozent- und Zinsrechnung"
+  },
+  {
+   "topic": 3,
+   "tasks": [
+    [
+     6,
+     10
+    ],
+    [
+     25,
+     25
+    ]
+   ],
+   "title": "Prozentsatz berechnen",
+   "task": "Wie viel Prozent sind 36 von 240?",
+   "steps": [
+    "Der Teil ist $W=36$, das Ganze ist $G=240$.",
+    "Formel: $p\\,\\%=W:G$.",
+    "$36:240=0{,}15$.",
+    "$0{,}15\\cdot 100=15$. Ergebnis: 15 %."
+   ],
+   "topicTitle": "Prozent- und Zinsrechnung"
+  },
+  {
+   "topic": 3,
+   "tasks": [
+    [
+     11,
+     14
+    ]
+   ],
+   "title": "Grundwert berechnen",
+   "task": "40 % sind 26. Berechne den Grundwert.",
+   "steps": [
+    "Gegeben: $W=26$ und $p\\,\\%=40\\,\\%=0{,}4$.",
+    "Formel: $G=W:p\\,\\%$.",
+    "$G=26:0{,}4=65$.",
+    "Probe: $65\\cdot 0{,}4=26$. Ergebnis: $G=65$."
+   ],
+   "topicTitle": "Prozent- und Zinsrechnung"
+  },
+  {
+   "topic": 3,
+   "tasks": [
+    [
+     15,
+     16
+    ]
+   ],
+   "title": "Rabatt oder Aufschlag",
+   "task": "Ein Fahrrad kostet 320 €. Es gibt 30 % Rabatt. Wie viel kostet es jetzt?",
+   "steps": [
+    "Nach dem Rabatt bleiben $100\\,\\%-30\\,\\%=70\\,\\%$.",
+    "Der Änderungsfaktor ist $0{,}7$.",
+    "Neuer Preis: $320\\cdot 0{,}7=224$.",
+    "Ergebnis: Das Fahrrad kostet jetzt 224 €."
+   ],
+   "topicTitle": "Prozent- und Zinsrechnung"
+  },
+  {
+   "topic": 3,
+   "tasks": [
+    [
+     17,
+     18
+    ]
+   ],
+   "title": "Alten Preis zurückrechnen",
+   "task": "Nach einer Erhöhung um 15 % kostet ein Ticket 46 €. Was kostete es vorher?",
+   "steps": [
+    "Der neue Preis ist $100\\,\\%+15\\,\\%=115\\,\\%$ vom alten Preis.",
+    "Der Änderungsfaktor ist $1{,}15$.",
+    "Rückwärts teilen: $46:1{,}15=40$.",
+    "Probe: $40\\cdot 1{,}15=46$. Ergebnis: vorher 40 €."
+   ],
+   "topicTitle": "Prozent- und Zinsrechnung"
+  },
+  {
+   "topic": 3,
+   "tasks": [
+    [
+     19,
+     20
+    ]
+   ],
+   "title": "Prozentuale Änderung",
+   "task": "Ein Preis steigt von 80 € auf 92 €. Um wie viel Prozent ist er gestiegen?",
+   "steps": [
+    "Unterschied: $92-80=12$ €.",
+    "Teile durch den alten Wert: $12:80=0{,}15$.",
+    "$0{,}15=15\\,\\%$.",
+    "Ergebnis: Der Preis ist um 15 % gestiegen."
+   ],
+   "topicTitle": "Prozent- und Zinsrechnung"
+  },
+  {
+   "topic": 3,
+   "tasks": [
+    [
+     21,
+     21
+    ]
+   ],
+   "title": "Zwei Änderungen nacheinander",
+   "task": "Ein Preis von 200 € wird erst um 20 % erhöht und dann um 20 % gesenkt. Wie hoch ist der Endpreis?",
+   "steps": [
+    "Die Faktoren sind $1{,}2$ (plus 20 %) und $0{,}8$ (minus 20 %).",
+    "Nach der Erhöhung: $200\\cdot 1{,}2=240$ €.",
+    "Die Senkung bezieht sich auf 240 €: $240\\cdot 0{,}8=192$ €.",
+    "Ergebnis: 192 €, also 8 € weniger als am Anfang."
+   ],
+   "topicTitle": "Prozent- und Zinsrechnung"
+  },
+  {
+   "topic": 3,
+   "tasks": [
+    [
+     22,
+     22
+    ]
+   ],
+   "title": "Zinsen für ein Jahr",
+   "task": "2500 € werden ein Jahr lang zu 1,5 % angelegt. Wie viele Zinsen gibt es?",
+   "steps": [
+    "Kapital $K=2500$ €, Zinssatz $1{,}5\\,\\%=0{,}015$.",
+    "Zinsen $=K\\cdot$ Zinssatz.",
+    "$2500\\cdot 0{,}015=37{,}5$.",
+    "Ergebnis: Es gibt 37,50 € Zinsen."
+   ],
+   "topicTitle": "Prozent- und Zinsrechnung"
+  },
+  {
+   "topic": 3,
+   "tasks": [
+    [
+     23,
+     24
+    ]
+   ],
+   "title": "Zinseszins und Wachstum",
+   "task": "4000 € werden 3 Jahre lang zu 2,5 % mit Zinseszins angelegt. Wie hoch ist das Endkapital?",
+   "steps": [
+    "Jedes Jahr wird mit dem Faktor $1{,}025$ multipliziert.",
+    "Nach 1 Jahr: $4000\\cdot 1{,}025=4100$ €. Nach 2 Jahren: $4100\\cdot 1{,}025=4202{,}50$ €.",
+    "Nach 3 Jahren: $4202{,}50\\cdot 1{,}025\\approx 4307{,}56$ €.",
+    "Kurz: $4000\\cdot 1{,}025^{3}\\approx 4307{,}56$ €."
+   ],
+   "topicTitle": "Prozent- und Zinsrechnung"
+  },
+  {
+   "topic": 4,
+   "tasks": [
+    [
+     1,
+     4
+    ]
+   ],
+   "title": "1. und 2. binomische Formel",
+   "task": "Multipliziere aus: $(x-6)^{2}$.",
+   "steps": [
+    "2. binomische Formel: $(a-b)^{2}=a^{2}-2ab+b^{2}$ mit $a=x$ und $b=6$.",
+    "$a^{2}=x^{2}$, $2ab=2\\cdot x\\cdot 6=12x$, $b^{2}=36$.",
+    "Einsetzen, das Minus steht beim Mittelglied.",
+    "Ergebnis: $x^{2}-12x+36$."
+   ],
+   "topicTitle": "Binomische Formeln"
+  },
+  {
+   "topic": 4,
+   "tasks": [
+    [
+     5,
+     6
+    ]
+   ],
+   "title": "3. binomische Formel",
+   "task": "Multipliziere aus: $(3x+5)(3x-5)$.",
+   "steps": [
+    "Gleiche Glieder, einmal Plus und einmal Minus: 3. binomische Formel $(a+b)(a-b)=a^{2}-b^{2}$.",
+    "Hier ist $a=3x$ und $b=5$.",
+    "$a^{2}=9x^{2}$ und $b^{2}=25$.",
+    "Ergebnis: $9x^{2}-25$."
+   ],
+   "topicTitle": "Binomische Formeln"
+  },
+  {
+   "topic": 4,
+   "tasks": [
+    [
+     7,
+     13
+    ]
+   ],
+   "title": "Binomische Formel mit Bruch",
+   "task": "Multipliziere aus: $(\\frac{1}{3}x+6)^{2}$.",
+   "steps": [
+    "1. binomische Formel mit $a=\\frac{1}{3}x$ und $b=6$.",
+    "$a^{2}=\\frac{1}{9}x^{2}$ und $b^{2}=36$.",
+    "Mittelglied: $2ab=2\\cdot\\frac{1}{3}x\\cdot 6=4x$.",
+    "Ergebnis: $\\frac{1}{9}x^{2}+4x+36$."
+   ],
+   "topicTitle": "Binomische Formeln"
+  },
+  {
+   "topic": 4,
+   "tasks": [
+    [
+     14,
+     15
+    ],
+    [
+     17,
+     18
+    ],
+    [
+     21,
+     22
+    ]
+   ],
+   "title": "Faktorisieren mit 1. oder 2. Formel",
+   "task": "Faktorisiere: $9x^{2}-30x+25$.",
+   "steps": [
+    "Erstes und letztes Glied sind Quadrate: $9x^{2}=(3x)^{2}$ und $25=5^{2}$.",
+    "Prüfe das Mittelglied: $2\\cdot 3x\\cdot 5=30x$. Es passt.",
+    "Das Mittelglied hat ein Minus, also 2. binomische Formel.",
+    "Ergebnis: $(3x-5)^{2}$."
+   ],
+   "topicTitle": "Binomische Formeln"
+  },
+  {
+   "topic": 4,
+   "tasks": [
+    [
+     16,
+     16
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "title": "Faktorisieren mit 3. Formel",
+   "task": "Faktorisiere: $25x^{2}-36$.",
+   "steps": [
+    "Zwei Quadrate mit Minus dazwischen: 3. binomische Formel.",
+    "$25x^{2}=(5x)^{2}$ und $36=6^{2}$.",
+    "Also $a=5x$ und $b=6$.",
+    "Ergebnis: $(5x+6)(5x-6)$."
+   ],
+   "topicTitle": "Binomische Formeln"
+  },
+  {
+   "topic": 4,
+   "tasks": [
+    [
+     23,
+     23
+    ]
+   ],
+   "title": "Zweimal faktorisieren",
+   "task": "Faktorisiere: $x^{4}-16$.",
+   "steps": [
+    "$x^{4}=(x^{2})^{2}$ und $16=4^{2}$: $x^{4}-16=(x^{2}+4)(x^{2}-4)$.",
+    "$x^{2}-4$ ist wieder eine 3. binomische Formel: $(x+2)(x-2)$.",
+    "$x^{2}+4$ lässt sich nicht weiter zerlegen.",
+    "Ergebnis: $(x^{2}+4)(x+2)(x-2)$."
+   ],
+   "topicTitle": "Binomische Formeln"
+  },
+  {
+   "topic": 4,
+   "tasks": [
+    [
+     24,
+     25
+    ]
+   ],
+   "title": "Vereinfachen mit zwei Klammern",
+   "task": "Vereinfache: $(x+5)^{2}-(x-1)^{2}$.",
+   "steps": [
+    "Erste Klammer: $(x+5)^{2}=x^{2}+10x+25$.",
+    "Zweite Klammer: $(x-1)^{2}=x^{2}-2x+1$.",
+    "Minus vor der Klammer dreht alle Vorzeichen: $x^{2}+10x+25-x^{2}+2x-1$.",
+    "Zusammenfassen: $12x+24$."
+   ],
+   "topicTitle": "Binomische Formeln"
+  },
+  {
+   "topic": 5,
+   "tasks": [
+    [
+     1,
+     2
+    ]
+   ],
+   "title": "Gleiche Basis",
+   "task": "Vereinfache: $\\frac{y^{4}\\cdot y^{9}}{y^{5}}$.",
+   "steps": [
+    "Beim Malnehmen werden die Exponenten addiert: $y^{4}\\cdot y^{9}=y^{13}$.",
+    "Beim Teilen werden sie subtrahiert: $y^{13}:y^{5}=y^{13-5}$.",
+    "$13-5=8$.",
+    "Ergebnis: $y^{8}$."
+   ],
+   "topicTitle": "Potenzgesetze"
+  },
+  {
+   "topic": 5,
+   "tasks": [
+    [
+     3,
+     3
+    ]
+   ],
+   "title": "Potenz einer Potenz",
+   "task": "Vereinfache: $(x^{3})^{5}$.",
+   "steps": [
+    "$(x^{3})^{5}$ heißt: $x^{3}$ fünfmal malnehmen.",
+    "Das sind $3+3+3+3+3$ Faktoren $x$. Kürzer: Exponenten malnehmen.",
+    "$3\\cdot 5=15$.",
+    "Ergebnis: $x^{15}$."
+   ],
+   "topicTitle": "Potenzgesetze"
+  },
+  {
+   "topic": 5,
+   "tasks": [
+    [
+     4,
+     5
+    ]
+   ],
+   "title": "Gleicher Exponent",
+   "task": "Berechne $4^{3}\\cdot 25^{3}$.",
+   "steps": [
+    "Der Exponent ist gleich: $a^{n}\\cdot b^{n}=(a\\cdot b)^{n}$.",
+    "$4\\cdot 25=100$, also $100^{3}$.",
+    "$100^{3}=100\\cdot 100\\cdot 100$.",
+    "Ergebnis: $1\\,000\\,000$."
+   ],
+   "topicTitle": "Potenzgesetze"
+  },
+  {
+   "topic": 5,
+   "tasks": [
+    [
+     6,
+     8
+    ]
+   ],
+   "title": "Hoch 0 und negativer Exponent",
+   "task": "Berechne $4b^{0}+10^{-2}$.",
+   "steps": [
+    "Alles hoch 0 ist 1: $b^{0}=1$, also $4b^{0}=4$.",
+    "Negativer Exponent heißt Kehrwert: $10^{-2}=\\frac{1}{10^{2}}=\\frac{1}{100}$.",
+    "$\\frac{1}{100}=0{,}01$.",
+    "Ergebnis: $4+0{,}01=4{,}01$."
+   ],
+   "topicTitle": "Potenzgesetze"
+  },
+  {
+   "topic": 5,
+   "tasks": [
+    [
+     9,
+     13
+    ]
+   ],
+   "title": "Zahlen und Potenzen",
+   "task": "Vereinfache: $(3y^{4})^{2}\\cdot 2y$.",
+   "steps": [
+    "In der Klammer wird jeder Faktor quadriert: $3^{2}=9$ und $(y^{4})^{2}=y^{8}$.",
+    "Jetzt: $9y^{8}\\cdot 2y$. Zahlen malnehmen: $9\\cdot 2=18$.",
+    "Potenzen: $y^{8}\\cdot y^{1}=y^{9}$.",
+    "Ergebnis: $18y^{9}$."
+   ],
+   "topicTitle": "Potenzgesetze"
+  },
+  {
+   "topic": 5,
+   "tasks": [
+    [
+     14,
+     15
+    ]
+   ],
+   "title": "Negativer Exponent beim Bruch",
+   "task": "Berechne $(\\frac{3}{4})^{-2}$.",
+   "steps": [
+    "Negativer Exponent: Bruch umdrehen. $(\\frac{3}{4})^{-2}=(\\frac{4}{3})^{2}$.",
+    "Zähler und Nenner quadrieren: $\\frac{16}{9}$.",
+    "Als gemischte Zahl: $\\frac{16}{9}=1\\frac{7}{9}$.",
+    "Ergebnis: $\\frac{16}{9}$."
+   ],
+   "topicTitle": "Potenzgesetze"
+  },
+  {
+   "topic": 5,
+   "tasks": [
+    [
+     16,
+     17
+    ]
+   ],
+   "title": "Exponenten mit Variablen",
+   "task": "Vereinfache: $\\frac{a^{2n+1}}{a^{n-2}}$.",
+   "steps": [
+    "Gleiche Basis beim Teilen: Exponenten subtrahieren.",
+    "$(2n+1)-(n-2)=2n+1-n+2$. Achtung, Minus vor der Klammer.",
+    "$2n-n+1+2=n+3$.",
+    "Ergebnis: $a^{n+3}$."
+   ],
+   "topicTitle": "Potenzgesetze"
+  },
+  {
+   "topic": 5,
+   "tasks": [
+    [
+     18,
+     20
+    ]
+   ],
+   "title": "Minus und Klammer",
+   "task": "Berechne $(-3)^{4}$ und $-3^{4}$.",
+   "steps": [
+    "$(-3)^{4}$: Das Minus steht in der Klammer und wird mitpotenziert: $(-3)\\cdot(-3)\\cdot(-3)\\cdot(-3)$.",
+    "Vier Minuszeichen sind eine gerade Anzahl: $(-3)^{4}=81$.",
+    "$-3^{4}$: Ohne Klammer gilt die Potenz nur für die 3: $-(3\\cdot 3\\cdot 3\\cdot 3)$.",
+    "Ergebnis: $-3^{4}=-81$."
+   ],
+   "topicTitle": "Potenzgesetze"
+  },
+  {
+   "topic": 5,
+   "tasks": [
+    [
+     21,
+     22
+    ]
+   ],
+   "title": "Bruch im Exponenten",
+   "task": "Berechne $16^{\\frac{3}{4}}$.",
+   "steps": [
+    "Der Nenner 4 bedeutet: vierte Wurzel. $\\sqrt[4]{16}=2$, denn $2\\cdot 2\\cdot 2\\cdot 2=16$.",
+    "Der Zähler 3 bedeutet: hoch 3.",
+    "$2^{3}=8$.",
+    "Ergebnis: $16^{\\frac{3}{4}}=8$."
+   ],
+   "topicTitle": "Potenzgesetze"
+  },
+  {
+   "topic": 5,
+   "tasks": [
+    [
+     23,
+     25
+    ]
+   ],
+   "title": "Mehrere Basen",
+   "task": "Vereinfache: $\\frac{x^{5}y^{4}}{x^{2}y}$.",
+   "steps": [
+    "Jede Basis für sich: zuerst $x$. $x^{5}:x^{2}=x^{3}$.",
+    "Dann $y$. Denk daran: $y=y^{1}$, also $y^{4}:y^{1}=y^{3}$.",
+    "Beide Ergebnisse zusammensetzen.",
+    "Ergebnis: $x^{3}y^{3}$."
+   ],
+   "topicTitle": "Potenzgesetze"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     1,
+     3
+    ]
+   ],
+   "title": "Wurzel ziehen",
+   "task": "Berechne $\\sqrt{\\frac{36}{121}}$.",
+   "steps": [
+    "Bei einem Bruch ziehst du die Wurzel aus Zähler und Nenner einzeln.",
+    "Zähler: $\\sqrt{36}=6$, denn $6\\cdot 6=36$.",
+    "Nenner: $\\sqrt{121}=11$, denn $11\\cdot 11=121$.",
+    "Ergebnis: $\\frac{6}{11}$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     4,
+     4
+    ]
+   ],
+   "title": "Dritte Wurzel",
+   "task": "Berechne $\\sqrt[3]{125}$.",
+   "steps": [
+    "Gesucht ist eine Zahl, die dreimal mit sich selbst malgenommen 125 ergibt.",
+    "Probiere 5: $5\\cdot 5=25$.",
+    "$25\\cdot 5=125$. Es passt.",
+    "Ergebnis: $\\sqrt[3]{125}=5$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     5,
+     7
+    ]
+   ],
+   "title": "Teilweise Wurzel ziehen",
+   "task": "Vereinfache $\\sqrt{48}$.",
+   "steps": [
+    "Suche die größte Quadratzahl, die in 48 steckt: $48=16\\cdot 3$.",
+    "$\\sqrt{48}=\\sqrt{16}\\cdot\\sqrt{3}$.",
+    "$\\sqrt{16}=4$.",
+    "Ergebnis: $4\\sqrt{3}$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     8,
+     10
+    ]
+   ],
+   "title": "Wurzeln malnehmen und teilen",
+   "task": "Berechne $\\sqrt{5}\\cdot\\sqrt{20}$.",
+   "steps": [
+    "Wurzeln darfst du zusammenfassen: $\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{a\\cdot b}$.",
+    "$\\sqrt{5\\cdot 20}=\\sqrt{100}$.",
+    "$\\sqrt{100}=10$.",
+    "Ergebnis: $10$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     11,
+     13
+    ]
+   ],
+   "title": "Wurzeln addieren",
+   "task": "Berechne $\\sqrt{27}+\\sqrt{12}$.",
+   "steps": [
+    "Erst teilweise Wurzel ziehen: $\\sqrt{27}=\\sqrt{9}\\cdot\\sqrt{3}=3\\sqrt{3}$.",
+    "$\\sqrt{12}=\\sqrt{4}\\cdot\\sqrt{3}=2\\sqrt{3}$.",
+    "Jetzt steht überall $\\sqrt{3}$: $3\\sqrt{3}+2\\sqrt{3}$.",
+    "Ergebnis: $5\\sqrt{3}$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     14,
+     15
+    ]
+   ],
+   "title": "Wurzel quadrieren",
+   "task": "Berechne $(3\\sqrt{2})^{2}$.",
+   "steps": [
+    "Beide Faktoren werden quadriert: $3^{2}\\cdot(\\sqrt{2})^{2}$.",
+    "$3^{2}=9$.",
+    "Quadrieren hebt die Wurzel auf: $(\\sqrt{2})^{2}=2$.",
+    "Ergebnis: $9\\cdot 2=18$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     16,
+     17
+    ]
+   ],
+   "title": "Wurzel aus Potenzen",
+   "task": "Vereinfache $\\sqrt{x^{6}y^{2}}$ für $x,y\\geq 0$.",
+   "steps": [
+    "Ziehe die Wurzel aus jedem Faktor einzeln.",
+    "$\\sqrt{x^{6}}=x^{3}$, denn $(x^{3})^{2}=x^{6}$.",
+    "$\\sqrt{y^{2}}=y$.",
+    "Ergebnis: $x^{3}y$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     18,
+     19
+    ]
+   ],
+   "title": "Nenner rational machen",
+   "task": "Schreibe $\\frac{10}{\\sqrt{5}}$ ohne Wurzel im Nenner.",
+   "steps": [
+    "Erweitere mit $\\sqrt{5}$: $\\frac{10\\cdot\\sqrt{5}}{\\sqrt{5}\\cdot\\sqrt{5}}$.",
+    "Im Nenner: $\\sqrt{5}\\cdot\\sqrt{5}=5$.",
+    "$\\frac{10\\sqrt{5}}{5}$, jetzt kürzen: $10:5=2$.",
+    "Ergebnis: $2\\sqrt{5}$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     20,
+     20
+    ]
+   ],
+   "title": "Vierte Wurzel",
+   "task": "Berechne $\\sqrt[4]{625}$.",
+   "steps": [
+    "Gesucht ist eine Zahl, die viermal mit sich selbst malgenommen 625 ergibt.",
+    "Probiere 5: $5\\cdot 5=25$, $25\\cdot 5=125$.",
+    "$125\\cdot 5=625$. Es passt.",
+    "Ergebnis: $\\sqrt[4]{625}=5$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     21,
+     21
+    ]
+   ],
+   "title": "Wurzel aus Zahl mal Variable",
+   "task": "Vereinfache $\\sqrt{25y^{2}}$ für $y\\geq 0$.",
+   "steps": [
+    "Zerlege: $\\sqrt{25y^{2}}=\\sqrt{25}\\cdot\\sqrt{y^{2}}$.",
+    "$\\sqrt{25}=5$.",
+    "$\\sqrt{y^{2}}=y$.",
+    "Ergebnis: $5y$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     22,
+     23
+    ]
+   ],
+   "title": "Binomische Formel mit Wurzeln",
+   "task": "Berechne $(\\sqrt{5}-2)^{2}$.",
+   "steps": [
+    "2. binomische Formel mit $a=\\sqrt{5}$ und $b=2$.",
+    "$a^{2}=5$ und $b^{2}=4$.",
+    "Mittelglied: $2ab=2\\cdot\\sqrt{5}\\cdot 2=4\\sqrt{5}$.",
+    "Ergebnis: $5-4\\sqrt{5}+4=9-4\\sqrt{5}$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 6,
+   "tasks": [
+    [
+     24,
+     25
+    ]
+   ],
+   "title": "Wurzel als Potenz",
+   "task": "Schreibe $\\sqrt[5]{x^{3}}$ als Potenz.",
+   "steps": [
+    "Die Wurzel ist die 5. Wurzel, also $n=5$.",
+    "Unter der Wurzel steht $x^{3}$, also $m=3$.",
+    "Regel: $\\sqrt[n]{x^{m}}=x^{\\frac{m}{n}}$.",
+    "Ergebnis: $x^{\\frac{3}{5}}$. Rückwärts geht es genauso: $x^{\\frac{3}{5}}=\\sqrt[5]{x^{3}}$."
+   ],
+   "topicTitle": "Wurzeln"
+  },
+  {
+   "topic": 7,
+   "tasks": [
+    [
+     1,
+     4
+    ]
+   ],
+   "title": "Lineare Gleichung",
+   "task": "Löse $6x-5=2x+19$.",
+   "steps": [
+    "Alle x nach links: $-2x$ auf beiden Seiten ergibt $4x-5=19$.",
+    "Zahlen nach rechts: $+5$ ergibt $4x=24$.",
+    "Durch 4 teilen: $x=6$.",
+    "Probe: $6\\cdot 6-5=31$ und $2\\cdot 6+19=31$. Es stimmt."
+   ],
+   "topicTitle": "Gleichungen und Formeln nach x auflösen"
+  },
+  {
+   "topic": 7,
+   "tasks": [
+    [
+     5,
+     6
+    ]
+   ],
+   "title": "Gleichung mit Bruch",
+   "task": "Löse $\\frac{3x}{5}+2=8$.",
+   "steps": [
+    "$-2$ auf beiden Seiten: $\\frac{3x}{5}=6$.",
+    "Mal 5, dann ist der Bruch weg: $3x=30$.",
+    "Durch 3 teilen: $x=10$.",
+    "Probe: $\\frac{3\\cdot 10}{5}+2=6+2=8$. Es stimmt."
+   ],
+   "topicTitle": "Gleichungen und Formeln nach x auflösen"
+  },
+  {
+   "topic": 7,
+   "tasks": [
+    [
+     7,
+     7
+    ],
+    [
+     11,
+     11
+    ]
+   ],
+   "title": "Gleichung mit Klammern",
+   "task": "Löse $4(x+2)-3(x-1)=17$.",
+   "steps": [
+    "Erste Klammer: $4(x+2)=4x+8$.",
+    "Zweite Klammer mit dem Minus davor: $-3(x-1)=-3x+3$.",
+    "Zusammenfassen: $4x+8-3x+3=x+11$, also $x+11=17$.",
+    "$-11$ ergibt $x=6$."
+   ],
+   "topicTitle": "Gleichungen und Formeln nach x auflösen"
+  },
+  {
+   "topic": 7,
+   "tasks": [
+    [
+     8,
+     8
+    ]
+   ],
+   "title": "Gleichung mit Dezimalzahlen",
+   "task": "Löse $0{,}3x+1{,}5=0{,}1x+2{,}7$.",
+   "steps": [
+    "$-0{,}1x$ auf beiden Seiten: $0{,}2x+1{,}5=2{,}7$.",
+    "$-1{,}5$ ergibt $0{,}2x=1{,}2$.",
+    "Durch $0{,}2$ teilen: $x=6$.",
+    "Tipp: Du kannst am Anfang auch alles mal 10 nehmen, dann rechnest du ohne Komma."
+   ],
+   "topicTitle": "Gleichungen und Formeln nach x auflösen"
+  },
+  {
+   "topic": 7,
+   "tasks": [
+    [
+     9,
+     9
+    ]
+   ],
+   "title": "Bruch gleich Bruch",
+   "task": "Löse $\\frac{x+1}{2}=\\frac{x+5}{4}$.",
+   "steps": [
+    "Über Kreuz malnehmen: $4(x+1)=2(x+5)$.",
+    "Ausmultiplizieren: $4x+4=2x+10$.",
+    "$-2x$ und $-4$: $2x=6$.",
+    "Ergebnis: $x=3$."
+   ],
+   "topicTitle": "Gleichungen und Formeln nach x auflösen"
+  },
+  {
+   "topic": 7,
+   "tasks": [
+    [
+     10,
+     10
+    ]
+   ],
+   "title": "x im Nenner",
+   "task": "Löse $\\frac{6}{x}=\\frac{3}{5}$.",
+   "steps": [
+    "x darf nicht 0 sein. Beide Seiten mal $x$: $6=\\frac{3x}{5}$.",
+    "Mal 5: $30=3x$.",
+    "Durch 3 teilen: $x=10$.",
+    "Probe: $\\frac{6}{10}=\\frac{3}{5}$. Es stimmt."
+   ],
+   "topicTitle": "Gleichungen und Formeln nach x auflösen"
+  },
+  {
+   "topic": 7,
+   "tasks": [
+    [
+     12,
+     13
+    ]
+   ],
+   "title": "Keine oder unendlich viele Lösungen",
+   "task": "Löse $4(x+3)=4x+9$.",
+   "steps": [
+    "Ausmultiplizieren: $4x+12=4x+9$.",
+    "$-4x$ auf beiden Seiten: $12=9$. Das x ist verschwunden.",
+    "$12=9$ ist falsch. Also gibt es keine Lösung: $L=\\{\\ \\}$.",
+    "Wäre der Rest wahr (zum Beispiel $12=12$), dann stimmt die Gleichung für alle x: $L=\\mathbb{R}$."
+   ],
+   "topicTitle": "Gleichungen und Formeln nach x auflösen"
+  },
+  {
+   "topic": 7,
+   "tasks": [
+    [
+     14,
+     21
+    ],
+    [
+     24,
+     24
+    ]
+   ],
+   "title": "Formel nach x umstellen",
+   "task": "Stelle $px-q=rx+s$ nach x um.",
+   "steps": [
+    "Alle Glieder mit x nach links: $px-rx-q=s$.",
+    "Alles ohne x nach rechts: $px-rx=s+q$.",
+    "x ausklammern: $x(p-r)=s+q$.",
+    "Durch $(p-r)$ teilen: $x=\\frac{s+q}{p-r}$ (mit $p\\neq r$)."
+   ],
+   "topicTitle": "Gleichungen und Formeln nach x auflösen"
+  },
+  {
+   "topic": 7,
+   "tasks": [
+    [
+     22,
+     23
+    ]
+   ],
+   "title": "Formel mit x²",
+   "task": "Stelle $E=\\frac{1}{2}m\\cdot x^{2}$ nach x um ($x>0$).",
+   "steps": [
+    "Mal 2: $2E=m\\cdot x^{2}$.",
+    "Durch m teilen: $x^{2}=\\frac{2E}{m}$.",
+    "Wurzel ziehen, weil $x>0$ nur die positive Lösung: $x=\\sqrt{\\frac{2E}{m}}$.",
+    "Ohne die Bedingung $x>0$ gäbe es zwei Lösungen: $x=\\pm\\sqrt{\\frac{2E}{m}}$."
+   ],
+   "topicTitle": "Gleichungen und Formeln nach x auflösen"
+  },
+  {
+   "topic": 7,
+   "tasks": [
+    [
+     25,
+     25
+    ]
+   ],
+   "title": "Formel mit Kehrwerten",
+   "task": "Stelle $\\frac{1}{x}=\\frac{1}{a}+\\frac{1}{b}$ nach x um.",
+   "steps": [
+    "Rechts auf einen gemeinsamen Nenner bringen: $\\frac{1}{a}+\\frac{1}{b}=\\frac{b+a}{ab}$.",
+    "Also: $\\frac{1}{x}=\\frac{a+b}{ab}$.",
+    "Auf beiden Seiten den Kehrwert nehmen.",
+    "Ergebnis: $x=\\frac{ab}{a+b}$."
+   ],
+   "topicTitle": "Gleichungen und Formeln nach x auflösen"
+  },
+  {
+   "topic": 8,
+   "tasks": [
+    [
+     1,
+     6
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     16,
+     16
+    ]
+   ],
+   "title": "p-q-Formel mit zwei Lösungen",
+   "task": "Löse $x^{2}+x-30=0$.",
+   "steps": [
+    "Ablesen: $p=1$ und $q=-30$.",
+    "$-\\frac{p}{2}=-0{,}5$ und $(\\frac{p}{2})^{2}=0{,}25$.",
+    "Unter der Wurzel: $0{,}25-(-30)=30{,}25$, und $\\sqrt{30{,}25}=5{,}5$.",
+    "$x_{1}=-0{,}5+5{,}5=5$ und $x_{2}=-0{,}5-5{,}5=-6$."
+   ],
+   "topicTitle": "pq-Formel"
+  },
+  {
+   "topic": 8,
+   "tasks": [
+    [
+     7,
+     8
+    ]
+   ],
+   "title": "Nur eine Lösung",
+   "task": "Löse $x^{2}-8x+16=0$.",
+   "steps": [
+    "Ablesen: $p=-8$ und $q=16$.",
+    "$-\\frac{p}{2}=4$ und $(\\frac{p}{2})^{2}=16$.",
+    "Unter der Wurzel: $16-16=0$.",
+    "Plus oder minus 0 ändert nichts: nur eine Lösung, $x=4$."
+   ],
+   "topicTitle": "pq-Formel"
+  },
+  {
+   "topic": 8,
+   "tasks": [
+    [
+     12,
+     13
+    ]
+   ],
+   "title": "Keine Lösung",
+   "task": "Löse $x^{2}+2x+6=0$.",
+   "steps": [
+    "Ablesen: $p=2$ und $q=6$.",
+    "Unter der Wurzel: $(\\frac{p}{2})^{2}-q=1-6=-5$.",
+    "Aus einer negativen Zahl kann man keine Wurzel ziehen.",
+    "Ergebnis: keine Lösung, $L=\\{\\ \\}$."
+   ],
+   "topicTitle": "pq-Formel"
+  },
+  {
+   "topic": 8,
+   "tasks": [
+    [
+     14,
+     15
+    ]
+   ],
+   "title": "Lösung mit Wurzel",
+   "task": "Löse $x^{2}-6x+4=0$.",
+   "steps": [
+    "Ablesen: $p=-6$ und $q=4$.",
+    "$-\\frac{p}{2}=3$ und $(\\frac{p}{2})^{2}-q=9-4=5$.",
+    "5 ist keine Quadratzahl, die Wurzel bleibt stehen.",
+    "Ergebnis: $x_{1,2}=3\\pm\\sqrt{5}$, also $x_{1}\\approx 5{,}24$ und $x_{2}\\approx 0{,}76$."
+   ],
+   "topicTitle": "pq-Formel"
+  },
+  {
+   "topic": 8,
+   "tasks": [
+    [
+     17,
+     21
+    ]
+   ],
+   "title": "Zahl vor x²",
+   "task": "Löse $2x^{2}+2x-12=0$.",
+   "steps": [
+    "Vor $x^{2}$ steht 2. Teile die ganze Gleichung durch 2: $x^{2}+x-6=0$.",
+    "Ablesen: $p=1$ und $q=-6$.",
+    "$x=-0{,}5\\pm\\sqrt{0{,}25+6}=-0{,}5\\pm 2{,}5$.",
+    "$x_{1}=2$ und $x_{2}=-3$."
+   ],
+   "topicTitle": "pq-Formel"
+  },
+  {
+   "topic": 8,
+   "tasks": [
+    [
+     22,
+     24
+    ]
+   ],
+   "title": "Erst umformen",
+   "task": "Löse $x^{2}+5=4x+26$.",
+   "steps": [
+    "Alles auf eine Seite: $x^{2}-4x+5-26=0$.",
+    "Zusammenfassen: $x^{2}-4x-21=0$, also $p=-4$ und $q=-21$.",
+    "$x=2\\pm\\sqrt{4+21}=2\\pm 5$.",
+    "$x_{1}=7$ und $x_{2}=-3$."
+   ],
+   "topicTitle": "pq-Formel"
+  },
+  {
+   "topic": 8,
+   "tasks": [
+    [
+     25,
+     25
+    ]
+   ],
+   "title": "p und q als Dezimalzahl",
+   "task": "Löse $x^{2}-1{,}5x-1=0$.",
+   "steps": [
+    "Ablesen: $p=-1{,}5$ und $q=-1$.",
+    "$-\\frac{p}{2}=0{,}75$ und $(\\frac{p}{2})^{2}=0{,}5625$.",
+    "$\\sqrt{0{,}5625+1}=\\sqrt{1{,}5625}=1{,}25$.",
+    "$x_{1}=0{,}75+1{,}25=2$ und $x_{2}=0{,}75-1{,}25=-0{,}5$."
+   ],
+   "topicTitle": "pq-Formel"
+  },
+  {
+   "topic": 9,
+   "tasks": [
+    [
+     1,
+     6
+    ]
+   ],
+   "title": "x ausklammern",
+   "task": "Löse $2x^{2}+14x=0$.",
+   "steps": [
+    "Beide Glieder enthalten $2x$. Ausklammern: $2x(x+7)=0$.",
+    "Ein Produkt ist 0, wenn ein Faktor 0 ist.",
+    "$2x=0$ ergibt $x_{1}=0$.",
+    "$x+7=0$ ergibt $x_{2}=-7$."
+   ],
+   "topicTitle": "Gleichungen lösen (gemischt)"
+  },
+  {
+   "topic": 9,
+   "tasks": [
+    [
+     7,
+     10
+    ]
+   ],
+   "title": "Satz vom Nullprodukt",
+   "task": "Löse $(3x+6)(x-4)=0$.",
+   "steps": [
+    "Ein Produkt ist 0, wenn ein Faktor 0 ist. Prüfe jeden Faktor einzeln.",
+    "Erster Faktor: $3x+6=0$, also $3x=-6$.",
+    "Damit ist $x_{1}=-2$.",
+    "Zweiter Faktor: $x-4=0$, also $x_{2}=4$."
+   ],
+   "topicTitle": "Gleichungen lösen (gemischt)"
+  },
+  {
+   "topic": 9,
+   "tasks": [
+    [
+     11,
+     14
+    ]
+   ],
+   "title": "Reinquadratische Gleichung",
+   "task": "Löse $3x^{2}-48=0$.",
+   "steps": [
+    "Zahl auf die andere Seite: $3x^{2}=48$.",
+    "Durch 3 teilen: $x^{2}=16$.",
+    "Wurzel ziehen, dabei an beide Vorzeichen denken.",
+    "$x_{1,2}=\\pm 4$."
+   ],
+   "topicTitle": "Gleichungen lösen (gemischt)"
+  },
+  {
+   "topic": 9,
+   "tasks": [
+    [
+     15,
+     19
+    ]
+   ],
+   "title": "Substitution z = x²",
+   "task": "Löse $x^{4}-17x^{2}+16=0$.",
+   "steps": [
+    "Setze $z=x^{2}$: $z^{2}-17z+16=0$.",
+    "p-q-Formel: $z=8{,}5\\pm\\sqrt{72{,}25-16}=8{,}5\\pm 7{,}5$, also $z_{1}=16$ und $z_{2}=1$.",
+    "Zurück: $x^{2}=16$ ergibt $x=\\pm 4$.",
+    "$x^{2}=1$ ergibt $x=\\pm 1$. Lösungen: $-4;\\ -1;\\ 1;\\ 4$."
+   ],
+   "topicTitle": "Gleichungen lösen (gemischt)"
+  },
+  {
+   "topic": 9,
+   "tasks": [
+    [
+     20,
+     20
+    ]
+   ],
+   "title": "Substitution z = x³",
+   "task": "Löse $x^{6}+7x^{3}-8=0$.",
+   "steps": [
+    "Setze $z=x^{3}$: $z^{2}+7z-8=0$.",
+    "p-q-Formel: $z=-3{,}5\\pm\\sqrt{12{,}25+8}=-3{,}5\\pm 4{,}5$, also $z_{1}=1$ und $z_{2}=-8$.",
+    "$x^{3}=1$ ergibt $x_{1}=1$.",
+    "$x^{3}=-8$ ergibt $x_{2}=-2$, denn $(-2)^{3}=-8$."
+   ],
+   "topicTitle": "Gleichungen lösen (gemischt)"
+  },
+  {
+   "topic": 9,
+   "tasks": [
+    [
+     21,
+     23
+    ]
+   ],
+   "title": "Erst auf = 0 bringen",
+   "task": "Löse $x(x+3)=28$.",
+   "steps": [
+    "Ausmultiplizieren: $x^{2}+3x=28$.",
+    "Alles auf eine Seite: $x^{2}+3x-28=0$.",
+    "p-q-Formel: $x=-1{,}5\\pm\\sqrt{2{,}25+28}=-1{,}5\\pm 5{,}5$.",
+    "$x_{1}=4$ und $x_{2}=-7$."
+   ],
+   "topicTitle": "Gleichungen lösen (gemischt)"
+  },
+  {
+   "topic": 9,
+   "tasks": [
+    [
+     24,
+     24
+    ]
+   ],
+   "title": "Ausklammern und p-q-Formel",
+   "task": "Löse $x^{3}-x^{2}-12x=0$.",
+   "steps": [
+    "x ausklammern: $x(x^{2}-x-12)=0$. Damit ist $x_{1}=0$.",
+    "Die Klammer gleich 0 setzen: $x^{2}-x-12=0$.",
+    "p-q-Formel: $x=0{,}5\\pm\\sqrt{0{,}25+12}=0{,}5\\pm 3{,}5$.",
+    "$x_{2}=4$ und $x_{3}=-3$."
+   ],
+   "topicTitle": "Gleichungen lösen (gemischt)"
+  },
+  {
+   "topic": 9,
+   "tasks": [
+    [
+     25,
+     25
+    ]
+   ],
+   "title": "Substitution mit eˣ",
+   "task": "Löse $e^{2x}-5e^{x}+6=0$.",
+   "steps": [
+    "Setze $z=e^{x}$. Dann ist $e^{2x}=z^{2}$: $z^{2}-5z+6=0$.",
+    "p-q-Formel: $z=2{,}5\\pm\\sqrt{6{,}25-6}=2{,}5\\pm 0{,}5$, also $z_{1}=3$ und $z_{2}=2$.",
+    "Zurück: $e^{x}=3$ ergibt $x_{1}=\\ln 3\\approx 1{,}10$.",
+    "$e^{x}=2$ ergibt $x_{2}=\\ln 2\\approx 0{,}69$."
+   ],
+   "topicTitle": "Gleichungen lösen (gemischt)"
+  },
+  {
+   "topic": 10,
+   "tasks": [
+    [
+     1,
+     11
+    ],
+    [
+     15,
+     15
+    ]
+   ],
+   "title": "Additionsverfahren",
+   "task": "Löse $I:\\ 2x+3y=13$ und $II:\\ x-y=-1$.",
+   "steps": [
+    "Ziel: y soll beim Addieren wegfallen. Nimm II mal 3: $3x-3y=-3$.",
+    "I + 3·II: $2x+3x+3y-3y=13-3$, also $5x=10$ und $x=2$.",
+    "x in II einsetzen: $2-y=-1$, also $y=3$.",
+    "Probe in I: $2\\cdot 2+3\\cdot 3=13$. Lösung: $x=2;\\ y=3$."
+   ],
+   "topicTitle": "Lineare Gleichungssysteme (LGS)"
+  },
+  {
+   "topic": 10,
+   "tasks": [
+    [
+     12,
+     14
+    ]
+   ],
+   "title": "Gleichsetzen",
+   "task": "Löse $I:\\ y=3x-4$ und $II:\\ y=x+2$.",
+   "steps": [
+    "Beide Gleichungen sind nach y aufgelöst. Setze sie gleich: $3x-4=x+2$.",
+    "$-x$ und $+4$: $2x=6$, also $x=3$.",
+    "x in II einsetzen: $y=3+2=5$.",
+    "Lösung: $x=3;\\ y=5$."
+   ],
+   "topicTitle": "Lineare Gleichungssysteme (LGS)"
+  },
+  {
+   "topic": 10,
+   "tasks": [
+    [
+     16,
+     17
+    ]
+   ],
+   "title": "Keine oder unendlich viele Lösungen",
+   "task": "Löse $I:\\ 2x+4y=6$ und $II:\\ x+2y=5$.",
+   "steps": [
+    "II mal 2: $2x+4y=10$.",
+    "I minus 2·II: $0=6-10=-4$. x und y sind verschwunden.",
+    "$0=-4$ ist falsch: Es gibt keine Lösung (die Geraden sind parallel).",
+    "Wäre der Rest wahr (zum Beispiel $0=0$), gäbe es unendlich viele Lösungen."
+   ],
+   "topicTitle": "Lineare Gleichungssysteme (LGS)"
+  },
+  {
+   "topic": 10,
+   "tasks": [
+    [
+     18,
+     20
+    ]
+   ],
+   "title": "Textaufgabe",
+   "task": "2 Stück Kuchen und 3 Kakao kosten 13 €. 1 Stück Kuchen und 2 Kakao kosten 8 €. Was kostet jedes?",
+   "steps": [
+    "Festlegen: x = Preis für Kuchen, y = Preis für Kakao.",
+    "Gleichungen: $I:\\ 2x+3y=13$ und $II:\\ x+2y=8$.",
+    "II mal 2: $2x+4y=16$. Davon I abziehen: $y=3$.",
+    "In II: $x+6=8$, also $x=2$. Kuchen kostet 2 €, Kakao 3 €."
+   ],
+   "topicTitle": "Lineare Gleichungssysteme (LGS)"
+  },
+  {
+   "topic": 10,
+   "tasks": [
+    [
+     21,
+     25
+    ]
+   ],
+   "title": "Drei Unbekannte",
+   "task": "Löse $I:\\ x+y+z=9$, $II:\\ x-y+z=3$, $III:\\ x+y-z=1$.",
+   "steps": [
+    "I + II: y fällt weg, $2x+2z=12$, also $x+z=6$.",
+    "I − III: x und y fallen weg, $2z=8$, also $z=4$.",
+    "In $x+z=6$ einsetzen: $x=2$.",
+    "In I einsetzen: $2+y+4=9$, also $y=3$. Lösung: $x=2;\\ y=3;\\ z=4$."
+   ],
+   "topicTitle": "Lineare Gleichungssysteme (LGS)"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     1,
+     3
+    ]
+   ],
+   "title": "Nullstelle einer Geraden",
+   "task": "Bestimme die Nullstelle von $f(x)=4x-10$.",
+   "steps": [
+    "Nullstelle heißt: $f(x)=0$. Also $4x-10=0$.",
+    "$+10$: $4x=10$.",
+    "Durch 4: $x=2{,}5$.",
+    "Die Gerade schneidet die x-Achse bei $N(2{,}5\\mid 0)$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     4,
+     4
+    ]
+   ],
+   "title": "Schnittpunkt mit der y-Achse",
+   "task": "Gib den Schnittpunkt von $f(x)=-2x+9$ mit der y-Achse an.",
+   "steps": [
+    "Auf der y-Achse ist $x=0$.",
+    "$f(0)=-2\\cdot 0+9=9$.",
+    "Das ist genau die Zahl ohne x in $y=mx+b$.",
+    "Ergebnis: $S_{y}(0\\mid 9)$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     5,
+     5
+    ]
+   ],
+   "title": "Nullstelle und y-Achsenabschnitt",
+   "task": "Bestimme Nullstelle und y-Achsenabschnitt von $f(x)=\\frac{3}{4}x-6$.",
+   "steps": [
+    "Nullstelle: $\\frac{3}{4}x-6=0$, also $\\frac{3}{4}x=6$.",
+    "Mal $\\frac{4}{3}$: $x=8$.",
+    "y-Achsenabschnitt: $f(0)=-6$.",
+    "Ergebnis: $N(8\\mid 0)$ und $S_{y}(0\\mid -6)$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     6,
+     8
+    ]
+   ],
+   "title": "Steigung aus zwei Punkten",
+   "task": "Berechne die Steigung der Geraden durch $P(2\\mid 1)$ und $Q(6\\mid 7)$.",
+   "steps": [
+    "Formel: $m=\\frac{y_{2}-y_{1}}{x_{2}-x_{1}}$.",
+    "Oben: $7-1=6$. Unten: $6-2=4$.",
+    "$m=\\frac{6}{4}$.",
+    "Gekürzt: $m=\\frac{3}{2}=1{,}5$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     9,
+     12
+    ]
+   ],
+   "title": "Geradengleichung aufstellen",
+   "task": "Stelle die Gleichung der Geraden durch $P(2\\mid 1)$ und $Q(6\\mid 7)$ auf.",
+   "steps": [
+    "Steigung: $m=\\frac{7-1}{6-2}=\\frac{3}{2}$.",
+    "P in $y=mx+b$ einsetzen: $1=\\frac{3}{2}\\cdot 2+b=3+b$.",
+    "Also $b=-2$.",
+    "Ergebnis: $y=\\frac{3}{2}x-2$. Probe mit Q: $\\frac{3}{2}\\cdot 6-2=7$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     13,
+     13
+    ]
+   ],
+   "title": "Parallele Gerade",
+   "task": "g ist parallel zu $y=-3x+2$ und geht durch $P(2\\mid 1)$. Bestimme g.",
+   "steps": [
+    "Parallel heißt: gleiche Steigung, also $m=-3$.",
+    "P einsetzen: $1=-3\\cdot 2+b=-6+b$.",
+    "Also $b=7$.",
+    "Ergebnis: $y=-3x+7$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     14,
+     14
+    ]
+   ],
+   "title": "Senkrechte Gerade",
+   "task": "g ist senkrecht zu $y=4x-1$ und geht durch $P(4\\mid 3)$. Bestimme g.",
+   "steps": [
+    "Senkrecht heißt: $m_{1}\\cdot m_{2}=-1$. Also $m=-\\frac{1}{4}$.",
+    "P einsetzen: $3=-\\frac{1}{4}\\cdot 4+b=-1+b$.",
+    "Also $b=4$.",
+    "Ergebnis: $y=-\\frac{1}{4}x+4$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     15,
+     16
+    ]
+   ],
+   "title": "Punktprobe",
+   "task": "Liegen $P(-1\\mid -3)$ und $Q(2\\mid 4)$ auf dem Graphen von $f(x)=2x-1$?",
+   "steps": [
+    "Setze die x-Koordinate von P ein: $f(-1)=2\\cdot(-1)-1=-3$.",
+    "$-3$ ist die y-Koordinate von P. P liegt auf dem Graphen.",
+    "Für Q: $f(2)=2\\cdot 2-1=3$.",
+    "$3\\neq 4$. Q liegt nicht auf dem Graphen."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     17,
+     17
+    ]
+   ],
+   "title": "Schnittpunkt zweier Geraden",
+   "task": "Berechne den Schnittpunkt von $f(x)=3x-2$ und $g(x)=-x+6$.",
+   "steps": [
+    "Gleichsetzen: $3x-2=-x+6$.",
+    "$+x$ und $+2$: $4x=8$, also $x=2$.",
+    "In eine Funktion einsetzen: $f(2)=3\\cdot 2-2=4$.",
+    "Ergebnis: $S(2\\mid 4)$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     18,
+     18
+    ]
+   ],
+   "title": "Nullstellen einer Parabel",
+   "task": "Bestimme die Nullstellen von $f(x)=x^{2}-9$.",
+   "steps": [
+    "$f(x)=0$ setzen: $x^{2}-9=0$.",
+    "$+9$: $x^{2}=9$.",
+    "Wurzel ziehen, beide Vorzeichen: $x=\\pm 3$.",
+    "Ergebnis: $N_{1}(-3\\mid 0)$ und $N_{2}(3\\mid 0)$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     19,
+     19
+    ]
+   ],
+   "title": "Scheitelpunkt ablesen",
+   "task": "Gib den Scheitelpunkt von $f(x)=(x+3)^{2}-2$ an.",
+   "steps": [
+    "Scheitelpunktform: $f(x)=(x-d)^{2}+e$ mit Scheitel $S(d\\mid e)$.",
+    "$x+3=x-(-3)$, also $d=-3$. Achtung: Das Vorzeichen dreht sich.",
+    "Die Zahl hinten ist $e=-2$.",
+    "Ergebnis: $S(-3\\mid -2)$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     20,
+     20
+    ]
+   ],
+   "title": "Parabel: Nullstellen und y-Achse",
+   "task": "Bestimme Nullstellen und y-Achsenabschnitt von $f(x)=x^{2}-4x+3$.",
+   "steps": [
+    "Nullstellen: $x^{2}-4x+3=0$ mit $p=-4$ und $q=3$.",
+    "$x=2\\pm\\sqrt{4-3}=2\\pm 1$, also $x_{1}=1$ und $x_{2}=3$.",
+    "y-Achsenabschnitt: $f(0)=3$.",
+    "Ergebnis: Nullstellen bei 1 und 3, $S_{y}(0\\mid 3)$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     21,
+     23
+    ]
+   ],
+   "title": "Gerade am Graphen ablesen",
+   "task": "Eine Gerade schneidet die y-Achse bei 2. Gehst du 2 Kästchen nach rechts, geht sie 1 Kästchen nach unten. Stelle die Gleichung auf und bestimme die Nullstelle.",
+   "steps": [
+    "y-Achsenabschnitt: $b=2$.",
+    "Steigungsdreieck: 2 nach rechts, 1 nach unten, also $m=-\\frac{1}{2}$.",
+    "Funktionsgleichung: $f(x)=-\\frac{1}{2}x+2$.",
+    "Nullstelle: $-\\frac{1}{2}x+2=0$, also $x=4$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     24,
+     24
+    ]
+   ],
+   "title": "Parabel am Graphen ablesen",
+   "task": "Eine nach oben geöffnete Parabel schneidet die x-Achse bei −2 und 4 und die y-Achse bei −8. Ganz unten liegt sie bei y = −9. Gib Nullstellen, Scheitelpunkt und Sᵧ an.",
+   "steps": [
+    "Nullstellen: dort, wo die Parabel die x-Achse schneidet, also $x=-2$ und $x=4$.",
+    "Der Scheitel liegt genau in der Mitte: $x=(-2+4):2=1$. Der tiefste Punkt hat $y=-9$, also $S(1\\mid -9)$.",
+    "Schnittpunkt mit der y-Achse: bei $x=0$ ablesen, $S_{y}(0\\mid -8)$.",
+    "Kontrolle: $f(x)=(x+2)(x-4)=x^{2}-2x-8$ ergibt $f(1)=-9$ und $f(0)=-8$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 11,
+   "tasks": [
+    [
+     25,
+     25
+    ]
+   ],
+   "title": "Punkte ablesen, Gerade bestimmen",
+   "task": "Abgelesen: $A(-1\\mid 5)$ und $B(2\\mid -1)$. Bestimme die Gerade durch A und B.",
+   "steps": [
+    "Beim Ablesen: erst nach rechts oder links (x), dann nach oben oder unten (y).",
+    "Steigung: $m=\\frac{-1-5}{2-(-1)}=\\frac{-6}{3}=-2$.",
+    "A einsetzen: $5=-2\\cdot(-1)+b=2+b$, also $b=3$.",
+    "Ergebnis: $y=-2x+3$."
+   ],
+   "topicTitle": "Funktionen"
+  },
+  {
+   "topic": 12,
+   "tasks": [
+    [
+     1,
+     20
+    ]
+   ],
+   "title": "Hypotenuse gesucht",
+   "task": "Rechtwinkliges Dreieck mit den Katheten a = 9 cm und b = 12 cm. Berechne die Hypotenuse c.",
+   "steps": [
+    "Die Hypotenuse liegt gegenüber dem rechten Winkel. Sie ist die längste Seite.",
+    "Satz des Pythagoras: $c^{2}=a^{2}+b^{2}=81+144=225$.",
+    "Wurzel ziehen: $c=\\sqrt{225}$.",
+    "Ergebnis: $c=15$ cm."
+   ],
+   "topicTitle": "Satz des Pythagoras"
+  },
+  {
+   "topic": 12,
+   "tasks": [
+    [
+     1,
+     20
+    ]
+   ],
+   "title": "Kathete gesucht",
+   "task": "Rechtwinkliges Dreieck mit der Hypotenuse c = 17 cm und der Kathete a = 8 cm. Berechne b.",
+   "steps": [
+    "Gesucht ist eine Kathete, also wird subtrahiert: $b^{2}=c^{2}-a^{2}$.",
+    "$b^{2}=289-64=225$.",
+    "Wurzel ziehen: $b=\\sqrt{225}$.",
+    "Ergebnis: $b=15$ cm. Ist das Ergebnis keine Quadratzahl, runde zum Beispiel auf zwei Stellen."
+   ],
+   "topicTitle": "Satz des Pythagoras"
+  },
+  {
+   "topic": 12,
+   "tasks": [
+    [
+     21,
+     23
+    ],
+    [
+     25,
+     25
+    ]
+   ],
+   "title": "Pythagoras im Alltag",
+   "task": "Eine 6,5 m lange Leiter steht 2,5 m von der Wand entfernt. Wie hoch reicht sie?",
+   "steps": [
+    "Skizze: Leiter, Wand und Boden bilden ein rechtwinkliges Dreieck. Die Leiter ist die Hypotenuse.",
+    "Gesucht ist die Höhe, eine Kathete: $h^{2}=6{,}5^{2}-2{,}5^{2}$.",
+    "$h^{2}=42{,}25-6{,}25=36$.",
+    "$h=\\sqrt{36}=6$. Die Leiter reicht 6 m hoch."
+   ],
+   "topicTitle": "Satz des Pythagoras"
+  },
+  {
+   "topic": 12,
+   "tasks": [
+    [
+     24,
+     24
+    ]
+   ],
+   "title": "Abstand zweier Punkte",
+   "task": "Berechne den Abstand der Punkte P(2|1) und Q(5|5).",
+   "steps": [
+    "Zeichne ein Steigungsdreieck: waagerecht $5-2=3$, senkrecht $5-1=4$.",
+    "Der Abstand ist die Hypotenuse: $d^{2}=3^{2}+4^{2}=9+16=25$.",
+    "$d=\\sqrt{25}$.",
+    "Ergebnis: $d=5$ Längeneinheiten."
+   ],
+   "topicTitle": "Satz des Pythagoras"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "title": "Mit dem Sinus",
+   "task": "Gegeben: α = 35°, Hypotenuse c = 14 cm. Berechne die Gegenkathete a.",
+   "steps": [
+    "Von α aus: a ist die Gegenkathete, c die Hypotenuse. Das passt zum Sinus.",
+    "$\\sin\\alpha=\\frac{a}{c}$, also $a=c\\cdot\\sin\\alpha$.",
+    "$a=14\\cdot\\sin 35^{\\circ}\\approx 14\\cdot 0{,}574$.",
+    "Ergebnis: $a\\approx 8{,}03$ cm. (Ist c gesucht, teilst du: $c=a:\\sin\\alpha$.)"
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     3,
+     3
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   "title": "Mit dem Kosinus",
+   "task": "Gegeben: α = 50°, Hypotenuse c = 9 cm. Berechne die Ankathete b.",
+   "steps": [
+    "Von α aus: b ist die Ankathete, c die Hypotenuse. Das passt zum Kosinus.",
+    "$\\cos\\alpha=\\frac{b}{c}$, also $b=c\\cdot\\cos\\alpha$.",
+    "$b=9\\cdot\\cos 50^{\\circ}\\approx 9\\cdot 0{,}643$.",
+    "Ergebnis: $b\\approx 5{,}79$ cm. (Ist c gesucht, teilst du: $c=b:\\cos\\alpha$.)"
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     4,
+     4
+    ]
+   ],
+   "title": "Mit dem Tangens",
+   "task": "Gegeben: α = 28°, Ankathete b = 10 cm. Berechne die Gegenkathete a.",
+   "steps": [
+    "Von α aus: a ist die Gegenkathete, b die Ankathete. Das passt zum Tangens.",
+    "$\\tan\\alpha=\\frac{a}{b}$, also $a=b\\cdot\\tan\\alpha$.",
+    "$a=10\\cdot\\tan 28^{\\circ}\\approx 10\\cdot 0{,}532$.",
+    "Ergebnis: $a\\approx 5{,}32$ cm."
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     7,
+     9
+    ]
+   ],
+   "title": "Winkel berechnen",
+   "task": "Gegeben: a = 6 cm, b = 8 cm (Katheten). Berechne α.",
+   "steps": [
+    "Von α aus: a ist die Gegenkathete, b die Ankathete. Also Tangens.",
+    "$\\tan\\alpha=\\frac{6}{8}=0{,}75$.",
+    "Umkehrtaste: $\\alpha=\\tan^{-1}(0{,}75)$.",
+    "Ergebnis: $\\alpha\\approx 36{,}87^{\\circ}$."
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     10,
+     12
+    ]
+   ],
+   "title": "Vom Winkel β aus",
+   "task": "Gegeben: β = 40°, Hypotenuse c = 15 cm. Berechne b.",
+   "steps": [
+    "Von β aus gesehen liegt b gegenüber: b ist die Gegenkathete von β.",
+    "Gegenkathete und Hypotenuse: Sinus. $b=c\\cdot\\sin\\beta$.",
+    "$b=15\\cdot\\sin 40^{\\circ}\\approx 15\\cdot 0{,}643$.",
+    "Ergebnis: $b\\approx 9{,}64$ cm."
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     13,
+     15
+    ]
+   ],
+   "title": "Trigonometrie im Alltag",
+   "task": "Eine Drachenschnur ist 30 m lang und bildet mit dem Boden einen Winkel von 55°. Wie hoch fliegt der Drachen?",
+   "steps": [
+    "Skizze: Die Schnur ist die Hypotenuse, die Höhe liegt gegenüber dem 55°-Winkel.",
+    "Gegenkathete und Hypotenuse: Sinus. $h=30\\cdot\\sin 55^{\\circ}$.",
+    "$\\sin 55^{\\circ}\\approx 0{,}819$, also $h\\approx 30\\cdot 0{,}819$.",
+    "Ergebnis: $h\\approx 24{,}57$ m."
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     16,
+     18
+    ]
+   ],
+   "title": "Exakte Werte",
+   "task": "Gib $\\cos 30^{\\circ}$ exakt an.",
+   "steps": [
+    "Halbiere ein gleichseitiges Dreieck mit Seitenlänge 2. Es entsteht ein Dreieck mit 30°, 60° und 90°.",
+    "Seiten: Hypotenuse 2, kurze Kathete 1, Höhe $\\sqrt{2^{2}-1^{2}}=\\sqrt{3}$.",
+    "Von 30° aus ist die Höhe $\\sqrt{3}$ die Ankathete.",
+    "$\\cos 30^{\\circ}=\\frac{\\sqrt{3}}{2}$."
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     19,
+     20
+    ]
+   ],
+   "title": "Gradmaß und Bogenmaß",
+   "task": "Rechne 210° ins Bogenmaß um und 5π/3 ins Gradmaß.",
+   "steps": [
+    "Merke: $180^{\\circ}$ entsprechen $\\pi$.",
+    "$210^{\\circ}$: $\\frac{210}{180}\\cdot\\pi=\\frac{7}{6}\\pi$.",
+    "$\\frac{5\\pi}{3}$: $\\frac{5}{3}\\cdot 180^{\\circ}$.",
+    "$\\frac{5}{3}\\cdot 180^{\\circ}=300^{\\circ}$."
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     21,
+     23
+    ]
+   ],
+   "title": "Zwei Winkel im Kreis",
+   "task": "Löse für $0^{\\circ}\\leq x<360^{\\circ}$: $\\cos x=0{,}5$.",
+   "steps": [
+    "Umkehrtaste: $x_{1}=\\cos^{-1}(0{,}5)=60^{\\circ}$.",
+    "Der Kosinus ist symmetrisch zur x-Achse: Der zweite Winkel ist $360^{\\circ}-60^{\\circ}$.",
+    "$x_{2}=300^{\\circ}$.",
+    "Ergebnis: $x_{1}=60^{\\circ}$ und $x_{2}=300^{\\circ}$. (Beim Sinus rechnest du $180^{\\circ}-x_{1}$.)"
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     24,
+     24
+    ]
+   ],
+   "title": "sin² + cos² = 1",
+   "task": "α ist spitz und $\\sin\\alpha=0{,}28$. Berechne $\\cos\\alpha$.",
+   "steps": [
+    "Es gilt immer: $\\sin^{2}\\alpha+\\cos^{2}\\alpha=1$.",
+    "$\\cos^{2}\\alpha=1-0{,}28^{2}=1-0{,}0784=0{,}9216$.",
+    "α ist spitz, also ist $\\cos\\alpha$ positiv.",
+    "$\\cos\\alpha=\\sqrt{0{,}9216}=0{,}96$."
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 13,
+   "tasks": [
+    [
+     25,
+     25
+    ]
+   ],
+   "title": "Steigungswinkel",
+   "task": "Unter welchem Winkel steigt die Gerade $y=0{,}5x+3$ an?",
+   "steps": [
+    "Die Steigung ist $m=0{,}5$.",
+    "Die Steigung ist der Tangens des Winkels: $\\tan\\alpha=0{,}5$.",
+    "$\\alpha=\\tan^{-1}(0{,}5)$.",
+    "Ergebnis: $\\alpha\\approx 26{,}57^{\\circ}$."
+   ],
+   "topicTitle": "Trigonometrie: Sinus, Kosinus, Tangens"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     1,
+     5
+    ]
+   ],
+   "title": "Potenzregel",
+   "task": "Leite ab: $f(x)=4x^{3}-2x^{2}+7x-1$.",
+   "steps": [
+    "Jeden Summanden einzeln ableiten mit $(x^{n})^{\\prime}=n\\cdot x^{n-1}$.",
+    "$4x^{3}\\to 4\\cdot 3x^{2}=12x^{2}$ und $-2x^{2}\\to -4x$.",
+    "$7x\\to 7$ und die Konstante $-1$ fällt weg.",
+    "Ergebnis: $f^{\\prime}(x)=12x^{2}-4x+7$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     6,
+     10
+    ]
+   ],
+   "title": "Erst als Potenz schreiben",
+   "task": "Leite ab: $f(x)=\\frac{2}{x^{3}}$.",
+   "steps": [
+    "Als Potenz schreiben: $f(x)=2x^{-3}$.",
+    "Potenzregel: $2\\cdot(-3)\\cdot x^{-3-1}=-6x^{-4}$.",
+    "Zurück in einen Bruch: $x^{-4}=\\frac{1}{x^{4}}$.",
+    "Ergebnis: $f^{\\prime}(x)=-\\frac{6}{x^{4}}$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     11,
+     11
+    ]
+   ],
+   "title": "Klammer hoch 2",
+   "task": "Leite ab: $f(x)=(3x-2)^{2}$.",
+   "steps": [
+    "Kettenregel: äußere Ableitung mal innere Ableitung.",
+    "Außen: $(\\ldots)^{2}\\to 2(3x-2)$. Innen: $(3x-2)^{\\prime}=3$.",
+    "$f^{\\prime}(x)=2(3x-2)\\cdot 3=6(3x-2)$.",
+    "Ausmultipliziert: $f^{\\prime}(x)=18x-12$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     12,
+     13
+    ]
+   ],
+   "title": "Sinus und Kosinus",
+   "task": "Leite ab: $f(x)=2\\sin x-\\cos x$.",
+   "steps": [
+    "$\\sin x$ wird zu $\\cos x$, also $2\\sin x\\to 2\\cos x$.",
+    "$\\cos x$ wird zu $-\\sin x$, also $-\\cos x\\to -(-\\sin x)$.",
+    "$-(-\\sin x)=+\\sin x$.",
+    "Ergebnis: $f^{\\prime}(x)=2\\cos x+\\sin x$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     14,
+     14
+    ]
+   ],
+   "title": "e-Funktion",
+   "task": "Leite ab: $f(x)=3e^{x}-x^{3}$.",
+   "steps": [
+    "$e^{x}$ bleibt beim Ableiten $e^{x}$, also $3e^{x}\\to 3e^{x}$.",
+    "$-x^{3}\\to -3x^{2}$.",
+    "Beide Teile zusammensetzen.",
+    "Ergebnis: $f^{\\prime}(x)=3e^{x}-3x^{2}$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     15,
+     16
+    ]
+   ],
+   "title": "Kettenregel mit Faktor",
+   "task": "Leite ab: $f(x)=e^{-2x}$.",
+   "steps": [
+    "Äußere Funktion $e^{\\ldots}$, innere Funktion $-2x$.",
+    "Äußere Ableitung: $e^{-2x}$. Innere Ableitung: $-2$.",
+    "Malnehmen: $e^{-2x}\\cdot(-2)$.",
+    "Ergebnis: $f^{\\prime}(x)=-2e^{-2x}$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     17,
+     17
+    ]
+   ],
+   "title": "ln x",
+   "task": "Leite ab: $f(x)=3\\ln x+x^{2}$.",
+   "steps": [
+    "Die Ableitung von $\\ln x$ ist $\\frac{1}{x}$, also $3\\ln x\\to\\frac{3}{x}$.",
+    "$x^{2}\\to 2x$.",
+    "Beide Teile zusammensetzen.",
+    "Ergebnis: $f^{\\prime}(x)=\\frac{3}{x}+2x$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     18,
+     19
+    ]
+   ],
+   "title": "Produktregel",
+   "task": "Leite ab: $f(x)=x^{2}\\cdot e^{x}$.",
+   "steps": [
+    "$u=x^{2}$ und $v=e^{x}$. Dann $u^{\\prime}=2x$ und $v^{\\prime}=e^{x}$.",
+    "Produktregel: $f^{\\prime}=u^{\\prime}\\cdot v+u\\cdot v^{\\prime}$.",
+    "$f^{\\prime}(x)=2x\\cdot e^{x}+x^{2}\\cdot e^{x}$.",
+    "Ausgeklammert: $f^{\\prime}(x)=(x^{2}+2x)e^{x}$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     20,
+     20
+    ]
+   ],
+   "title": "Kettenregel mit Potenz",
+   "task": "Leite ab: $f(x)=(x^{3}-2)^{4}$.",
+   "steps": [
+    "Außen: $(\\ldots)^{4}\\to 4(x^{3}-2)^{3}$.",
+    "Innen: $(x^{3}-2)^{\\prime}=3x^{2}$.",
+    "Malnehmen: $4(x^{3}-2)^{3}\\cdot 3x^{2}$.",
+    "Ergebnis: $f^{\\prime}(x)=12x^{2}(x^{3}-2)^{3}$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     21,
+     22
+    ]
+   ],
+   "title": "Steigung an einer Stelle",
+   "task": "Berechne $f^{\\prime}(-1)$ für $f(x)=2x^{3}-x$.",
+   "steps": [
+    "Erst ableiten: $f^{\\prime}(x)=6x^{2}-1$.",
+    "Dann $x=-1$ einsetzen: $f^{\\prime}(-1)=6\\cdot(-1)^{2}-1$.",
+    "$(-1)^{2}=1$, also $6-1$.",
+    "Ergebnis: $f^{\\prime}(-1)=5$. Der Graph steigt dort mit Steigung 5."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     23,
+     23
+    ]
+   ],
+   "title": "Tangente",
+   "task": "Bestimme die Tangente an $f(x)=x^{2}$ im Punkt $P(2\\mid 4)$.",
+   "steps": [
+    "Ableitung: $f^{\\prime}(x)=2x$.",
+    "Steigung in P: $m=f^{\\prime}(2)=4$.",
+    "P in $y=mx+b$ einsetzen: $4=4\\cdot 2+b$, also $b=-4$.",
+    "Ergebnis: $t(x)=4x-4$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 14,
+   "tasks": [
+    [
+     24,
+     25
+    ]
+   ],
+   "title": "Extrempunkt",
+   "task": "Bestimme den Extrempunkt von $f(x)=x^{2}+6x+5$.",
+   "steps": [
+    "Ableitung: $f^{\\prime}(x)=2x+6$.",
+    "$f^{\\prime}(x)=0$: $2x+6=0$, also $x=-3$.",
+    "y-Wert: $f(-3)=9-18+5=-4$.",
+    "Die Parabel ist nach oben geöffnet, also Tiefpunkt $T(-3\\mid -4)$."
+   ],
+   "topicTitle": "Ableitungen (Oberstufe)"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     1,
+     3
+    ]
+   ],
+   "title": "Laplace beim Würfel",
+   "task": "Ein Würfel wird einmal geworfen. Wie groß ist P(Primzahl)?",
+   "steps": [
+    "Alle Ergebnisse: 1, 2, 3, 4, 5, 6. Das sind 6.",
+    "Primzahlen darunter: 2, 3 und 5. Das sind 3 günstige Ergebnisse.",
+    "$P=\\frac{\\text{günstige}}{\\text{alle}}=\\frac{3}{6}$.",
+    "Ergebnis: $P=\\frac{1}{2}$."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     4,
+     5
+    ]
+   ],
+   "title": "Zwei Würfel",
+   "task": "Zwei Würfel werden geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 9?",
+   "steps": [
+    "Bei zwei Würfeln gibt es $6\\cdot 6=36$ Ergebnisse.",
+    "Günstige Paare: (3|6), (4|5), (5|4), (6|3). Das sind 4.",
+    "$P=\\frac{4}{36}$.",
+    "Ergebnis: $P=\\frac{1}{9}$."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     6,
+     7
+    ]
+   ],
+   "title": "Münzen",
+   "task": "Drei Münzen werden geworfen. Wie groß ist P(genau zweimal Kopf)?",
+   "steps": [
+    "Alle Ergebnisse: $2\\cdot 2\\cdot 2=8$.",
+    "Günstig sind KKZ, KZK und ZKK. Das sind 3.",
+    "$P=\\frac{3}{8}$.",
+    "Ergebnis: $P=\\frac{3}{8}=0{,}375$."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     8,
+     8
+    ]
+   ],
+   "title": "Ziehen aus einer Urne",
+   "task": "In einer Urne liegen 4 grüne und 6 gelbe Kugeln. Wie groß ist P(grün) beim einmaligen Ziehen?",
+   "steps": [
+    "Alle Kugeln: $4+6=10$.",
+    "Günstig: 4 grüne Kugeln.",
+    "$P(\\text{grün})=\\frac{4}{10}$.",
+    "Gekürzt: $P=\\frac{2}{5}$."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     9,
+     9
+    ]
+   ],
+   "title": "Mit Zurücklegen",
+   "task": "Urne mit 4 grünen und 6 gelben Kugeln. Es wird zweimal mit Zurücklegen gezogen. P(zweimal grün)?",
+   "steps": [
+    "Mit Zurücklegen bleibt die Urne gleich: jedes Mal $P(\\text{grün})=\\frac{4}{10}=\\frac{2}{5}$.",
+    "Pfadregel: Wahrscheinlichkeiten entlang des Pfades malnehmen.",
+    "$\\frac{2}{5}\\cdot\\frac{2}{5}=\\frac{4}{25}$.",
+    "Ergebnis: $P=\\frac{4}{25}=0{,}16$."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     10,
+     11
+    ]
+   ],
+   "title": "Ohne Zurücklegen",
+   "task": "Urne mit 4 grünen und 6 gelben Kugeln, zweimal ohne Zurücklegen. P(zweimal grün) und P(eine grüne und eine gelbe)?",
+   "steps": [
+    "Zweimal grün: $\\frac{4}{10}\\cdot\\frac{3}{9}=\\frac{12}{90}=\\frac{2}{15}$. Beim zweiten Zug ist eine Kugel weniger drin.",
+    "Eine grüne und eine gelbe gibt es auf zwei Pfaden: erst grün, dann gelb, oder umgekehrt.",
+    "$\\frac{4}{10}\\cdot\\frac{6}{9}+\\frac{6}{10}\\cdot\\frac{4}{9}=\\frac{24}{90}+\\frac{24}{90}=\\frac{48}{90}$.",
+    "Ergebnis: $P(\\text{zweimal grün})=\\frac{2}{15}$ und $P(\\text{gemischt})=\\frac{8}{15}$."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     12,
+     12
+    ]
+   ],
+   "title": "Karten ziehen",
+   "task": "Aus einem Skatblatt (32 Karten) wird eine Karte gezogen. Wie groß ist P(Dame oder König)?",
+   "steps": [
+    "Alle Karten: 32.",
+    "Es gibt 4 Damen und 4 Könige, zusammen 8 günstige Karten.",
+    "$P=\\frac{8}{32}$.",
+    "Ergebnis: $P=\\frac{1}{4}$."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     13,
+     14
+    ]
+   ],
+   "title": "Mindestens einmal",
+   "task": "Ein Würfel wird dreimal geworfen. Wie groß ist P(mindestens eine 6)?",
+   "steps": [
+    "Gegenereignis von „mindestens eine 6“ ist „keine 6“.",
+    "P(keine 6) bei drei Würfen: $(\\frac{5}{6})^{3}=\\frac{125}{216}$.",
+    "$P=1-\\frac{125}{216}=\\frac{91}{216}$.",
+    "Ergebnis: $P\\approx 0{,}421$, also etwa 42 %."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     15,
+     15
+    ]
+   ],
+   "title": "Glücksrad mehrmals",
+   "task": "Ein Glücksrad hat 3 gleich große Felder, eines ist „Gewinn“. Es wird dreimal gedreht. P(dreimal Gewinn)?",
+   "steps": [
+    "Bei jedem Dreh: $P(\\text{Gewinn})=\\frac{1}{3}$.",
+    "Pfadregel: dreimal malnehmen.",
+    "$\\frac{1}{3}\\cdot\\frac{1}{3}\\cdot\\frac{1}{3}=\\frac{1}{27}$.",
+    "Ergebnis: $P=\\frac{1}{27}\\approx 0{,}037$."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     16,
+     17
+    ]
+   ],
+   "title": "Vierfeldertafel",
+   "task": "Im Sportverein sind 24 Mädchen und 16 Jungen. 6 Mädchen und 10 Jungen spielen Fußball. Eine Person wird zufällig gewählt. P(Fußball)? Und wenn sie Fußball spielt: P(Mädchen)?",
+   "steps": [
+    "Tafel: Mädchen 6 Fußball, 18 kein Fußball. Jungen 10 Fußball, 6 kein Fußball. Insgesamt 40.",
+    "Fußball insgesamt: $6+10=16$. $P(\\text{Fußball})=\\frac{16}{40}=\\frac{2}{5}$.",
+    "Bedingt: Teile nur durch die Fußballspieler. $P(\\text{Mädchen}\\mid\\text{Fußball})=\\frac{6}{16}$.",
+    "Ergebnis: $\\frac{2}{5}$ und $\\frac{3}{8}$."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     18,
+     19
+    ]
+   ],
+   "title": "Erwartungswert",
+   "task": "Ein Spiel kostet 1 € Einsatz. Zwei Münzen werden geworfen. Bei zweimal Kopf bekommt man 3 € ausgezahlt. Berechne den Erwartungswert des Gewinns.",
+   "steps": [
+    "$P(\\text{zweimal Kopf})=\\frac{1}{4}$.",
+    "Erwartete Auszahlung: $\\frac{1}{4}\\cdot 3=0{,}75$ €.",
+    "Einsatz abziehen: $0{,}75-1=-0{,}25$ €.",
+    "Ergebnis: Im Mittel verliert man 25 Cent pro Spiel."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     20,
+     22
+    ]
+   ],
+   "title": "Binomialverteilung",
+   "task": "Ein Würfel wird dreimal geworfen. Wie groß ist P(genau zweimal eine 6)?",
+   "steps": [
+    "$n=3$, $p=\\frac{1}{6}$, $k=2$.",
+    "Anzahl der Pfade: $\\binom{3}{2}=3$.",
+    "$P=3\\cdot(\\frac{1}{6})^{2}\\cdot\\frac{5}{6}=3\\cdot\\frac{1}{36}\\cdot\\frac{5}{6}=\\frac{15}{216}$.",
+    "Ergebnis: $P\\approx 0{,}069$."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     23,
+     23
+    ]
+   ],
+   "title": "Erwartungswert der Binomialverteilung",
+   "task": "Binomialverteilung mit n = 60 und p = 0,25. Berechne den Erwartungswert.",
+   "steps": [
+    "Für die Binomialverteilung gilt: $\\mu=n\\cdot p$.",
+    "Einsetzen: $\\mu=60\\cdot 0{,}25$.",
+    "$60\\cdot 0{,}25=15$.",
+    "Ergebnis: Im Mittel erwartet man 15 Treffer."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     24,
+     24
+    ]
+   ],
+   "title": "Zählprinzip",
+   "task": "Ein Zahlenschloss hat 3 Rädchen mit den Ziffern 0 bis 9. Wie viele Kombinationen gibt es?",
+   "steps": [
+    "Jedes Rädchen hat 10 Möglichkeiten.",
+    "Zählprinzip: Die Möglichkeiten für jede Stelle werden malgenommen.",
+    "$10\\cdot 10\\cdot 10=10^{3}$.",
+    "Ergebnis: $1000$ Kombinationen."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  },
+  {
+   "topic": 15,
+   "tasks": [
+    [
+     25,
+     25
+    ]
+   ],
+   "title": "Reihenfolgen",
+   "task": "Auf wie viele Arten können sich 5 Personen in eine Reihe stellen?",
+   "steps": [
+    "Für den ersten Platz gibt es 5 Möglichkeiten, für den zweiten noch 4.",
+    "Dann 3, 2 und 1 Möglichkeit.",
+    "$5\\cdot 4\\cdot 3\\cdot 2\\cdot 1=5!$.",
+    "Ergebnis: $5!=120$ Reihenfolgen."
+   ],
+   "topicTitle": "Wahrscheinlichkeitsrechnung"
+  }
+ ]
+}

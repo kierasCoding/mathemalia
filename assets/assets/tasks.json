@@ -1,0 +1,7367 @@
+{
+ "topics": [
+  {
+   "id": 1,
+   "title": "Rechnen mit negativen Zahlen",
+   "intro": "Berechne. Achte auf Vorzeichen und auf „Punkt vor Strich“.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$-7+12=$",
+     "image": null,
+     "solution": "$5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$-15+6=$",
+     "image": null,
+     "solution": "$-9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-9",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$8-13=$",
+     "image": null,
+     "solution": "$-5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$-9-14=$",
+     "image": null,
+     "solution": "$-23$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-23",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$-6-(-11)=$",
+     "image": null,
+     "solution": "$5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$23+(-31)=$",
+     "image": null,
+     "solution": "$-8$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$(-8)\\cdot (-6)=$",
+     "image": null,
+     "solution": "$48$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "48",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$(-7)\\cdot 9=$",
+     "image": null,
+     "solution": "$-63$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-63",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$12\\cdot (-5)=$",
+     "image": null,
+     "solution": "$-60$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-60",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$(-3)\\cdot (-4)\\cdot (-5)=$",
+     "image": null,
+     "solution": "$-60$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-60",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$(-72):8=$",
+     "image": null,
+     "solution": "$-9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-9",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$96:(-12)=$",
+     "image": null,
+     "solution": "$-8$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$(-84):(-7)=$",
+     "image": null,
+     "solution": "$12$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "12",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$-3\\cdot (4-9)=$",
+     "image": null,
+     "solution": "$15$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "15",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "$(-5)\\cdot (-2)-3\\cdot (-6)=$",
+     "image": null,
+     "solution": "$28$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "28",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "$(-18):(-3)+(-4)\\cdot 5=$",
+     "image": null,
+     "solution": "$-14$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-14",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "$(-48):((-2)\\cdot (-4))=$",
+     "image": null,
+     "solution": "$-6$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "$7-3\\cdot (-2)+(-10)=$",
+     "image": null,
+     "solution": "$3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "$(-6+2)\\cdot (-3-5)=$",
+     "image": null,
+     "solution": "$32$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "32",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "$-(-14)-20=$",
+     "image": null,
+     "solution": "$-6$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "$25-(-3)\\cdot (-9)=$",
+     "image": null,
+     "solution": "$-2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "$(-120):(-8):(-3)=$",
+     "image": null,
+     "solution": "$-5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "$(-36):(-4)-(-2)\\cdot (-11)=$",
+     "image": null,
+     "solution": "$-13$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-13",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "$(-2)\\cdot (-3)\\cdot (-1)\\cdot (-5)=$",
+     "image": null,
+     "solution": "$30$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "30",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "$(13-20)\\cdot (-4)+(-7)=$",
+     "image": null,
+     "solution": "$21$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "21",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Bruchrechnung",
+   "intro": "Aufgaben 1–5: Kürze vollständig. Aufgaben 6–25: Berechne und kürze das Ergebnis so weit wie möglich.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$\\frac{12}{18}=$",
+     "image": null,
+     "solution": "$\\frac{2}{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "2/3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$\\frac{15}{25}=$",
+     "image": null,
+     "solution": "$\\frac{3}{5}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$\\frac{21}{28}=$",
+     "image": null,
+     "solution": "$\\frac{3}{4}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$\\frac{40}{64}=$",
+     "image": null,
+     "solution": "$\\frac{5}{8}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5/8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$\\frac{56}{70}=$",
+     "image": null,
+     "solution": "$\\frac{4}{5}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "4/5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$\\frac{2}{7}+\\frac{3}{7}=$",
+     "image": null,
+     "solution": "$\\frac{5}{7}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5/7",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$\\frac{1}{4}+\\frac{2}{3}=$",
+     "image": null,
+     "solution": "$\\frac{3}{12}+\\frac{8}{12}=\\frac{11}{12}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "11/12",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$\\frac{3}{5}+\\frac{1}{10}=$",
+     "image": null,
+     "solution": "$\\frac{6}{10}+\\frac{1}{10}=\\frac{7}{10}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7/10",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$\\frac{5}{6}+\\frac{3}{8}=$",
+     "image": null,
+     "solution": "$\\frac{20}{24}+\\frac{9}{24}=\\frac{29}{24}=1\\frac{5}{24}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "29/24",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$\\frac{3}{4}+\\frac{5}{12}=$",
+     "image": null,
+     "solution": "$\\frac{9}{12}+\\frac{5}{12}=\\frac{7}{6}=1\\frac{1}{6}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7/6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$\\frac{7}{9}-\\frac{4}{9}=$",
+     "image": null,
+     "solution": "$\\frac{3}{9}=\\frac{1}{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$\\frac{5}{6}-\\frac{1}{3}=$",
+     "image": null,
+     "solution": "$\\frac{5}{6}-\\frac{2}{6}=\\frac{1}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$\\frac{3}{4}-\\frac{2}{5}=$",
+     "image": null,
+     "solution": "$\\frac{15}{20}-\\frac{8}{20}=\\frac{7}{20}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7/20",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$\\frac{7}{8}-\\frac{5}{12}=$",
+     "image": null,
+     "solution": "$\\frac{21}{24}-\\frac{10}{24}=\\frac{11}{24}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "11/24",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "$\\frac{11}{6}-\\frac{3}{4}=$",
+     "image": null,
+     "solution": "$\\frac{22}{12}-\\frac{9}{12}=\\frac{13}{12}=1\\frac{1}{12}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "13/12",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "$\\frac{2}{3}\\cdot \\frac{4}{5}=$",
+     "image": null,
+     "solution": "$\\frac{8}{15}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "8/15",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "$\\frac{3}{4}\\cdot \\frac{2}{9}=$",
+     "image": null,
+     "solution": "$\\frac{6}{36}=\\frac{1}{6}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "$\\frac{5}{6}\\cdot \\frac{3}{10}=$",
+     "image": null,
+     "solution": "$\\frac{15}{60}=\\frac{1}{4}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "$4\\cdot \\frac{3}{8}=$",
+     "image": null,
+     "solution": "$\\frac{12}{8}=\\frac{3}{2}=1\\frac{1}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "$\\frac{7}{12}\\cdot \\frac{9}{14}=$",
+     "image": null,
+     "solution": "$\\frac{63}{168}=\\frac{3}{8}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "$\\frac{3}{5}:\\frac{2}{3}=$",
+     "image": null,
+     "solution": "$\\frac{3}{5}\\cdot \\frac{3}{2}=\\frac{9}{10}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "9/10",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "$\\frac{4}{7}:\\frac{2}{7}=$",
+     "image": null,
+     "solution": "$\\frac{4}{7}\\cdot \\frac{7}{2}=2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "$\\frac{5}{8}:\\frac{5}{12}=$",
+     "image": null,
+     "solution": "$\\frac{5}{8}\\cdot \\frac{12}{5}=\\frac{3}{2}=1\\frac{1}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "$\\frac{9}{10}:3=$",
+     "image": null,
+     "solution": "$\\frac{9}{10}\\cdot \\frac{1}{3}=\\frac{3}{10}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/10",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "$\\frac{2}{9}:\\frac{8}{15}=$",
+     "image": null,
+     "solution": "$\\frac{2}{9}\\cdot \\frac{15}{8}=\\frac{30}{72}=\\frac{5}{12}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5/12",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Prozent- und Zinsrechnung",
+   "intro": "Berechne. Runde, wo nötig, sinnvoll.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Berechne 15 % von 240 €.",
+     "image": null,
+     "solution": "36 €",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "36",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Berechne 8 % von 75 kg.",
+     "image": null,
+     "solution": "6 kg",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "6",
+        "unit": "kg",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Berechne 120 % von 45.",
+     "image": null,
+     "solution": "54",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "54",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "Berechne 0,5 % von 3000 €.",
+     "image": null,
+     "solution": "15 €",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "15",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Berechne 37,5 % von 64.",
+     "image": null,
+     "solution": "24",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "24",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Wie viel Prozent sind 18 von 72?",
+     "image": null,
+     "solution": "25 %",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "25",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Wie viel Prozent sind 45 von 360?",
+     "image": null,
+     "solution": "12,5 %",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "25/2",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Wie viel Prozent sind 9 von 12?",
+     "image": null,
+     "solution": "75 %",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "75",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Wie viel Prozent sind 63 von 42?",
+     "image": null,
+     "solution": "150 %",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "150",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Wie viel Prozent sind 27 von 900?",
+     "image": null,
+     "solution": "3 %",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "30 % sind 54. Berechne den Grundwert.",
+     "image": null,
+     "solution": "180",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "180",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "12 % sind 9 €. Berechne den Grundwert.",
+     "image": null,
+     "solution": "75 €",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "75",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "125 % sind 400. Berechne den Grundwert.",
+     "image": null,
+     "solution": "320",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "320",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "2,5 % sind 7 m. Berechne den Grundwert.",
+     "image": null,
+     "solution": "280 m",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "280",
+        "unit": "m",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "Ein Pullover kostet 60 €. Es gibt 15 % Rabatt. Wie viel kostet er jetzt?",
+     "image": null,
+     "solution": "60 · 0,85 = 51 €",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "51",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "Ein Netto-Preis beträgt 80 €. Dazu kommen 19 % Mehrwertsteuer. Wie hoch ist der Endpreis?",
+     "image": null,
+     "solution": "80 · 1,19 = 95,20 €",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "476/5",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "Nach einer Preiserhöhung um 20 % kostet ein Artikel 84 €. Was kostete er vorher?",
+     "image": null,
+     "solution": "84 : 1,2 = 70 €",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "70",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "Nach 25 % Rabatt kostet eine Jacke 36 €. Wie teuer war sie ursprünglich?",
+     "image": null,
+     "solution": "36 : 0,75 = 48 €",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "48",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "Ein Preis steigt von 40 € auf 46 €. Um wie viel Prozent ist er gestiegen?",
+     "image": null,
+     "solution": "6 : 40 = 15 %",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "15",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "Ein Preis sinkt von 250 € auf 200 €. Um wie viel Prozent ist er gesunken?",
+     "image": null,
+     "solution": "50 : 250 = 20 %",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "20",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "Ein Preis von 100 € wird erst um 10 % erhöht und dann um 10 % gesenkt. Wie hoch ist der Endpreis?",
+     "image": null,
+     "solution": "100 · 1,1 · 0,9 = 99 € (also 1 % weniger)",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "99",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "2000 € werden ein Jahr lang zu 3 % angelegt. Wie viele Zinsen gibt es?",
+     "image": null,
+     "solution": "60 €",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "60",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "5000 € werden 2 Jahre lang zu 2 % mit Zinseszins angelegt. Wie hoch ist das Endkapital?",
+     "image": null,
+     "solution": "5000 · 1,02² = 5202 €",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5202",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "Eine Stadt hat 50 000 Einwohner und wächst jährlich um 4 %. Wie viele Einwohner hat sie nach 3 Jahren?",
+     "image": null,
+     "solution": "50 000 · 1,04³ ≈ 56 243",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "56243",
+        "unit": "",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "In einer Klasse mit 28 Schülerinnen und Schülern tragen 7 eine Brille. Wie viel Prozent sind das?",
+     "image": null,
+     "solution": "25 %",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "25",
+        "unit": "%",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Binomische Formeln",
+   "intro": "Wende die drei binomischen Formeln an: ausmultiplizieren, faktorisieren oder vereinfachen.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Multipliziere aus: ${(x+3)}^{2}$",
+     "image": null,
+     "solution": "${x}^{2}+6x+9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(2)+6x+9",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Multipliziere aus: ${(a-5)}^{2}$",
+     "image": null,
+     "solution": "${a}^{2}-10a+25$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(a)^(2)-10a+25",
+        "vars": [
+         "a"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Multipliziere aus: ${(2x+1)}^{2}$",
+     "image": null,
+     "solution": "$4{x}^{2}+4x+1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "4(x)^(2)+4x+1",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "Multipliziere aus: ${(3a-2b)}^{2}$",
+     "image": null,
+     "solution": "$9{a}^{2}-12ab+4{b}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "9(a)^(2)-12ab+4(b)^(2)",
+        "vars": [
+         "a",
+         "b"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Multipliziere aus: $(x+7)(x-7)$",
+     "image": null,
+     "solution": "${x}^{2}-49$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(2)-49",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Multipliziere aus: $(4y-3)(4y+3)$",
+     "image": null,
+     "solution": "$16{y}^{2}-9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "16(y)^(2)-9",
+        "vars": [
+         "y"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Multipliziere aus: $(\\frac{1}{2}x+4{)}^{2}$",
+     "image": null,
+     "solution": "$\\frac{1}{4}{x}^{2}+4x+16$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(1/4)(x)^(2)+4x+16",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Multipliziere aus: ${(5-2x)}^{2}$",
+     "image": null,
+     "solution": "$25-20x+4{x}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "25-20x+4(x)^(2)",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Multipliziere aus: $({x}^{2}+3{)}^{2}$",
+     "image": null,
+     "solution": "${x}^{4}+6{x}^{2}+9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(4)+6(x)^(2)+9",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Multipliziere aus: $(2a+3b)(2a-3b)$",
+     "image": null,
+     "solution": "$4{a}^{2}-9{b}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "4(a)^(2)-9(b)^(2)",
+        "vars": [
+         "a",
+         "b"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Multipliziere aus: ${(3x+2y)}^{2}$",
+     "image": null,
+     "solution": "$9{x}^{2}+12xy+4{y}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "9(x)^(2)+12xy+4(y)^(2)",
+        "vars": [
+         "x",
+         "y"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Multipliziere aus: $(x-\\frac{1}{3}{)}^{2}$",
+     "image": null,
+     "solution": "${x}^{2}-\\frac{2}{3}x+\\frac{1}{9}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(2)-(2/3)x+1/9",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Multipliziere aus: ${(-x+4)}^{2}$",
+     "image": null,
+     "solution": "${x}^{2}-8x+16$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(2)-8x+16",
+        "vars": [
+         "x"
+        ],
+        "form": "expand"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Faktorisiere: ${x}^{2}+10x+25$",
+     "image": null,
+     "solution": "${(x+5)}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "((x+5))^(2)",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "Faktorisiere: ${a}^{2}-14a+49$",
+     "image": null,
+     "solution": "${(a-7)}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "((a-7))^(2)",
+        "vars": [
+         "a"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "Faktorisiere: $9{x}^{2}-16$",
+     "image": null,
+     "solution": "$(3x+4)(3x-4)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(3x+4)(3x-4)",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "Faktorisiere: $4{x}^{2}+12x+9$",
+     "image": null,
+     "solution": "${(2x+3)}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "((2x+3))^(2)",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "Faktorisiere: $25{a}^{2}-20ab+4{b}^{2}$",
+     "image": null,
+     "solution": "${(5a-2b)}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "((5a-2b))^(2)",
+        "vars": [
+         "a",
+         "b"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "Faktorisiere: ${x}^{2}-1$",
+     "image": null,
+     "solution": "$(x+1)(x-1)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x+1)(x-1)",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "Faktorisiere: $49-{y}^{2}$",
+     "image": null,
+     "solution": "$(7+y)(7-y)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(7+y)(7-y)",
+        "vars": [
+         "y"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "Faktorisiere: $16{x}^{2}+40x+25$",
+     "image": null,
+     "solution": "${(4x+5)}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "((4x+5))^(2)",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "Faktorisiere: $36{a}^{2}-60a+25$",
+     "image": null,
+     "solution": "${(6a-5)}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "((6a-5))^(2)",
+        "vars": [
+         "a"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "Faktorisiere: ${x}^{4}-81$",
+     "image": null,
+     "solution": "$({x}^{2}+9)(x+3)(x-3)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "((x)^(2)+9)(x+3)(x-3)",
+        "vars": [
+         "x"
+        ],
+        "form": "factor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "Vereinfache: ${(x+2)}^{2}-{(x-2)}^{2}$",
+     "image": null,
+     "solution": "$8x$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "8x",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "Vereinfache: ${(2x+3)}^{2}-4x(x+3)$",
+     "image": null,
+     "solution": "$9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "9",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Potenzgesetze",
+   "intro": "Vereinfache mit den Potenzgesetzen bzw. berechne. (Alle Variablen ≠ 0.)",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "${a}^{3}\\cdot {a}^{5}=$",
+     "image": null,
+     "solution": "${a}^{8}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(a)^(8)",
+        "vars": [
+         "a"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "${x}^{7}:{x}^{3}=$",
+     "image": null,
+     "solution": "${x}^{4}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(4)",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$({b}^{2}{)}^{4}=$",
+     "image": null,
+     "solution": "${b}^{8}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(b)^(8)",
+        "vars": [
+         "b"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "${2}^{3}\\cdot {5}^{3}=$",
+     "image": null,
+     "solution": "${10}^{3}=1000$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1000",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "${6}^{4}:{3}^{4}=$",
+     "image": null,
+     "solution": "${2}^{4}=16$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "16",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "${x}^{-2}\\cdot {x}^{5}=$",
+     "image": null,
+     "solution": "${x}^{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(3)",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$7{a}^{0}=$",
+     "image": null,
+     "solution": "$7$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "${10}^{-3}=$",
+     "image": null,
+     "solution": "$0,001$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/1000",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$(2{x}^{3}{)}^{2}=$",
+     "image": null,
+     "solution": "$4{x}^{6}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "4(x)^(6)",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$3{a}^{2}\\cdot 4{a}^{5}=$",
+     "image": null,
+     "solution": "$12{a}^{7}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "12(a)^(7)",
+        "vars": [
+         "a"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$\\frac{{x}^{9}}{{x}^{4}}=$",
+     "image": null,
+     "solution": "${x}^{5}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(5)",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$\\frac{12{a}^{6}}{3{a}^{2}}=$",
+     "image": null,
+     "solution": "$4{a}^{4}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "4(a)^(4)",
+        "vars": [
+         "a"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$({x}^{-3}{)}^{2}=$",
+     "image": null,
+     "solution": "${x}^{-6}=\\frac{1}{{x}^{6}}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(1/((x)^(6)))",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "${2}^{-3}=$",
+     "image": null,
+     "solution": "$\\frac{1}{8}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "$(\\frac{2}{3}{)}^{-2}=$",
+     "image": null,
+     "solution": "$\\frac{9}{4}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "9/4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "${a}^{n}\\cdot {a}^{n+2}=$",
+     "image": null,
+     "solution": "${a}^{2n+2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(a)^(2n+2)",
+        "vars": [
+         "a",
+         "n"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "$\\frac{{x}^{n+3}}{{x}^{n}}=$",
+     "image": null,
+     "solution": "${x}^{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(3)",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "${(-2)}^{4}=$",
+     "image": null,
+     "solution": "$16$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "16",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "$-{2}^{4}=$",
+     "image": null,
+     "solution": "$-16$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-16",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "${(-3)}^{3}=$",
+     "image": null,
+     "solution": "$-27$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-27",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "${x}^{\\frac{1}{2}}\\cdot {x}^{\\frac{3}{2}}=$",
+     "image": null,
+     "solution": "${x}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(2)",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "${27}^{\\frac{2}{3}}=$",
+     "image": null,
+     "solution": "$9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "9",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "$\\frac{{a}^{3}{b}^{5}}{a{b}^{2}}=$",
+     "image": null,
+     "solution": "${a}^{2}{b}^{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(a)^(2)(b)^(3)",
+        "vars": [
+         "a",
+         "b"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "$(2{a}^{2}b{)}^{3}=$",
+     "image": null,
+     "solution": "$8{a}^{6}{b}^{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "8(a)^(6)(b)^(3)",
+        "vars": [
+         "a",
+         "b"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "${2}^{10}\\cdot {2}^{-7}=$",
+     "image": null,
+     "solution": "${2}^{3}=8$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Wurzeln",
+   "intro": "Berechne bzw. vereinfache. Bei Aufgaben 18 und 19: Mache den Nenner rational. (Alle Variablen ≥ 0.)",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$\\sqrt{49}=$",
+     "image": null,
+     "solution": "$7$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$\\sqrt{0,81}=$",
+     "image": null,
+     "solution": "$0,9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "9/10",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$\\sqrt{\\frac{9}{25}}=$",
+     "image": null,
+     "solution": "$\\frac{3}{5}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$\\sqrt[3]{64}=$",
+     "image": null,
+     "solution": "$4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$\\sqrt{12}=$",
+     "image": null,
+     "solution": "$2\\sqrt{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "2sqrt(3)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$\\sqrt{50}=$",
+     "image": null,
+     "solution": "$5\\sqrt{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "5sqrt(2)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$\\sqrt{72}=$",
+     "image": null,
+     "solution": "$6\\sqrt{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "6sqrt(2)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$\\sqrt{2}\\cdot \\sqrt{8}=$",
+     "image": null,
+     "solution": "$\\sqrt{16}=4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$\\sqrt{3}\\cdot \\sqrt{27}=$",
+     "image": null,
+     "solution": "$\\sqrt{81}=9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "9",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$\\frac{\\sqrt{75}}{\\sqrt{3}}=$",
+     "image": null,
+     "solution": "$\\sqrt{25}=5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$3\\sqrt{5}+4\\sqrt{5}=$",
+     "image": null,
+     "solution": "$7\\sqrt{5}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "7sqrt(5)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$5\\sqrt{2}-\\sqrt{8}=$",
+     "image": null,
+     "solution": "$3\\sqrt{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "3sqrt(2)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$\\sqrt{18}+\\sqrt{32}=$",
+     "image": null,
+     "solution": "$7\\sqrt{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "7sqrt(2)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$(\\sqrt{5}{)}^{2}=$",
+     "image": null,
+     "solution": "$5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "$(2\\sqrt{3}{)}^{2}=$",
+     "image": null,
+     "solution": "$12$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "12",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "$\\sqrt{{a}^{2}{b}^{4}}=$",
+     "image": null,
+     "solution": "$a{b}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "a(b)^(2)",
+        "vars": [
+         "a",
+         "b"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "$\\sqrt{x}\\cdot \\sqrt{{x}^{3}}=$",
+     "image": null,
+     "solution": "${x}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "(x)^(2)",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "$\\frac{1}{\\sqrt{2}}=$",
+     "image": null,
+     "solution": "$\\frac{\\sqrt{2}}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "sqrt(2)/2",
+        "vars": [],
+        "form": "ratden"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "$\\frac{6}{\\sqrt{3}}=$",
+     "image": null,
+     "solution": "$2\\sqrt{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "2sqrt(3)",
+        "vars": [],
+        "form": "ratden"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "$\\sqrt[4]{81}=$",
+     "image": null,
+     "solution": "$3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "$\\sqrt{16{x}^{2}}=$",
+     "image": null,
+     "solution": "$4x$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "4x",
+        "vars": [
+         "x"
+        ],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "$(\\sqrt{7}+\\sqrt{2})(\\sqrt{7}-\\sqrt{2})=$",
+     "image": null,
+     "solution": "$7-2=5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "$(\\sqrt{3}+1{)}^{2}=$",
+     "image": null,
+     "solution": "$4+2\\sqrt{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "4+2sqrt(3)",
+        "vars": [],
+        "form": "simplify"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "Schreibe als Potenz: $\\sqrt[3]{{x}^{2}}$",
+     "image": null,
+     "solution": "${x}^{\\frac{2}{3}}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "x^(2/3)",
+        "vars": [
+         "x"
+        ],
+        "form": "power"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "Schreibe als Wurzel: ${x}^{\\frac{3}{4}}$",
+     "image": null,
+     "solution": "$\\sqrt[4]{{x}^{3}}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "root(4;x^3)",
+        "vars": [
+         "x"
+        ],
+        "form": "root"
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Gleichungen und Formeln nach x auflösen",
+   "intro": "Löse nach x auf. Bei den Aufgaben 14–25 sind a, b, c, … Parameter (Nenner ≠ 0).",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$3x+7=22$",
+     "image": null,
+     "solution": "$x=5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$5x-4=2x+11$",
+     "image": null,
+     "solution": "$x=5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$4(x-3)=2x+6$",
+     "image": null,
+     "solution": "$x=9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "9",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$7-2x=3x-8$",
+     "image": null,
+     "solution": "$x=3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$\\frac{x}{4}+3=7$",
+     "image": null,
+     "solution": "$x=16$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "16",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$\\frac{2x}{3}-1=5$",
+     "image": null,
+     "solution": "$x=9$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "9",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$3(2x+1)-2(x-4)=27$",
+     "image": null,
+     "solution": "$x=4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$0,5x+2=0,2x+5$",
+     "image": null,
+     "solution": "$x=10$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "10",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$\\frac{x+2}{3}=\\frac{x-1}{2}$",
+     "image": null,
+     "solution": "$x=7$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "7",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$\\frac{3}{x}=\\frac{1}{4}$",
+     "image": null,
+     "solution": "$x=12$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "12",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$5-(x+2)=3(x-1)-4$",
+     "image": null,
+     "solution": "$x=\\frac{5}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "5/2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$2(x+5)=2x+10$",
+     "image": null,
+     "solution": "unendlich viele Lösungen ($L=\\mathbb{R}$)",
+     "answer": {
+      "fields": [],
+      "special": "all"
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$3x+1=3x+4$",
+     "image": null,
+     "solution": "keine Lösung ($L=\\{\\ \\}$)",
+     "answer": {
+      "fields": [],
+      "special": "none"
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$ax+b=c$",
+     "image": null,
+     "solution": "$x=\\frac{c-b}{a}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "((c-b)/(a))",
+        "vars": [
+         "a",
+         "b",
+         "c"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "$ax-bx=c$",
+     "image": null,
+     "solution": "$x=\\frac{c}{a-b}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "((c)/(a-b))",
+        "vars": [
+         "a",
+         "b",
+         "c"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "$\\frac{x}{a}+b=c$",
+     "image": null,
+     "solution": "$x=a(c-b)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "a(c-b)",
+        "vars": [
+         "a",
+         "b",
+         "c"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "$\\frac{a}{x}=b$",
+     "image": null,
+     "solution": "$x=\\frac{a}{b}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "((a)/(b))",
+        "vars": [
+         "a",
+         "b"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "$y=mx+n$",
+     "image": null,
+     "solution": "$x=\\frac{y-n}{m}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "((y-n)/(m))",
+        "vars": [
+         "m",
+         "n",
+         "y"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "$A=\\frac{1}{2}g\\cdot x$",
+     "image": null,
+     "solution": "$x=\\frac{2A}{g}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "((2A)/(g))",
+        "vars": [
+         "A",
+         "g"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "$a(x-b)=c$",
+     "image": null,
+     "solution": "$x=\\frac{c}{a}+b$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "((c)/(a))+b",
+        "vars": [
+         "a",
+         "b",
+         "c"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "$\\frac{x-a}{b}=c$",
+     "image": null,
+     "solution": "$x=bc+a$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "bc+a",
+        "vars": [
+         "a",
+         "b",
+         "c"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "$s=\\frac{1}{2}a\\cdot {x}^{2}\\ (x>0)$",
+     "image": null,
+     "solution": "$x=\\sqrt{\\frac{2s}{a}}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "sqrt(((2s)/(a)))",
+        "vars": [
+         "a",
+         "s"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "${x}^{2}+a=b$",
+     "image": null,
+     "solution": "$x=\\pm \\sqrt{b-a}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "±sqrt(b-a)",
+        "vars": [
+         "a",
+         "b"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "$ax+c=bx+d$",
+     "image": null,
+     "solution": "$x=\\frac{d-c}{a-b}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "((d-c)/(a-b))",
+        "vars": [
+         "a",
+         "b",
+         "c",
+         "d"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "$\\frac{1}{x}+\\frac{1}{a}=\\frac{1}{b}$",
+     "image": null,
+     "solution": "$x=\\frac{ab}{a-b}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "x",
+        "expr": "((ab)/(a-b))",
+        "vars": [
+         "a",
+         "b"
+        ],
+        "form": "solvefor"
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": "pq-Formel",
+   "intro": "Löse mit der pq-Formel. Bringe die Gleichung vorher, falls nötig, auf die Normalform x² + px + q = 0.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "${x}^{2}-5x+6=0$",
+     "image": null,
+     "solution": "${x}_{1}=2;\\ {x}_{2}=3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2",
+         "3"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "${x}^{2}+2x-15=0$",
+     "image": null,
+     "solution": "${x}_{1}=3;\\ {x}_{2}=-5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "3",
+         "-5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "${x}^{2}-8x+12=0$",
+     "image": null,
+     "solution": "${x}_{1}=2;\\ {x}_{2}=6$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2",
+         "6"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "${x}^{2}+7x+10=0$",
+     "image": null,
+     "solution": "${x}_{1}=-2;\\ {x}_{2}=-5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-2",
+         "-5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "${x}^{2}-x-20=0$",
+     "image": null,
+     "solution": "${x}_{1}=5;\\ {x}_{2}=-4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "5",
+         "-4"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "${x}^{2}+4x-21=0$",
+     "image": null,
+     "solution": "${x}_{1}=3;\\ {x}_{2}=-7$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "3",
+         "-7"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "${x}^{2}-6x+9=0$",
+     "image": null,
+     "solution": "$x=3$ (doppelte Lösung)",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "${x}^{2}+10x+25=0$",
+     "image": null,
+     "solution": "$x=-5$ (doppelte Lösung)",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "-5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "${x}^{2}-2x-3=0$",
+     "image": null,
+     "solution": "${x}_{1}=3;\\ {x}_{2}=-1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "3",
+         "-1"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "${x}^{2}+x-12=0$",
+     "image": null,
+     "solution": "${x}_{1}=3;\\ {x}_{2}=-4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "3",
+         "-4"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "${x}^{2}-9x+20=0$",
+     "image": null,
+     "solution": "${x}_{1}=4;\\ {x}_{2}=5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "4",
+         "5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "${x}^{2}+3x+5=0$",
+     "image": null,
+     "solution": "keine Lösung (Diskriminante < 0)",
+     "answer": {
+      "fields": [],
+      "special": "none"
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "${x}^{2}-4x+7=0$",
+     "image": null,
+     "solution": "keine Lösung (Diskriminante < 0)",
+     "answer": {
+      "fields": [],
+      "special": "none"
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "${x}^{2}-4x+1=0$",
+     "image": null,
+     "solution": "${x}_{1,2}=2\\pm \\sqrt{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2±sqrt(3)"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "${x}^{2}+6x+4=0$",
+     "image": null,
+     "solution": "${x}_{1,2}=-3\\pm \\sqrt{5}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "-3±sqrt(5)"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "${x}^{2}+x-2=0$",
+     "image": null,
+     "solution": "${x}_{1}=1;\\ {x}_{2}=-2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "1",
+         "-2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "$2{x}^{2}-8x-10=0$",
+     "image": null,
+     "solution": "${x}^{2}-4x-5=0\\ \\Rightarrow \\ {x}_{1}=5;\\ {x}_{2}=-1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "5",
+         "-1"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "$3{x}^{2}+9x-30=0$",
+     "image": null,
+     "solution": "${x}^{2}+3x-10=0\\ \\Rightarrow \\ {x}_{1}=2;\\ {x}_{2}=-5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2",
+         "-5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "$-{x}^{2}+6x-8=0$",
+     "image": null,
+     "solution": "${x}^{2}-6x+8=0\\ \\Rightarrow \\ {x}_{1}=2;\\ {x}_{2}=4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2",
+         "4"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "$4{x}^{2}-4x-3=0$",
+     "image": null,
+     "solution": "${x}^{2}-x-\\frac{3}{4}=0\\ \\Rightarrow \\ {x}_{1}=\\frac{3}{2};\\ {x}_{2}=-\\frac{1}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "3/2",
+         "-1/2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "$2{x}^{2}+3x-2=0$",
+     "image": null,
+     "solution": "${x}^{2}+\\frac{3}{2}x-1=0\\ \\Rightarrow \\ {x}_{1}=\\frac{1}{2};\\ {x}_{2}=-2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "1/2",
+         "-2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "${x}^{2}=2x+8$",
+     "image": null,
+     "solution": "${x}^{2}-2x-8=0\\ \\Rightarrow \\ {x}_{1}=4;\\ {x}_{2}=-2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "4",
+         "-2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "$x(x+4)=12$",
+     "image": null,
+     "solution": "${x}^{2}+4x-12=0\\ \\Rightarrow \\ {x}_{1}=2;\\ {x}_{2}=-6$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2",
+         "-6"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "${(x-1)}^{2}=2x+2$",
+     "image": null,
+     "solution": "${x}^{2}-4x-1=0\\ \\Rightarrow \\ {x}_{1,2}=2\\pm \\sqrt{5}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2±sqrt(5)"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "${x}^{2}+0,5x-3=0$",
+     "image": null,
+     "solution": "${x}_{1}=1,5;\\ {x}_{2}=-2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "1.5",
+         "-2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "title": "Gleichungen lösen (gemischt)",
+   "intro": "Löse die Gleichungen. Wähle selbst das passende Verfahren: Ausklammern und Satz vom Nullprodukt, Wurzelziehen, pq-Formel oder Substitution.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "${x}^{2}-5x=0$",
+     "image": null,
+     "solution": "$x(x-5)=0\\ \\Rightarrow \\ {x}_{1}=0;\\ {x}_{2}=5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$3{x}^{2}+12x=0$",
+     "image": null,
+     "solution": "$3x(x+4)=0\\ \\Rightarrow \\ {x}_{1}=0;\\ {x}_{2}=-4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "-4"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "${x}^{3}-4x=0$",
+     "image": null,
+     "solution": "$x({x}^{2}-4)=0\\ \\Rightarrow \\ {x}_{1}=0;\\ {x}_{2,3}=\\pm 2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "±2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "${x}^{3}-2{x}^{2}-3x=0$",
+     "image": null,
+     "solution": "$x({x}^{2}-2x-3)=0\\ \\Rightarrow \\ {x}_{1}=0;\\ {x}_{2}=3;\\ {x}_{3}=-1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "3",
+         "-1"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$2{x}^{3}+6{x}^{2}=0$",
+     "image": null,
+     "solution": "$2{x}^{2}(x+3)=0\\ \\Rightarrow \\ {x}_{1}=0;\\ {x}_{2}=-3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "-3"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "${x}^{4}-9{x}^{2}=0$",
+     "image": null,
+     "solution": "${x}^{2}({x}^{2}-9)=0\\ \\Rightarrow \\ {x}_{1}=0;\\ {x}_{2,3}=\\pm 3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "±3"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$(x-2)(x+5)=0$",
+     "image": null,
+     "solution": "${x}_{1}=2;\\ {x}_{2}=-5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2",
+         "-5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$(2x-1)(x+3)=0$",
+     "image": null,
+     "solution": "${x}_{1}=\\frac{1}{2};\\ {x}_{2}=-3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "1/2",
+         "-3"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$x(x-4)(x+1)=0$",
+     "image": null,
+     "solution": "${x}_{1}=0;\\ {x}_{2}=4;\\ {x}_{3}=-1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "4",
+         "-1"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$({x}^{2}-16)(x+2)=0$",
+     "image": null,
+     "solution": "${x}_{1,2}=\\pm 4;\\ {x}_{3}=-2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±4",
+         "-2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "${x}^{2}-49=0$",
+     "image": null,
+     "solution": "${x}_{1,2}=\\pm 7$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±7"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$2{x}^{2}-50=0$",
+     "image": null,
+     "solution": "${x}^{2}=25\\ \\Rightarrow \\ {x}_{1,2}=\\pm 5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "${x}^{2}+9=0$",
+     "image": null,
+     "solution": "keine Lösung, da ${x}^{2}\\geq 0$",
+     "answer": {
+      "fields": [],
+      "special": "none"
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$4{x}^{2}=9$",
+     "image": null,
+     "solution": "${x}_{1,2}=\\pm \\frac{3}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±3/2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "${x}^{4}-5{x}^{2}+4=0$",
+     "image": null,
+     "solution": "$z={x}^{2}:\\ {z}^{2}-5z+4=0\\ \\Rightarrow \\ z=1;\\ 4\\ \\Rightarrow \\ x=\\pm 1;\\pm 2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±1",
+         "±2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "${x}^{4}-13{x}^{2}+36=0$",
+     "image": null,
+     "solution": "$z={x}^{2}:\\ z=4;\\ 9\\ \\Rightarrow \\ x=\\pm 2;\\pm 3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±2",
+         "±3"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "${x}^{4}-3{x}^{2}-4=0$",
+     "image": null,
+     "solution": "$z={x}^{2}:\\ z=4;-1\\ \\Rightarrow \\ x=\\pm 2$ ($z=-1$ entfällt)",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "${x}^{4}-10{x}^{2}+9=0$",
+     "image": null,
+     "solution": "$z={x}^{2}:\\ z=1;\\ 9\\ \\Rightarrow \\ x=\\pm 1;\\pm 3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±1",
+         "±3"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "${x}^{4}+{x}^{2}-20=0$",
+     "image": null,
+     "solution": "$z={x}^{2}:\\ z=4;-5\\ \\Rightarrow \\ x=\\pm 2$ ($z=-5$ entfällt)",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "${x}^{6}-9{x}^{3}+8=0$",
+     "image": null,
+     "solution": "$z={x}^{3}:\\ z=1;\\ 8\\ \\Rightarrow \\ {x}_{1}=1;\\ {x}_{2}=2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "1",
+         "2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "${x}^{2}+2x-8=0$",
+     "image": null,
+     "solution": "${x}_{1}=2;\\ {x}_{2}=-4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "2",
+         "-4"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "${(x+1)}^{2}=16$",
+     "image": null,
+     "solution": "$x+1=\\pm 4\\ \\Rightarrow \\ {x}_{1}=3;\\ {x}_{2}=-5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "3",
+         "-5"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "$x(x-3)=10$",
+     "image": null,
+     "solution": "${x}^{2}-3x-10=0\\ \\Rightarrow \\ {x}_{1}=5;\\ {x}_{2}=-2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "5",
+         "-2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "${x}^{3}+{x}^{2}-6x=0$",
+     "image": null,
+     "solution": "$x({x}^{2}+x-6)=0\\ \\Rightarrow \\ {x}_{1}=0;\\ {x}_{2}=2;\\ {x}_{3}=-3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "2",
+         "-3"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "${e}^{2x}-3{e}^{x}+2=0$",
+     "image": null,
+     "solution": "$z={e}^{x}:\\ {z}^{2}-3z+2=0\\ \\Rightarrow \\ z=1;\\ 2\\ \\Rightarrow \\ {x}_{1}=0;\\ {x}_{2}=\\ln\\ 2\\approx 0,69$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "0",
+         "ln(2)"
+        ],
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "title": "Lineare Gleichungssysteme (LGS)",
+   "intro": "Löse mit Einsetzungs-, Gleichsetzungs- oder Additionsverfahren. Die Aufgaben 21–25 sind Systeme mit drei Unbekannten (Oberstufe, z. B. Gauß-Verfahren).",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$I:\\ x+y=10$\n$II:\\ x-y=2$",
+     "image": null,
+     "solution": "$x=6;\\ y=4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "6",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$I:\\ 2x+y=11$\n$II:\\ x-y=1$",
+     "image": null,
+     "solution": "$x=4;\\ y=3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$I:\\ 3x+2y=16$\n$II:\\ x-2y=0$",
+     "image": null,
+     "solution": "$x=4;\\ y=2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$I:\\ 4x-3y=5$\n$II:\\ 2x+y=5$",
+     "image": null,
+     "solution": "$x=2;\\ y=1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$I:\\ 5x+2y=1$\n$II:\\ 3x-y=5$",
+     "image": null,
+     "solution": "$x=1;\\ y=-2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "-2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$I:\\ 2x+3y=-1$\n$II:\\ 3x-2y=18$",
+     "image": null,
+     "solution": "$x=4;\\ y=-3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "-3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$I:\\ 7x-4y=10$\n$II:\\ 3x+2y=8$",
+     "image": null,
+     "solution": "$x=2;\\ y=1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$I:\\ 3x+5y=-4$\n$II:\\ 2x-3y=10$",
+     "image": null,
+     "solution": "$x=2;\\ y=-2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "-2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$I:\\ 4x+y=-7$\n$II:\\ x+4y=2$",
+     "image": null,
+     "solution": "$x=-2;\\ y=1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "-2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$I:\\ 2x+5y=9$\n$II:\\ 3x+4y=10$",
+     "image": null,
+     "solution": "$x=2;\\ y=1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$I:\\ 5x-3y=-1$\n$II:\\ 4x+2y=8$",
+     "image": null,
+     "solution": "$x=1;\\ y=2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$I:\\ y=2x+1$\n$II:\\ y=-x+7$",
+     "image": null,
+     "solution": "$x=2;\\ y=5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$I:\\ x=3y-1$\n$II:\\ 2x+y=12$",
+     "image": null,
+     "solution": "$x=5;\\ y=2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "5",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$I:\\ y=3x-5$\n$II:\\ y=x+3$",
+     "image": null,
+     "solution": "$x=4;\\ y=7$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "7",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "$I:\\ \\frac{x}{2}+y=4$\n$II:\\ x-\\frac{y}{3}=1$",
+     "image": null,
+     "solution": "$x=2;\\ y=3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "$I:\\ 6x+4y=10$\n$II:\\ 3x+2y=7$",
+     "image": null,
+     "solution": "keine Lösung (Widerspruch, z. B. 10 = 14)",
+     "answer": {
+      "fields": [],
+      "special": "none"
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "$I:\\ 2x-y=3$\n$II:\\ -4x+2y=-6$",
+     "image": null,
+     "solution": "unendlich viele Lösungen ($y=2x-3$)",
+     "answer": {
+      "fields": [],
+      "special": "all"
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "Zwei Zahlen haben die Summe 50 und die Differenz 14. Wie heißen die Zahlen?",
+     "image": null,
+     "solution": "32 und 18",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "Zahlen",
+        "items": [
+         "32",
+         "18"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "Kino: 3 Erwachsene und 2 Kinder zahlen 41 €, 2 Erwachsene und 3 Kinder zahlen 39 €. Was kostet eine Karte?",
+     "image": null,
+     "solution": "Erwachsene 9 €, Kinder 7 €",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "Erwachsene",
+        "value": "9",
+        "unit": "€",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "Kinder",
+        "value": "7",
+        "unit": "€",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "Auf einem Hof gibt es Hühner und Kaninchen: zusammen 20 Köpfe und 56 Beine. Wie viele Tiere sind es von jeder Art?",
+     "image": null,
+     "solution": "12 Hühner, 8 Kaninchen",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "Hühner",
+        "value": "12",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "Kaninchen",
+        "value": "8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "$I:\\ x+y+z=6$\n$II:\\ x-y+z=2$\n$III:\\ 2x+y-z=1$",
+     "image": null,
+     "solution": "$x=1;\\ y=2;\\ z=3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "z",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "$I:\\ x+2y-z=1$\n$II:\\ 2x-y+z=6$\n$III:\\ x+y+z=6$",
+     "image": null,
+     "solution": "$x=2;\\ y=1;\\ z=3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "z",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "$I:\\ 2x+y+z=3$\n$II:\\ x-y+2z=6$\n$III:\\ 3x+2y-z=-1$",
+     "image": null,
+     "solution": "$x=1;\\ y=-1;\\ z=2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "-1",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "z",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "$I:\\ x-2y+3z=0$\n$II:\\ 2x+y-z=7$\n$III:\\ -x+3y+2z=-5$",
+     "image": null,
+     "solution": "$x=3;\\ y=0;\\ z=-1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "0",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "z",
+        "value": "-1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "$I:\\ x+y-2z=4$\n$II:\\ 3x-y+z=3$\n$III:\\ 2x+2y+z=13$",
+     "image": null,
+     "solution": "$x=2;\\ y=4;\\ z=1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "y",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "num",
+        "label": "z",
+        "value": "1",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "title": "Funktionen",
+   "intro": "Lineare und quadratische Funktionen: Nullstellen, Schnittpunkt mit der y-Achse, Steigung, Geradengleichung und Ablesen am Graphen.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Bestimme die Nullstelle von $f(x)=2x-6$.",
+     "image": null,
+     "solution": "$x=3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Bestimme die Nullstelle von $f(x)=-3x+12$.",
+     "image": null,
+     "solution": "$x=4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Bestimme die Nullstelle von $f(x)=\\frac{1}{2}x+2$.",
+     "image": null,
+     "solution": "$x=-4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "value": "-4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "Gib den Schnittpunkt von $f(x)=4x-7$ mit der y-Achse an.",
+     "image": null,
+     "solution": "${S}_{y}(0\\ \\mid -7)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "S_y",
+        "x": "0",
+        "y": "-7"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Bestimme Nullstelle und y-Achsenabschnitt von $f(x)=-\\frac{2}{3}x+5$.",
+     "image": null,
+     "solution": "$x=7,5$; ${S}_{y}(0\\ \\mid \\ 5)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "x",
+        "approx": false,
+        "value": "7.5",
+        "unit": ""
+       },
+       {
+        "kind": "point",
+        "label": "S_y",
+        "x": "0",
+        "y": "5"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Berechne die Steigung der Geraden durch $P(1\\ \\mid \\ 3)$ und $Q(4\\ \\mid \\ 9)$.",
+     "image": null,
+     "solution": "$m=\\frac{9-3}{4-1}=2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "m",
+        "value": "2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Berechne die Steigung der Geraden durch $P(-2\\ \\mid \\ 5)$ und $Q(2\\ \\mid -3)$.",
+     "image": null,
+     "solution": "$m=\\frac{-8}{4}=-2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "m",
+        "value": "-2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Berechne die Steigung der Geraden durch $P(0\\ \\mid \\ 1)$ und $Q(6\\ \\mid \\ 4)$.",
+     "image": null,
+     "solution": "$m=\\frac{3}{6}=\\frac{1}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "m",
+        "value": "1/2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Stelle die Geradengleichung durch $P(1\\ \\mid \\ 3)$ und $Q(4\\ \\mid \\ 9)$ auf.",
+     "image": null,
+     "solution": "$y=2x+1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "y",
+        "expr": "2x+1",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Stelle die Geradengleichung durch $P(-2\\ \\mid \\ 5)$ und $Q(2\\ \\mid -3)$ auf.",
+     "image": null,
+     "solution": "$y=-2x+1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "y",
+        "expr": "-2x+1",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Eine Gerade hat die Steigung $m=3$ und geht durch $P(2\\ \\mid \\ 1)$. Stelle die Gleichung auf.",
+     "image": null,
+     "solution": "$y=3x-5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "y",
+        "expr": "3x-5",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Eine Gerade hat die Steigung $m=-\\frac{1}{2}$ und geht durch $P(4\\ \\mid \\ 0)$. Stelle die Gleichung auf.",
+     "image": null,
+     "solution": "$y=-\\frac{1}{2}x+2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "y",
+        "expr": "-(1/2)x+2",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Die Gerade g ist parallel zu $y=2x-3$ und geht durch $P(1\\ \\mid \\ 6)$. Bestimme g.",
+     "image": null,
+     "solution": "$y=2x+4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "y",
+        "expr": "2x+4",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Die Gerade g ist senkrecht zu $y=2x+1$ und geht durch $P(2\\ \\mid \\ 3)$. Bestimme g.",
+     "image": null,
+     "solution": "$m=-\\frac{1}{2}$; $y=-\\frac{1}{2}x+4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "m",
+        "value": "-1/2",
+        "unit": "",
+        "approx": false
+       },
+       {
+        "kind": "expr",
+        "label": "y",
+        "expr": "-(1/2)x+4",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "Liegt der Punkt $P(3\\ \\mid \\ 7)$ auf dem Graphen von $f(x)=2x+1$?",
+     "image": null,
+     "solution": "ja, $f(3)=7$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "yesno",
+        "label": "",
+        "value": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "Liegt der Punkt $Q(-2\\ \\mid -4)$ auf dem Graphen von $f(x)=3x+1$?",
+     "image": null,
+     "solution": "nein, $f(-2)=-5\\neq -4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "yesno",
+        "label": "",
+        "value": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "Berechne den Schnittpunkt von $f(x)=2x-1$ und $g(x)=-x+5$.",
+     "image": null,
+     "solution": "$S(2\\ \\mid \\ 3)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "S",
+        "x": "2",
+        "y": "3"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "Bestimme die Nullstellen von $f(x)={x}^{2}-4$.",
+     "image": null,
+     "solution": "${x}_{1,2}=\\pm 2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "±2"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "Gib den Scheitelpunkt von $f(x)={(x-2)}^{2}+1$ an.",
+     "image": null,
+     "solution": "$S(2\\ \\mid \\ 1)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "S",
+        "x": "2",
+        "y": "1"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "Bestimme Nullstellen und y-Achsenabschnitt von $f(x)={x}^{2}-6x+5$.",
+     "image": null,
+     "solution": "${x}_{1}=1;\\ {x}_{2}=5$; ${S}_{y}(0\\ \\mid \\ 5)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x",
+        "items": [
+         "1",
+         "5"
+        ],
+        "approx": false
+       },
+       {
+        "kind": "point",
+        "label": "S_y",
+        "x": "0",
+        "y": "5"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "Lies am Graphen ab: y-Achsenabschnitt und Steigung. Stelle die Funktionsgleichung auf und gib die Nullstelle an.",
+     "image": "assets/task_images/t11_21.png",
+     "solution": "$n=-1$; $m=\\frac{2}{3}$; $f(x)=\\frac{2}{3}x-1$; Nullstelle $x=1,5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f(x)",
+        "expr": "2/3x-1",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       },
+       {
+        "kind": "num",
+        "label": "Nullstelle x",
+        "value": "1.5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "Lies am Graphen ab: y-Achsenabschnitt und Steigung. Stelle die Funktionsgleichung auf.",
+     "image": "assets/task_images/t11_22.png",
+     "solution": "$g(x)=-2x+3$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "g(x)",
+        "expr": "-2x+3",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "Lies den Schnittpunkt der beiden Geraden ab und stelle beide Funktionsgleichungen auf.",
+     "image": "assets/task_images/t11_23.png",
+     "solution": "$S(2\\ \\mid \\ 3)$; $f(x)=x+1$; $g(x)=-\\frac{1}{2}x+4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "S",
+        "x": "2",
+        "y": "3"
+       },
+       {
+        "kind": "expr",
+        "label": "f(x)",
+        "expr": "x+1",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       },
+       {
+        "kind": "expr",
+        "label": "g(x)",
+        "expr": "-1/2x+4",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "Lies ab: Nullstellen, Scheitelpunkt und Schnittpunkt mit der y-Achse.",
+     "image": "assets/task_images/t11_24.png",
+     "solution": "Nullstellen $x=-1$ und $x=3$; $S(1\\ \\mid -4)$; ${S}_{y}(0\\ \\mid -3)$; $f(x)={(x-1)}^{2}-4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "Nullstellen x",
+        "items": [
+         "-1",
+         "3"
+        ],
+        "approx": false
+       },
+       {
+        "kind": "point",
+        "label": "S",
+        "x": "1",
+        "y": "-4"
+       },
+       {
+        "kind": "point",
+        "label": "S_y",
+        "x": "0",
+        "y": "-3"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "Lies die Koordinaten der Punkte A, B und C ab. Bestimme die Gleichung der Geraden.",
+     "image": "assets/task_images/t11_25.png",
+     "solution": "$A(-2\\ \\mid \\ 4)$; $B(1\\ \\mid \\ 1)$; $C(4\\ \\mid -2)$; $y=-x+2$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "A",
+        "x": "-2",
+        "y": "4"
+       },
+       {
+        "kind": "point",
+        "label": "B",
+        "x": "1",
+        "y": "1"
+       },
+       {
+        "kind": "point",
+        "label": "C",
+        "x": "4",
+        "y": "-2"
+       },
+       {
+        "kind": "expr",
+        "label": "y",
+        "expr": "-x+2",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Satz des Pythagoras",
+   "intro": "Im rechtwinkligen Dreieck gilt: Kathete² + Kathete² = Hypotenuse². Berechne die gesuchte Länge (rot markiert). Runde auf zwei Nachkommastellen.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Berechne die Länge der Seite c.",
+     "image": "assets/task_images/t12_01.png",
+     "solution": "$c=5$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "5",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Berechne die Länge der Seite c.",
+     "image": "assets/task_images/t12_02.png",
+     "solution": "$c=10$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "10",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Berechne die Länge der Seite a.",
+     "image": "assets/task_images/t12_03.png",
+     "solution": "$a=5$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "a",
+        "value": "5",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "Berechne die Länge der Seite b.",
+     "image": "assets/task_images/t12_04.png",
+     "solution": "$b=15$ m",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "b",
+        "value": "15",
+        "unit": "m",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Berechne die Länge der Seite a.",
+     "image": "assets/task_images/t12_05.png",
+     "solution": "$a=25$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "a",
+        "value": "25",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Berechne die Länge der Seite b.",
+     "image": "assets/task_images/t12_06.png",
+     "solution": "$b=15$ m",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "b",
+        "value": "15",
+        "unit": "m",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Berechne die Länge der Seite c.",
+     "image": "assets/task_images/t12_07.png",
+     "solution": "$c=29$ mm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "29",
+        "unit": "mm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Berechne die Länge der Seite e.",
+     "image": "assets/task_images/t12_08.png",
+     "solution": "$e=12$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "e",
+        "value": "12",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Berechne die Länge der Seite t.",
+     "image": "assets/task_images/t12_09.png",
+     "solution": "$t=41$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "t",
+        "value": "41",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Berechne die Länge der Seite c.",
+     "image": "assets/task_images/t12_10.png",
+     "solution": "$c=\\sqrt{65}\\approx 8,06$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "403/50",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Berechne die Länge der Seite c.",
+     "image": "assets/task_images/t12_11.png",
+     "solution": "$c=\\sqrt{13}\\approx 3,61$ m",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "361/100",
+        "unit": "m",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Berechne die Länge der Seite p.",
+     "image": "assets/task_images/t12_12.png",
+     "solution": "$p=8$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "p",
+        "value": "8",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Berechne die Länge der Seite b.",
+     "image": "assets/task_images/t12_13.png",
+     "solution": "$b=12$ dm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "b",
+        "value": "12",
+        "unit": "dm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Berechne die Länge der Seite u.",
+     "image": "assets/task_images/t12_14.png",
+     "solution": "$u=15$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "u",
+        "value": "15",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "Berechne die Länge der Seite b.",
+     "image": "assets/task_images/t12_15.png",
+     "solution": "$b=7$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "b",
+        "value": "7",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "Berechne die Länge der Seite b.",
+     "image": "assets/task_images/t12_16.png",
+     "solution": "$b=\\sqrt{56}\\approx 7,48$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "b",
+        "value": "187/25",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "Berechne die Länge der Seite b.",
+     "image": "assets/task_images/t12_17.png",
+     "solution": "$b=\\sqrt{95}\\approx 9,75$ m",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "b",
+        "value": "39/4",
+        "unit": "m",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "Berechne die Länge der Seite z.",
+     "image": "assets/task_images/t12_18.png",
+     "solution": "$z=\\sqrt{6,25}\\approx 2,5$ m",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "z",
+        "value": "5/2",
+        "unit": "m",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "Berechne die Länge der Seite k.",
+     "image": "assets/task_images/t12_19.png",
+     "solution": "$k=6$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "k",
+        "value": "6",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "Berechne die Länge der Seite c.",
+     "image": "assets/task_images/t12_20.png",
+     "solution": "$c=\\sqrt{50}\\approx 7,07$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "c",
+        "value": "707/100",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "Eine 5 m lange Leiter steht 1,4 m von der Wand entfernt. Wie hoch reicht sie?",
+     "image": "assets/task_images/t12_21.png",
+     "solution": "$h=\\sqrt{{5}^{2}-{1,4}^{2}}=\\sqrt{23,04}=4,8$ m",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "h",
+        "value": "24/5",
+        "unit": "m",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "Ein Rechteck ist 8 cm lang und 6 cm breit. Wie lang ist die Diagonale d?",
+     "image": "assets/task_images/t12_22.png",
+     "solution": "$d=10$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "d",
+        "value": "10",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "Ein gleichschenkliges Dreieck hat die Basis 10 cm und Schenkel von 13 cm. Berechne die Höhe h.",
+     "image": "assets/task_images/t12_23.png",
+     "solution": "$h=\\sqrt{{13}^{2}-{5}^{2}}=12$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "h",
+        "value": "12",
+        "unit": "cm",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "Berechne den Abstand der Punkte P(1|2) und Q(7|10) im Koordinatensystem.",
+     "image": "assets/task_images/t12_24.png",
+     "solution": "$d=\\sqrt{{6}^{2}+{8}^{2}}=10$ LE",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "d",
+        "value": "10",
+        "unit": "LE",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "Ein rechteckiger Platz ist 30 m × 40 m groß. Wie viele Meter spart man, wenn man diagonal statt außen herum läuft?",
+     "image": "assets/task_images/t12_25.png",
+     "solution": "Diagonale 50 m statt 70 m ⇒ 20 m kürzer",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "20",
+        "unit": "m",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "title": "Trigonometrie: Sinus, Kosinus, Tangens",
+   "intro": "In den Dreiecken liegt der rechte Winkel bei C. sin = Gegenkathete : Hypotenuse, cos = Ankathete : Hypotenuse, tan = Gegenkathete : Ankathete. Runde auf zwei Nachkommastellen.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Gegeben: α = 30°, c = 10 cm. Berechne a.",
+     "image": "assets/task_images/t13_01.png",
+     "solution": "$a\\approx 5$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Gegeben: α = 40°, c = 12 cm. Berechne a.",
+     "image": "assets/task_images/t13_02.png",
+     "solution": "$a\\approx 7,71$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "771/100",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Gegeben: α = 55°, c = 8 cm. Berechne b.",
+     "image": "assets/task_images/t13_03.png",
+     "solution": "$b\\approx 4,59$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "459/100",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "Gegeben: α = 35°, b = 6 cm. Berechne a.",
+     "image": "assets/task_images/t13_04.png",
+     "solution": "$a\\approx 4,2$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "21/5",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Gegeben: α = 62°, a = 9 cm. Berechne c.",
+     "image": "assets/task_images/t13_05.png",
+     "solution": "$c\\approx 10,19$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1019/100",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Gegeben: α = 25°, b = 15 cm. Berechne c.",
+     "image": "assets/task_images/t13_06.png",
+     "solution": "$c\\approx 16,55$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "331/20",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Gegeben: a = 5 cm, b = 12 cm. Berechne α.",
+     "image": "assets/task_images/t13_07.png",
+     "solution": "$\\alpha \\approx 22,62^{\\circ}$ (tan)",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1131/50",
+        "unit": "°",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "Gegeben: a = 7 cm, c = 10 cm. Berechne α.",
+     "image": "assets/task_images/t13_08.png",
+     "solution": "$\\alpha \\approx 44,43^{\\circ}$ (sin)",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "4443/100",
+        "unit": "°",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Gegeben: b = 8 cm, c = 17 cm. Berechne α.",
+     "image": "assets/task_images/t13_09.png",
+     "solution": "$\\alpha \\approx 61,93^{\\circ}$ (cos)",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "6193/100",
+        "unit": "°",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Gegeben: α = 48°, a = 11 cm. Berechne b.",
+     "image": "assets/task_images/t13_10.png",
+     "solution": "$b\\approx 9,9$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "99/10",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Gegeben: β = 50°, c = 20 cm. Berechne b.",
+     "image": "assets/task_images/t13_11.png",
+     "solution": "$b\\approx 15,32$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "383/25",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Gegeben: β = 70°, a = 4 cm. Berechne b.",
+     "image": "assets/task_images/t13_12.png",
+     "solution": "$b\\approx 10,99$ cm",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1099/100",
+        "unit": "cm",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Eine 6 m lange Leiter lehnt im Winkel von 70° zum Boden an einer Wand. Wie hoch reicht sie?",
+     "image": "assets/task_images/t13_13.png",
+     "solution": "$h=6\\cdot \\sin\\ 70^{\\circ}\\approx 5,64$ m",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "h",
+        "value": "141/25",
+        "unit": "m",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Aus 50 m Entfernung sieht man die Turmspitze unter einem Winkel von 32°. Wie hoch ist der Turm?",
+     "image": "assets/task_images/t13_14.png",
+     "solution": "$h=50\\cdot \\tan\\ 32^{\\circ}\\approx 31,24$ m",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "h",
+        "value": "781/25",
+        "unit": "m",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "Eine 8 m lange Rampe überwindet einen Höhenunterschied von 1,2 m. Wie groß ist der Steigungswinkel α?",
+     "image": "assets/task_images/t13_15.png",
+     "solution": "$\\sin\\ \\alpha =0,15\\ \\Rightarrow \\ \\alpha \\approx 8,63^{\\circ}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "863/100",
+        "unit": "°",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "Gib exakt an: $\\sin\\ 30^{\\circ}$",
+     "image": null,
+     "solution": "$\\frac{1}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "Gib exakt an: $\\cos\\ 45^{\\circ}$",
+     "image": null,
+     "solution": "$\\frac{\\sqrt{2}}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "((sqrt(2))/2)",
+        "vars": [],
+        "form": "exact"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "Gib exakt an: $\\tan\\ 60^{\\circ}$",
+     "image": null,
+     "solution": "$\\sqrt{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "sqrt(3)",
+        "vars": [],
+        "form": "exact"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "Rechne ins Bogenmaß um: 60°",
+     "image": null,
+     "solution": "$\\frac{\\pi }{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "",
+        "expr": "pi/3",
+        "vars": [],
+        "form": "exact"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "Rechne ins Gradmaß um: $\\frac{3\\pi }{4}$",
+     "image": null,
+     "solution": "135°",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "135",
+        "unit": "°",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "Löse für 0° ≤ x < 360°: $\\sin\\ x=0,5$",
+     "image": null,
+     "solution": "${x}_{1}=30^{\\circ};\\ {x}_{2}=150^{\\circ}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x (in °)",
+        "items": [
+         "30",
+         "150"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "Löse für 0° ≤ x < 360°: $\\cos\\ x=-\\frac{1}{2}$",
+     "image": null,
+     "solution": "${x}_{1}=120^{\\circ};\\ {x}_{2}=240^{\\circ}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x (in °)",
+        "items": [
+         "120",
+         "240"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "Löse für 0° ≤ x < 360°: $\\tan\\ x=1$",
+     "image": null,
+     "solution": "${x}_{1}=45^{\\circ};\\ {x}_{2}=225^{\\circ}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "set",
+        "label": "x (in °)",
+        "items": [
+         "45",
+         "225"
+        ],
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "α ist spitz und $\\sin\\ \\alpha =0,6$. Berechne $\\cos\\ \\alpha$.",
+     "image": null,
+     "solution": "$\\cos\\ \\alpha =\\sqrt{1-0,36}=0,8$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "4/5",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "Unter welchem Winkel steigt die Gerade $y=2x+1$ an?",
+     "image": null,
+     "solution": "$\\tan\\ \\alpha =2\\ \\Rightarrow \\ \\alpha \\approx 63,43^{\\circ}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "6343/100",
+        "unit": "°",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "title": "Ableitungen (Oberstufe)",
+   "intro": "Bilde die erste Ableitung f'(x). Nutze Potenz-, Faktor-, Summen-, Produkt- und Kettenregel.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "$f(x)={x}^{5}$",
+     "image": null,
+     "solution": "$f'(x)=5{x}^{4}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "5(x)^(4)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "$f(x)=3{x}^{4}$",
+     "image": null,
+     "solution": "$f'(x)=12{x}^{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "12(x)^(3)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "$f(x)=2{x}^{3}-5{x}^{2}+4x-7$",
+     "image": null,
+     "solution": "$f'(x)=6{x}^{2}-10x+4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "6(x)^(2)-10x+4",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "$f(x)=\\frac{1}{2}{x}^{4}$",
+     "image": null,
+     "solution": "$f'(x)=2{x}^{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "2(x)^(3)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "$f(x)=\\frac{1}{4}{x}^{4}-{x}^{3}$",
+     "image": null,
+     "solution": "$f'(x)={x}^{3}-3{x}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "(x)^(3)-3(x)^(2)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "$f(x)=\\frac{1}{x}$",
+     "image": null,
+     "solution": "$f'(x)=-\\frac{1}{{x}^{2}}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "-(1/((x)^(2)))",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "$f(x)=\\frac{3}{{x}^{2}}$",
+     "image": null,
+     "solution": "$f'(x)=-\\frac{6}{{x}^{3}}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "-(6/((x)^(3)))",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "$f(x)=\\sqrt{x}$",
+     "image": null,
+     "solution": "$f'(x)=\\frac{1}{2\\sqrt{x}}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "(1/(2sqrt(x)))",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "$f(x)=4\\sqrt{x}$",
+     "image": null,
+     "solution": "$f'(x)=\\frac{2}{\\sqrt{x}}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "(2/(sqrt(x)))",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "$f(x)={x}^{\\frac{2}{3}}$",
+     "image": null,
+     "solution": "$f'(x)=\\frac{2}{3}{x}^{-\\frac{1}{3}}=\\frac{2}{3\\sqrt[3]{x}}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "2/3x^(-1/3)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "$f(x)={(2x+1)}^{2}$",
+     "image": null,
+     "solution": "$f'(x)=4(2x+1)=8x+4$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "8x+4",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "$f(x)=\\sin\\ x$",
+     "image": null,
+     "solution": "$f'(x)=\\cos\\ x$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "cos(x)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "$f(x)=3\\ \\cos\\ x$",
+     "image": null,
+     "solution": "$f'(x)=-3\\ \\sin\\ x$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "-3sin(x)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "$f(x)={e}^{x}+{x}^{2}$",
+     "image": null,
+     "solution": "$f'(x)={e}^{x}+2x$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "(e)^(x)+2x",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "$f(x)={e}^{3x}$",
+     "image": null,
+     "solution": "$f'(x)=3{e}^{3x}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "3(e)^(3x)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "$f(x)=\\sin\\ (2x)$",
+     "image": null,
+     "solution": "$f'(x)=2\\ \\cos\\ (2x)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "2cos(2x)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "$f(x)=\\ln\\ x$",
+     "image": null,
+     "solution": "$f'(x)=\\frac{1}{x}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "(1/(x))",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "$f(x)=x\\cdot {e}^{x}$",
+     "image": null,
+     "solution": "$f'(x)={e}^{x}+x\\cdot {e}^{x}=(1+x){e}^{x}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "(1+x)(e)^(x)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "$f(x)={x}^{2}\\cdot \\sin\\ x$",
+     "image": null,
+     "solution": "$f'(x)=2x\\cdot \\sin\\ x+{x}^{2}\\cdot \\cos\\ x$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "2x*sin(x)+(x)^(2)*cos(x)",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "$f(x)=({x}^{2}+1{)}^{3}$",
+     "image": null,
+     "solution": "$f'(x)=6x({x}^{2}+1{)}^{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "6x(x^2+1)^2",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "Berechne $f'(2)$ für $f(x)={x}^{3}-2x$.",
+     "image": null,
+     "solution": "$f'(x)=3{x}^{2}-2$; $f'(2)=10$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "f'(x)",
+        "expr": "3(x)^(2)-2",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       },
+       {
+        "kind": "num",
+        "label": "f'(2)",
+        "value": "10",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "Wie groß ist die Steigung von $f(x)={x}^{2}$ an der Stelle $x=-3$?",
+     "image": null,
+     "solution": "$f'(-3)=-6$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "Bestimme die Tangente an $f(x)={x}^{2}$ im Punkt $P(1\\ \\mid \\ 1)$.",
+     "image": null,
+     "solution": "$t(x)=2x-1$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "expr",
+        "label": "t(x)",
+        "expr": "2x-1",
+        "vars": [
+         "x"
+        ],
+        "form": "none"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "Bestimme den Extrempunkt von $f(x)={x}^{2}-4x+1$.",
+     "image": null,
+     "solution": "$f'(x)=2x-4=0\\ \\Rightarrow \\ T(2\\ \\mid -3)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "T",
+        "x": "2",
+        "y": "-3"
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "Bestimme die Extrempunkte von $f(x)={x}^{3}-3x$.",
+     "image": null,
+     "solution": "$f'(x)=3{x}^{2}-3=0\\ \\Rightarrow \\ H(-1\\ \\mid \\ 2);\\ T(1\\ \\mid -2)$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "point",
+        "label": "H",
+        "x": "-1",
+        "y": "2"
+       },
+       {
+        "kind": "point",
+        "label": "T",
+        "x": "1",
+        "y": "-2"
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "title": "Wahrscheinlichkeitsrechnung",
+   "intro": "Gib die Wahrscheinlichkeiten als gekürzten Bruch oder als Dezimalzahl an.",
+   "tasks": [
+    {
+     "n": 1,
+     "prompt": "Ein Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit für eine 6?",
+     "image": null,
+     "solution": "$\\frac{1}{6}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 2,
+     "prompt": "Ein Würfel wird einmal geworfen. Wie groß ist P(gerade Zahl)?",
+     "image": null,
+     "solution": "$\\frac{3}{6}=\\frac{1}{2}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 3,
+     "prompt": "Ein Würfel wird einmal geworfen. Wie groß ist P(Zahl größer als 4)?",
+     "image": null,
+     "solution": "$\\frac{2}{6}=\\frac{1}{3}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/3",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 4,
+     "prompt": "Zwei Würfel werden geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 7?",
+     "image": null,
+     "solution": "$\\frac{6}{36}=\\frac{1}{6}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/6",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 5,
+     "prompt": "Zwei Würfel werden geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 12?",
+     "image": null,
+     "solution": "$\\frac{1}{36}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/36",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 6,
+     "prompt": "Zwei Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit, dass beide Kopf zeigen?",
+     "image": null,
+     "solution": "$\\frac{1}{4}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/4",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 7,
+     "prompt": "Drei Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit für mindestens einmal Kopf?",
+     "image": null,
+     "solution": "$1-\\frac{1}{8}=\\frac{7}{8}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7/8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 8,
+     "prompt": "In einer Urne liegen 3 rote und 5 blaue Kugeln. Wie groß ist P(rot) beim einmaligen Ziehen?",
+     "image": null,
+     "solution": "$\\frac{3}{8}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 9,
+     "prompt": "Urne mit 3 roten und 5 blauen Kugeln: Es wird zweimal mit Zurücklegen gezogen. P(zweimal rot)?",
+     "image": null,
+     "solution": "$\\frac{3}{8}\\cdot \\frac{3}{8}=\\frac{9}{64}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "9/64",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 10,
+     "prompt": "Urne mit 3 roten und 5 blauen Kugeln: Es wird zweimal ohne Zurücklegen gezogen. P(zweimal rot)?",
+     "image": null,
+     "solution": "$\\frac{3}{8}\\cdot \\frac{2}{7}=\\frac{3}{28}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "3/28",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 11,
+     "prompt": "Urne mit 3 roten und 5 blauen Kugeln, zweimal ohne Zurücklegen: P(eine rote und eine blaue Kugel)?",
+     "image": null,
+     "solution": "$2\\cdot \\frac{3}{8}\\cdot \\frac{5}{7}=\\frac{15}{28}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "15/28",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 12,
+     "prompt": "Aus einem Skatblatt (32 Karten, 4 Asse) wird eine Karte gezogen. P(Ass)?",
+     "image": null,
+     "solution": "$\\frac{4}{32}=\\frac{1}{8}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/8",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 13,
+     "prompt": "Ein Würfel wird zweimal geworfen. Wie groß ist P(mindestens eine 6)?",
+     "image": null,
+     "solution": "$1-(\\frac{5}{6}{)}^{2}=\\frac{11}{36}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "11/36",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 14,
+     "prompt": "Ein Würfel wird viermal geworfen. Wie groß ist P(mindestens eine 6)?",
+     "image": null,
+     "solution": "$1-(\\frac{5}{6}{)}^{4}\\approx 0,518$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "259/500",
+        "unit": "",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 15,
+     "prompt": "Ein Glücksrad hat 4 gleich große Felder, eines davon ist „Gewinn“. Es wird zweimal gedreht. P(zweimal Gewinn)?",
+     "image": null,
+     "solution": "$\\frac{1}{16}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "1/16",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 16,
+     "prompt": "In einer Klasse sind 18 Mädchen und 12 Jungen. 10 Mädchen und 4 Jungen tragen eine Brille. Eine Person wird zufällig gewählt. P(Brille)?",
+     "image": null,
+     "solution": "$\\frac{14}{30}=\\frac{7}{15}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7/15",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 17,
+     "prompt": "Wie Aufgabe 16: Die gewählte Person trägt eine Brille. Wie groß ist die Wahrscheinlichkeit, dass es ein Mädchen ist?",
+     "image": null,
+     "solution": "$\\frac{10}{14}=\\frac{5}{7}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5/7",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 18,
+     "prompt": "Berechne den Erwartungswert der Augenzahl beim einmaligen Würfeln.",
+     "image": null,
+     "solution": "$3,5$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "7/2",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 19,
+     "prompt": "Ein Spiel kostet 2 € Einsatz. Bei einer 6 gewinnt man 10 € (Auszahlung). Berechne den Erwartungswert des Gewinns.",
+     "image": null,
+     "solution": "$\\frac{1}{6}\\cdot 10-2=-\\frac{1}{3}\\approx -0,33$ € (Verlust)",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "-33/100",
+        "unit": "€",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 20,
+     "prompt": "Eine Münze wird fünfmal geworfen. Wie groß ist P(genau zweimal Kopf)?",
+     "image": null,
+     "solution": "$10\\cdot {0,5}^{5}=\\frac{10}{32}=\\frac{5}{16}$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "5/16",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 21,
+     "prompt": "Binomialverteilung: n = 10, p = 0,2. Berechne P(X = 0).",
+     "image": null,
+     "solution": "${0,8}^{10}\\approx 0,107$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "107/1000",
+        "unit": "",
+        "approx": true
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 22,
+     "prompt": "Binomialverteilung: n = 3, p = 0,3. Berechne P(X = 2).",
+     "image": null,
+     "solution": "$3\\cdot {0,3}^{2}\\cdot 0,7=0,189$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "189/1000",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 23,
+     "prompt": "Binomialverteilung: n = 50, p = 0,2. Berechne den Erwartungswert.",
+     "image": null,
+     "solution": "$\\mu =n\\cdot p=10$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "10",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 24,
+     "prompt": "Wie viele verschiedene vierstellige PINs (Ziffern 0–9) gibt es?",
+     "image": null,
+     "solution": "${10}^{4}=10\\ 000$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "10000",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    },
+    {
+     "n": 25,
+     "prompt": "Auf wie viele Arten kann man 4 verschiedene Bücher nebeneinander ins Regal stellen?",
+     "image": null,
+     "solution": "$4!=24$",
+     "answer": {
+      "fields": [
+       {
+        "kind": "num",
+        "label": "",
+        "value": "24",
+        "unit": "",
+        "approx": false
+       }
+      ],
+      "special": null
+     }
+    }
+   ]
+  }
+ ]
+}
